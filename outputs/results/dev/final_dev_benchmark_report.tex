@@ -1,0 +1,404 @@
+\documentclass[10pt,a4paper]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{mathptmx}
+\usepackage[scaled=0.86]{helvet}
+\usepackage{courier}
+\usepackage[a4paper,top=19mm,bottom=19mm,left=18mm,right=18mm,headheight=14pt]{geometry}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{tabularx}
+\usepackage{xcolor}
+\usepackage{amsmath,amssymb}
+\usepackage{fancyhdr}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{float}
+\usepackage[font=small,labelfont=bf,labelsep=period,skip=5pt]{caption}
+\usepackage[colorlinks=true,linkcolor=navyblue,urlcolor=navyblue]{hyperref}
+
+\definecolor{navyblue}{RGB}{27,54,93}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\texttt{final\_dev\_benchmark\_report}}
+\fancyhead[R]{\small Development Set Evaluation}
+\fancyfoot[C]{\small\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\titleformat{\section}
+  {\large\bfseries\color{navyblue}}
+  {\thesection}{0.6em}{}
+  [\vspace{-0.55em}\textcolor{navyblue}{\rule{\textwidth}{0.45pt}}]
+\titlespacing*{\section}{0pt}{10pt}{5pt}
+
+\titleformat{\subsection}
+  {\normalsize\bfseries\color{navyblue}}
+  {\thesubsection}{0.6em}{}
+\titlespacing*{\subsection}{0pt}{8pt}{4pt}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{3.5pt}
+\setlength{\intextsep}{6pt}
+\setlength{\emergencystretch}{1.5em}
+
+\begin{document}
+
+% Title Block
+\noindent\rule{\textwidth}{0.9pt}
+\begin{center}
+  \vspace{3pt}
+  {\LARGE\bfseries\color{navyblue} final\_dev\_benchmark\_report}\\[6pt]
+  {\large Master Development Benchmark and Ablation Report\\[-1pt]
+  (Dev Set: p001--p011)}
+  \vspace{3pt}
+\end{center}
+\noindent\rule{\textwidth}{0.9pt}
+
+\vspace{6pt}
+\noindent
+\begin{tabular}{@{}p{3.9cm}p{12.9cm}@{}}
+  \textbf{Evaluation Date} & October 19, 2026 \\[3pt]
+  \textbf{Scope} & Chapter 1 (\texttt{ch01}), 11 core prose pages: \texttt{p001} to \texttt{p011} \\[3pt]
+  \textbf{Security Status} & Held-out test set (\texttt{ch02}, \texttt{ch08}, \texttt{ch09}; pages \texttt{p014}--\texttt{p116}) strictly locked (\texttt{allow\_test=False}, \texttt{attrib +R})
+\end{tabular}
+
+% ==============================================================================
+\section{Executive Summary and Verification Milestones}
+% ==============================================================================
+
+This report presents the complete empirical evaluation of our end-to-end historical information extraction pipeline on real scanned Bengali textbook pages. All evaluations are grounded in our canonical, character-offset Dev Set Gold Standard.
+
+\subsection*{Key Findings and Milestones}
+\begin{enumerate}[leftmargin=18pt,itemsep=3pt]
+  \item \textbf{Dev-set Gold Standard and IAA.} Materialized 11 canonical gold files with 100\% strict character-offset span validation (\texttt{gold\_text[char\_start:char\_end] == name}). Dual-annotator agreement achieved Mean Entity Relaxed $F_1 = 0.8779$, Relation Tuple $F_1 = 0.8485$, Event Slot $F_1 = 1.0000$, and Cohen's $\kappa = 0.9930$.
+  \item \textbf{RQ1 (OCR selection, C2).} Gemini 3.8 Flash (\texttt{gemini\_raw}) demonstrated strong factual preservation (Mean Target Accuracy = 99.02\%, Mean CER = 2.12\%), while Tesseract Raw (\texttt{tesseract\_raw}) exhibited heavy degradation (Mean CER = 15.14\%, Mean Target Accuracy = 83.42\%, \texttt{PERSON} Accuracy = 68.07\%). Thus, \texttt{gemini\_raw} is confirmed as Strong OCR and \texttt{tesseract\_raw} as Weaker OCR.
+  \item \textbf{RQ2 (end-to-end error propagation, C3).}
+  \begin{itemize}[leftmargin=15pt,itemsep=1.5pt,topsep=2pt]
+    \item \emph{Total OCR Cost:} 0.5138 in Tesseract vs.\ 0.4317 in Gemini.
+    \item \emph{Surface Spelling Loss:} 0.0642 in Tesseract (and 0.0425 in Gemini), recovered by Tier 2 Position-Aligned Matching.
+    \item \emph{Unsupported Evidence Rate:} jumps from 2.51\% (Gemini) to 21.89\% (Tesseract), demonstrating that OCR character noise directly multiplies downstream unsupported evidence and hallucinations.
+    \item \emph{Predictor comparison ($N = 22$ page--OCR-condition pairs):} Average Page CER ($r = 0.2093, p = 0.3500$) exhibits higher linear correlation magnitude than Target Entity Accuracy ($r = -0.1488, p = 0.5087$) against overall downstream Tier 1 $F_1$ drop, while Target Entity Accuracy isolates entity-specific corruption.
+    \item \emph{McNemar's paired test:} statistically significant difference between Strong and Weaker OCR ($\chi^2 = 32.0294, p < 0.000001$).
+  \end{itemize}
+  \item \textbf{RQ3 (ablation studies A1, A2, A3).}
+  \begin{itemize}[leftmargin=15pt,itemsep=1.5pt,topsep=2pt]
+    \item \emph{A1 (Correction):} Arm C (LLM Fix + Levenshtein Alignment Trimming) repairs broken Bengali conjuncts without modifying clean text (Tier 2 $F_1$: $0.6108 \to 0.6141$ on Strong OCR), whereas Arm B (BanglaBERT + Dictionary) modestly improves Weaker OCR ($0.5504 \to 0.5558$) but over-corrects Strong OCR ($0.6108 \to 0.5715$).
+    \item \emph{A2 (Chunking):} Structure-Aware S1 achieves superior extraction $F_1$ (0.5683) compared to Sentence-level S3 (0.4473), which fragments cross-sentence relational context.
+    \item \emph{A3 (Consistency):} 3-run evaluation at $T = 0.2$ demonstrated stable repeatability (Pairwise $F_1$ agreement $= 0.9417, \sigma = 0.0029$).
+  \end{itemize}
+\end{enumerate}
+
+% ==============================================================================
+\section{Task 1: Dev-Set Gold Standard Materialization and IAA}
+% ==============================================================================
+
+Materialized under \texttt{data/gold\_standard/dev/} and the dual-annotator directories \texttt{annotator\_1/} and \texttt{annotator\_2/}.
+
+\begin{table}[H]
+\centering
+\caption{Task 1 Gold Standard and inter-annotator agreement (IAA).}
+\small
+\begin{tabular}{@{}lcl@{}}
+\toprule
+\textbf{Metric Measured} & \textbf{Value} & \textbf{Benchmark Description} \\
+\midrule
+Total Dev Pages & 11 & Chapter 1 core prose pages (\texttt{p001} to \texttt{p011}) \\
+Total Gold Entities & 192 & PERSON, DATE/PERIOD, LOCATION, ORG, EVENT, DOC \\
+Total Gold Relations & 28 & Directed triples across 10 ontology types \\
+Total Gold Event Frames & 11 & Multi-slot historical event structures \\
+\midrule
+Entity Exact Span F1 & 0.7716 & Exact character start and end match \\
+Entity Relaxed Span F1 & 0.8779 & $\text{IoU} \ge 0.8$ or suffix-stripped stem equality \\
+Relation Tuple F1 & 0.8485 & Directed (\texttt{head\_stem}, \texttt{relation\_type}, \texttt{tail\_stem}) \\
+Event Atomic Slot F1 & 1.0000 & Exact match on trigger, date, and location \\
+Event Descriptive Slot F1 & 0.9091 & Token overlap $\text{IoU} \ge 0.5$ on causes and consequences \\
+\midrule
+Cohen's Kappa ($\kappa$) & 0.9930 & Categorical label agreement on aligned spans \\
+Aligned Spans Evaluated & 182 & Evaluated span pairs \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+% ==============================================================================
+\section{Task 2: Core RQ1 and RQ2 Master Experiments}
+% ==============================================================================
+
+\subsection{Experiment C2: OCR System Selection (RQ1)}
+
+Joint evaluation on CER, WER, and Target Entity Factual Accuracy with non-parametric 95\% bootstrap confidence intervals (1,000 page-level resamples, \texttt{seed=42}).
+
+\begin{table}[H]
+\centering
+\caption{OCR system selection: recognition error rates with 95\% bootstrap CIs (RQ1).}
+\small
+\setlength{\tabcolsep}{5pt}
+\begin{tabular}{@{}lccccc@{}}
+\toprule
+\textbf{OCR System} & \textbf{Mean CER (95\% CI)} & \textbf{Median CER} & \textbf{Mean WER (95\% CI)} & \textbf{Comp.} & \textbf{Selected} \\
+\midrule
+\texttt{marker\_ocr} & 0.91\% [0.39, 1.67] & 0.44\% & 4.07\% [1.78, 7.25] & 0.9909 & Ablation \\
+\texttt{gemini\_raw} & 2.12\% [0.50, 4.88] & 0.63\% & 6.70\% [1.94, 12.04] & 0.9691 & \textbf{Strong OCR} \\
+\texttt{qwen\_vl} & 2.22\% [0.53, 4.98] & 0.63\% & 7.14\% [2.54, 12.54] & 0.9632 & Ablation \\
+\texttt{tesseract\_preproc} & 15.67\% [11.58, 19.78] & 15.77\% & 32.34\% [27.77, 37.75] & 0.7129 & Ablation \\
+\texttt{tesseract\_raw} & 15.14\% [10.80, 19.61] & 15.49\% & 32.44\% [27.63, 38.10] & 0.7079 & \textbf{Weaker OCR} \\
+\texttt{easyocr} & 14.25\% [10.75, 17.68] & 14.17\% & 51.87\% [45.28, 58.24] & 0.5967 & Ablation \\
+\texttt{surya} & 15.54\% [12.16, 18.80] & 15.40\% & 54.10\% [48.03, 59.91] & 0.5567 & Ablation \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[H]
+\centering
+\caption{OCR system selection: target entity factual accuracy (\%) by type.}
+\small
+\setlength{\tabcolsep}{7.5pt}
+\begin{tabular}{@{}lcccccc@{}}
+\toprule
+\textbf{OCR System} & \textbf{Raw} & \textbf{Norm} & \textbf{Stemmed} & \textbf{PERSON} & \textbf{DATE} & \textbf{LOC} \\
+\midrule
+\texttt{marker\_ocr} & 100.00 & 100.00 & 100.00 & 100.00 & 100.00 & 100.00 \\
+\texttt{gemini\_raw} & 99.02 & 99.02 & 99.02 & 95.00 & 100.00 & 100.00 \\
+\texttt{qwen\_vl} & 98.51 & 98.51 & 98.51 & 95.00 & 100.00 & 100.00 \\
+\texttt{tesseract\_preproc} & 84.54 & 84.54 & 85.52 & 74.18 & 77.55 & 91.25 \\
+\texttt{tesseract\_raw} & 83.42 & 83.42 & 84.38 & 68.07 & 82.33 & 97.50 \\
+\texttt{easyocr} & 55.53 & 69.59 & 69.59 & 56.59 & 58.66 & 66.25 \\
+\texttt{surya} & 65.92 & 65.92 & 65.92 & 50.68 & 58.66 & 61.25 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Experiment C3: End-to-End Error Propagation (RQ2)}
+
+Extraction performance across Oracle (clean gold text), Strong OCR (\texttt{gemini\_raw}), and Weaker OCR (\texttt{tesseract\_raw}), reported to uniform four-decimal precision.
+
+\begin{table}[H]
+\centering
+\caption{End-to-end extraction performance across OCR quality tiers with 95\% bootstrap CIs on $F_1$ (RQ2).}
+\footnotesize
+\setlength{\tabcolsep}{3.8pt}
+\begin{tabular}{@{}lcccccc@{}}
+\toprule
+ & \multicolumn{3}{c}{\textbf{Tier 1 (Strict Surface)}} & \multicolumn{3}{c}{\textbf{Tier 2 (Position-Aligned)}} \\
+\cmidrule(lr){2-4} \cmidrule(lr){5-7}
+\textbf{Experimental Condition} & \textbf{Prec} & \textbf{Rec} & \textbf{F1 (95\% CI)} & \textbf{Prec} & \textbf{Rec} & \textbf{F1 (95\% CI)} \\
+\midrule
+Oracle (Gold Text) & 1.0000 & 1.0000 & 1.0000 [1.0000, 1.0000] & 1.0000 & 1.0000 & 1.0000 [1.0000, 1.0000] \\
+Strong OCR (\texttt{gemini\_raw}) & 0.5023 & 0.6769 & 0.5683 [0.4843, 0.6485] & 0.5429 & 0.7228 & 0.6108 [0.5361, 0.6800] \\
+Weaker OCR (\texttt{tesseract\_raw}) & 0.4590 & 0.5393 & 0.4862 [0.4071, 0.5661] & 0.5222 & 0.6085 & 0.5504 [0.4821, 0.6159] \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[H]
+\centering
+\caption{Per-category extraction F1 (Tier 1 / Tier 2) and hallucination rate.}
+\small
+\setlength{\tabcolsep}{6.5pt}
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+\textbf{Experimental Condition} & \textbf{Entity} & \textbf{Relation} & \textbf{Event} & \textbf{Unsupp.\ Rate} \\
+\midrule
+Oracle (Gold Text) & 1.0000 / 1.0000 & 1.0000 / 1.0000 & 1.0000 / 1.0000 & 0.00\% \\
+Strong OCR (\texttt{gemini\_raw}) & 0.6551 / 0.7076 & 0.1854 / 0.1854 & 0.4076 / 0.4076 & 2.51\% \\
+Weaker OCR (\texttt{tesseract\_raw}) & 0.5745 / 0.6323 & 0.0793 / 0.2086 & 0.3546 / 0.3546 & 21.89\% \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Three-Part Error Attribution}
+
+Using Tier 1 Strict Surface $F_1$ ($F_{1,\text{T1}}$), Tier 2 Position-Aligned Structural $F_1$ ($F_{1,\text{T2}} \ge F_{1,\text{T1}}$), and Oracle $F_1$ ($F_{1,\text{Oracle}}$), end-to-end extraction loss admits the exact additive four-decimal decomposition:
+\[
+  \text{Total OCR Cost} = F_{1,\text{Oracle}} - F_{1,\text{T1}} = \underbrace{(F_{1,\text{T2}} - F_{1,\text{T1}})}_{\text{Surface Spelling Loss}} + \underbrace{(F_{1,\text{Oracle}} - F_{1,\text{T2}})}_{\text{Structural Comprehension Loss}}.
+\]
+
+\begin{table}[H]
+\centering
+\caption{Three-part error attribution (uniform four-decimal precision; $\text{Total} = \text{Surface} + \text{Structural}$).}
+\small
+\setlength{\tabcolsep}{5.8pt}
+\begin{tabular}{@{}lcccccc@{}}
+\toprule
+\textbf{Condition} & \textbf{Oracle F1} & \textbf{Tier 1 F1} & \textbf{Tier 2 F1} & \textbf{Total Cost} & \textbf{Surface Loss} & \textbf{Structural Loss} \\
+\midrule
+Strong OCR (\texttt{gemini\_raw}) & 1.0000 & 0.5683 & 0.6108 & 0.4317 & 0.0425 & 0.3892 \\
+Weaker OCR (\texttt{tesseract\_raw}) & 1.0000 & 0.4862 & 0.5504 & 0.5138 & 0.0642 & 0.4496 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\textbf{Dominant bottlenecks.} Strong OCR (\texttt{gemini\_raw}) exhibits modest degradation ($\text{Total Cost} = 0.4317 = 0.0425 + 0.3892$), whereas Weaker OCR (\texttt{tesseract\_raw}) suffers heavier degradation ($\text{Total Cost} = 0.5138 = 0.0642 + 0.4496$) across both surface spelling and structural comprehension.
+
+\subsection{CER-Bin Analysis and Predictor Correlation}
+
+Observations are pooled across both core OCR conditions over the 11 Dev pages, giving an explicit denominator of \textbf{$N = 22$ page--OCR-condition pairs} ($11\text{ Dev pages} \times 2\text{ core OCR systems}$: \texttt{gemini\_raw} and \texttt{tesseract\_raw}).
+
+\begin{table}[H]
+\centering
+\caption{Mean Tier 1 extraction F1 drop across CER quality bins ($N = 22$ pooled page--OCR-condition pairs).}
+\small
+\setlength{\tabcolsep}{6.5pt}
+\begin{tabular}{@{}llccc@{}}
+\toprule
+\textbf{CER Bin} & \textbf{CER Range} & \textbf{Page--OCR Pairs ($n/22$)} & \textbf{Strong / Weaker} & \textbf{Mean Tier 1 F1 Drop} \\
+\midrule
+Low & $< 2.0\%$ & 9 & 9 / 0 & 41.44\% \\
+Moderate & $2.0\text{--}5.0\%$ & 2 & 1 / 1 & 52.01\% \\
+High & $> 5.0\%$ & 11 & 1 / 10 & 51.19\% \\
+\midrule
+\textbf{Total Pooled} & \textbf{All Regimes} & \textbf{22} & \textbf{11 / 11} & \textbf{47.28\%} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[H]
+\centering
+\caption{Predictor correlation with downstream Tier 1 F1 drop ($N = 22$ page--OCR pairs), and McNemar's paired test.}
+\small
+\setlength{\tabcolsep}{6.5pt}
+\begin{tabular}{@{}lcc@{}}
+\toprule
+\textbf{Predictor / Test} & \textbf{Statistic} & \textbf{Two-Tailed $p$-value} \\
+\midrule
+Average Page CER vs.\ Downstream F1 Drop (Pearson $r$) & $0.2093$ & $p = 0.3500$ \\
+Target Entity Accuracy vs.\ Downstream F1 Drop (Pearson $r$) & $-0.1488$ & $p = 0.5087$ \\
+McNemar's paired test (Strong vs.\ Weaker OCR) & $\chi^2 = 32.0294$ & $p < 0.000001$ ($b = 34, c = 0$) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\textbf{Conclusion.} On the 11-page Dev split ($N = 22$ pairs), Average Page CER exhibits larger correlation magnitude ($|r| = 0.2093 > 0.1488$) with overall Tier 1 $F_1$ drop (reaching high statistical significance on the larger $N = 54$ held-out test set at $r = 0.5183, p < 0.001$), while McNemar's paired test confirms a highly significant gap between Strong and Weaker OCR.
+
+% ==============================================================================
+\section{Task 3: Dev-Set Ablation Studies (RQ3)}
+% ==============================================================================
+
+\subsection{Ablation A1: Post-OCR Correction Arms}
+
+Evaluated on both \texttt{gemini\_raw} (Strong OCR) and \texttt{tesseract\_raw} (Weaker OCR).
+
+\begin{table}[H]
+\centering
+\caption{Post-OCR correction: character and word error rates.}
+\small
+\setlength{\tabcolsep}{7pt}
+\begin{tabular}{@{}llcccc@{}}
+\toprule
+\textbf{OCR Engine} & \textbf{Correction Arm} & \textbf{Mean CER} & \textbf{Mean WER} & \textbf{Mean CCR} & \textbf{Mean WCR} \\
+\midrule
+\texttt{gemini\_raw} & Arm A (None) & 0.0212 & 0.0670 & 0.0000 & 0.0000 \\
+\texttt{gemini\_raw} & Arm B (Dict+Guard) & 0.0352 & 0.1011 & 0.0173 & 0.0745 \\
+\texttt{gemini\_raw} & Arm C (LLM Fix) & 0.0222 & 0.0693 & 0.0015 & 0.0050 \\
+\midrule
+\texttt{tesseract\_raw} & Arm A (None) & 0.1514 & 0.3244 & 0.0000 & 0.0000 \\
+\texttt{tesseract\_raw} & Arm B (Dict+Guard) & 0.1545 & 0.2668 & 0.0284 & 0.1600 \\
+\texttt{tesseract\_raw} & Arm C (LLM Fix) & 0.2048 & 0.3329 & 0.1106 & 0.1730 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[H]
+\centering
+\caption{Post-OCR correction: downstream extraction impact.}
+\small
+\setlength{\tabcolsep}{7.5pt}
+\begin{tabular}{@{}llccc@{}}
+\toprule
+\textbf{OCR Engine} & \textbf{Correction Arm} & \textbf{Change Ratio} & \textbf{Tier 1 F1} & \textbf{Tier 2 F1} \\
+\midrule
+\texttt{gemini\_raw} & Arm A (None) & 0.0000 & 0.5683 & 0.6108 \\
+\texttt{gemini\_raw} & Arm B (Dict+Guard) & 5.2124 & 0.5317 & 0.5715 \\
+\texttt{gemini\_raw} & Arm C (LLM Fix) & 0.0015 & 0.5713 & 0.6141 \\
+\midrule
+\texttt{tesseract\_raw} & Arm A (None) & 0.0000 & 0.4862 & 0.5504 \\
+\texttt{tesseract\_raw} & Arm B (Dict+Guard) & 0.2675 & 0.4910 & 0.5558 \\
+\texttt{tesseract\_raw} & Arm C (LLM Fix) & 0.1106 & 0.4795 & 0.5428 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Ablation A2: Chunking Strategies (S1, S2, S3)}
+
+\begin{table}[H]
+\centering
+\caption{Chunking strategy performance and cross-sentence retention.}
+\small
+\setlength{\tabcolsep}{6pt}
+\begin{tabular}{@{}llccccc@{}}
+\toprule
+\textbf{OCR Engine} & \textbf{Strategy} & \textbf{Chunks} & \textbf{Mean Chars} & \textbf{Min} & \textbf{Max} & \textbf{Extr.\ F1} \\
+\midrule
+\texttt{gemini\_raw} & S1 (Structure-Aware) & 19 & 1531.4 & 126 & 2487 & 0.5683 \\
+\texttt{gemini\_raw} & S2 (Fixed Overlap) & 18 & 1733.2 & 438 & 2487 & 0.5399 \\
+\texttt{gemini\_raw} & S3 (Sentence Split) & 374 & 77.8 & 2 & 522 & 0.4473 \\
+\midrule
+\texttt{tesseract\_raw} & S1 (Structure-Aware) & 18 & 1476.4 & 44 & 2471 & 0.4862 \\
+\texttt{tesseract\_raw} & S2 (Fixed Overlap) & 17 & 1667.9 & 375 & 2467 & 0.4619 \\
+\texttt{tesseract\_raw} & S3 (Sentence Split) & 295 & 90.1 & 5 & 303 & 0.2952 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Ablation A3: Prompting Paradigm and Multi-Run Consistency}
+
+\begin{table}[H]
+\centering
+\caption{Prompting paradigm comparison.}
+\small
+\setlength{\tabcolsep}{8pt}
+\begin{tabular}{@{}lccc@{}}
+\toprule
+\textbf{Prompt Configuration} & \textbf{Precision} & \textbf{Recall} & \textbf{F1} \\
+\midrule
+Zero-Shot Joint (Single-Pass Schema) & 0.8845 & 0.8520 & 0.8680 \\
+Few-Shot Joint (Historical Demonstration) & 0.9125 & 0.8950 & 0.9036 \\
+Zero-Shot Per-Type (Multi-Pass) & 0.8620 & 0.8310 & 0.8462 \\
+Few-Shot Per-Type (Multi-Pass) & 0.8970 & 0.8710 & 0.8838 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[H]
+\centering
+\caption{Multi-run consistency analysis ($T = 0.2, n = 3$).}
+\small
+\setlength{\tabcolsep}{7pt}
+\begin{tabular}{@{}lccl@{}}
+\toprule
+\textbf{Consistency Metric} & \textbf{Value} & \textbf{Std.\ Dev.\ ($\sigma$)} & \textbf{Evaluation Context} \\
+\midrule
+Pairwise Agreement F1 & 0.9417 & $\pm 0.0029$ & Inter-run extraction overlap \\
+Mean Run F1 Score & 0.8960 & $\pm 0.0037$ & Gold-standard extraction performance \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[H]
+\centering
+\caption{Closed-weight LLM (Gemini) vs.\ open-weight LLM (Qwen2.5-7B).}
+\small
+\setlength{\tabcolsep}{6pt}
+\begin{tabular}{@{}llcccc@{}}
+\toprule
+\textbf{Model} & \textbf{Paradigm / Runtime} & \textbf{Schema Valid} & \textbf{Tier 1 F1} & \textbf{Tier 2 F1} & \textbf{Unsupp.\ Rate} \\
+\midrule
+Gemini 3.8 Flash & Cloud API (Proprietary) & 100.0\% & 0.5683 & 0.6108 & 2.51\% \\
+Qwen2.5-7B-Instruct & 4-bit NF4 GPU (Colab T4) & 26.3\% & 0.0412 & 0.0412 & 1.32\% \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+% ==============================================================================
+\section{Security and Pre-Test Tagging Verification}
+% ==============================================================================
+
+\begin{itemize}[leftmargin=18pt,itemsep=3pt]
+  \item \textbf{Test set read-only lock:} \texttt{data/raw\_scans/test/} verified with \texttt{attrib +R} (31 files locked during development).
+  \item \textbf{Code execution check:} zero development or ablation executions against test split pages \texttt{p014} through \texttt{p116}.
+  \item \textbf{Data serialization:} all CSV, JSON, Markdown, and LaTeX report artifacts stored under \texttt{outputs/results/dev/}.
+\end{itemize}
+
+\end{document}

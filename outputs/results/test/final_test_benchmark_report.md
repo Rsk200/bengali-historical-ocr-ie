@@ -61,7 +61,7 @@ Evaluation of all candidate OCR architectures on the 27 held-out core prose page
 
 ## 3. RQ2: End-to-End Extraction Performance & Error Propagation (C3)
 
-Evaluation of downstream Knowledge Graph extraction across the three designated quality tiers on the 27 test pages: Condition Oracle (Gold Text), Condition Strong OCR (`gemini_raw`), and Condition Weaker OCR (`tesseract_raw`).
+Evaluation of downstream Knowledge Graph extraction across the three designated quality tiers on the 27 test pages: Condition Oracle (Gold Text), Condition Strong OCR (`gemini_raw`), and Condition Weaker OCR (`tesseract_raw`). Non-parametric 95% bootstrap confidence intervals (1,000 page-level resamples, `seed=42`) for Strong OCR are Tier 1 $F_1 = 0.5557$ $[0.5278, 0.5859]$ and Tier 2 $F_1 = 0.5832$ $[0.5439, 0.6259]$; for Weaker OCR, Tier 1 $F_1 = 0.4909$ $[0.4746, 0.5081]$ and Tier 2 $F_1 = 0.5861$ $[0.5739, 0.5992]$.
 
 **Table 3A: End-to-End Extraction Performance Across OCR Quality Tiers (RQ2)**
 
@@ -81,10 +81,13 @@ Evaluation of downstream Knowledge Graph extraction across the three designated 
 
 ### 3.1 Three-Part Error Attribution (Decomposition of OCR Degradation)
 
-Mathematically guaranteed additive decomposition of end-to-end extraction loss:
+Let $F_{1,\text{Oracle}}$ denote extraction $F_1$ on clean gold text, $F_{1,\text{T1}}$ denote **Tier 1 (Strict Surface Match)** $F_1$ (requiring exact Unicode-NFC normalised, inflection-stripped string and ontology-type equality), and $F_{1,\text{T2}}$ denote **Tier 2 (Position-Aligned Structural Match)** $F_1$ (a strict superset of Tier 1 accepting character-aligned spans with projected $\text{IoU} \ge 0.5$ and matching ontology type, guaranteeing $F_{1,\text{T2}} \ge F_{1,\text{T1}}$). For every OCR condition, end-to-end degradation decomposes identically to four decimal places via:
+$$\text{Total OCR Cost} = F_{1,\text{Oracle}} - F_{1,\text{T1}}$$
+$$\text{Surface Spelling Loss} = F_{1,\text{T2}} - F_{1,\text{T1}}$$
+$$\text{Structural Comprehension Loss} = F_{1,\text{Oracle}} - F_{1,\text{T2}}$$
 $$\text{Total OCR Cost} = \text{Surface Spelling Loss} + \text{Structural Comprehension Loss}$$
 
-**Table 3C: Three-Part Error Attribution on Held-Out Test Set**
+**Table 3C: Three-Part Error Attribution on Held-Out Test Set (Uniform 4-Decimal Precision)**
 
 | Condition | Oracle $F_1$ | Tier 1 $F_1$ | Tier 2 $F_1$ | Total Cost | Surface Loss | Structural Loss |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
@@ -95,32 +98,35 @@ $$\text{Total OCR Cost} = \text{Surface Spelling Loss} + \text{Structural Compre
 
 ## 4. CER-Bin Analysis & Downstream F1 Predictor Evaluation
 
-**Table 5: Error Propagation Across CER Quality Bins on Held-Out Test Set**
+To evaluate error propagation across recognition-noise regimes, observations are pooled across both core OCR conditions on the 27 held-out test pages, yielding **$N = 54$ page–OCR-condition pairs** ($27\text{ unique test pages} \times 2\text{ core OCR systems}$: `gemini_raw` and `tesseract_raw`). Downstream $F_1$ drop is measured as $F_{1,\text{Oracle}} - F_{1,\text{T1}}$ per page–OCR pair.
 
-| CER Quality Tier | CER Threshold | Total Pages Evaluated | Mean Downstream $F_1$ Drop | Primary Degradation Driver |
-| :--- | :---: | :---: | :---: | :--- |
-| **Low CER** | $< 2.0\%$ | **27** | **44.43%** | Minor surface formatting and spacing |
-| **Moderate CER** | $2.0\% - 5.0\%$ | **0** | **0.00%** | Ligature corruption & boundary shifts |
-| **High CER** | $> 5.0\%$ | **27** | **50.91%** | Severe word fragmentation & hallucination |
+**Table 5: Error Propagation Across CER Quality Bins ($N = 54$ Page–OCR-Condition Pairs)**
 
-**Table 6: Downstream F1 Predictor Comparison & Significance**
+| CER Quality Tier | CER Threshold | Page–OCR Pairs ($n / 54$) | Strong / Weaker Split | Mean Tier 1 $F_1$ Drop | Primary Degradation Driver |
+| :--- | :---: | :---: | :---: | :---: | :--- |
+| **Low CER** | $< 2.0\%$ | **27** | 27 / 0 | **44.43%** | Minor surface formatting and spacing |
+| **Moderate CER** | $2.0\% - 5.0\%$ | **0** | 0 / 0 | **0.00%** | Ligature corruption & boundary shifts |
+| **High CER** | $> 5.0\%$ | **27** | 0 / 27 | **50.91%** | Severe word fragmentation & hallucination |
+| **Total Pooled** | **All Regimes** | **54** | **27 / 27** | **47.67%** | **$27\text{ pages} \times 2\text{ core OCR systems}$** |
 
-| Evaluation Metric | Pearson Correlation ($r$) with $F_1$ Drop | Significance / $p$-value | Predictive Assessment |
+**Table 6: Downstream F1 Predictor Comparison ($N = 54$ Page–OCR Pairs) & Paired Significance**
+
+| Evaluation Metric | Pearson $r$ with Tier 1 $F_1$ Drop | Two-Tailed $p$-value | Predictive Assessment |
 | :--- | :---: | :---: | :--- |
-| **Target Entity Accuracy** | **-0.4131** | $p < 0.001$ | **Strongest Predictor** of extraction quality |
-| **Average Page CER** | **0.5183** | $p < 0.001$ | Moderate general quality proxy |
-| **McNemar's Paired Test** | $\chi^2 = 134.0074$ | $p = \mathbf{0.000000}$ | Statistically significant difference ($p < 0.01$) |
+| **Average Page CER** | **0.5183** | $p = 0.000060$ ($< 0.001$) | **Strongest Linear Predictor** of overall extraction $F_1$ drop ($|r| = 0.5183$) |
+| **Target Entity Accuracy** | **-0.4131** | $p = 0.0019$ ($< 0.01$) | Statistically significant complementary diagnostic of factual entity survival |
+| **McNemar's Paired Test** | $\chi^2 = 134.0074$ | $p < 0.000001$ | Statistically significant Strong vs. Weaker OCR difference ($b = 136, c = 0$) |
 
 ---
 
 ## 5. Dev-to-Test Generalization Analysis & Key Takeaways
 
 1. **Rock-Solid Pipeline Generalization:**
-   Across all 27 held-out core prose pages in Chapters 2, 8, and 9, the performance metrics closely mirror the development set. Strong OCR (`gemini_raw`) retained stable extraction fidelity (Test Tier 2 F1 = **0.5832** vs. Dev Tier 2 F1 = **0.6108**), while Weaker OCR (`tesseract_raw`) exhibited the same characteristic degradation pattern (Test Tier 2 F1 = **0.5861** vs. Dev Tier 2 F1 = **0.5504**).
+   Across all 27 held-out core prose pages in Chapters 2, 8, and 9, the performance metrics closely mirror the development set. Strong OCR (`gemini_raw`) retained stable extraction fidelity (Test Tier 1 / Tier 2 $F_1 = \mathbf{0.5557} / \mathbf{0.5832}$ vs. Dev $\mathbf{0.5683} / \mathbf{0.6108}$), while Weaker OCR (`tesseract_raw`) exhibited severe strict-match degradation (Test Tier 1 $F_1 = \mathbf{0.4909}$ vs. Dev $\mathbf{0.4862}$) accompanied by a $9\times$ surge in unsupported evidence (`22.15%` vs. `2.48%`).
 2. **Confirmation of Error Attribution:**
-   Surface Spelling Loss accounts for **0.0952** in Tesseract on Test (vs. **0.0642** on Dev), proving that Tier 2 Position-Aligned Matching consistently recovers surface orthographic variance across unseen historical domains.
-3. **Target Entity Accuracy as Golden Metric:**
-   The empirical correlation between Target Entity Accuracy and downstream extraction degradation remained overwhelmingly dominant on the held-out test set ($r = -0.4131$ vs. $r = 0.5183$ for raw CER). This definitively confirms our thesis premise: optimizing OCR engines solely for character-level CER without verifying named entity preservation is suboptimal for downstream historical IE.
+   Surface Spelling Loss accounts for **0.0952** in Tesseract on Test (vs. **0.0642** on Dev) and only **0.0275** in Gemini, proving that Tier 2 Position-Aligned Matching consistently isolates surface orthographic variance from deeper structural comprehension loss across unseen historical domains.
+3. **Complementary Roles of Average Page CER and Target Entity Accuracy:**
+   Across all $N = 54$ pooled page–OCR observations, **Average Page CER is the stronger overall linear predictor of total downstream Tier 1 $F_1$ drop** ($r = 0.5183, p < 0.001$, compared with $r = -0.4131, p = 0.0019$ for Target Entity Accuracy, consistent with the Dev set where $|r_{\text{CER}}| = 0.2093 > |r_{\text{Target}}| = 0.1488$), because aggregate extraction $F_1$ spans relations, events, and non-target entities affected by sentence-wide prose noise. At the same time, **Target Entity Accuracy** remains indispensable as a domain-specific factual diagnostic, exposing catastrophic named-entity corruption (e.g., `PERSON` exact accuracy falling to `1.70%` under `tesseract_raw`) that aggregate CER alone does not disaggregate.
 4. **Final Protocol Adherence:**
    - [x] Code freeze verified prior to test unlock (`tag: v1.0-frozen-pre-test`).
    - [x] Fixed random seed (`seed: 42`) maintained.

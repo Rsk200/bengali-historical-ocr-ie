@@ -12,7 +12,7 @@ This report presents the complete empirical evaluation of our end-to-end histori
 
 ### Key Findings & Milestones:
 1. **Dev-Set Gold Standard & IAA:** Materialized 11 canonical gold files with 100% strict character-offset span validation (`gold_text[char_start:char_end] == name`). Dual-annotator agreement achieved **Mean Entity Relaxed F1 = 0.8779**, **Relation Tuple F1 = 0.8485**, **Event Slot F1 = 1.0000**, and **Cohen's Kappa = 0.9930**.
-2. **RQ1 (OCR Selection — C2):** Gemini 3.8 Flash (`gemini_raw`) demonstrated superior factual accuracy (Mean Target Accuracy = **100.00%**, Mean CER = **0.91%**), while Tesseract Raw (`tesseract_raw`) exhibited heavy degradation (Mean CER = **15.54%**, Mean Target Accuracy = **65.92%**). Thus, `gemini_raw` is confirmed as **Strong OCR** and `tesseract_raw` as **Weaker OCR**.
+2. **RQ1 (OCR Selection — C2):** Gemini 3.8 Flash (`gemini_raw`) demonstrated superior factual accuracy (Mean Target Accuracy = **99.02%**, Mean CER = **2.12%**), while Tesseract Raw (`tesseract_raw`) exhibited heavy degradation (Mean CER = **15.14%**, Mean Target Accuracy = **83.42%**, `PERSON` Accuracy = **68.07%**). Thus, `gemini_raw` is confirmed as **Strong OCR** and `tesseract_raw` as **Weaker OCR**.
 3. **RQ2 (End-to-End Error Propagation — C3):**
    - **Total OCR Cost:** 0.5138 in Tesseract vs 0.4317 in Gemini.
    - **Surface Spelling Loss:** Accounts for 0.0642 in Tesseract (and 0.0425 in Gemini), successfully recovered by Tier 2 Position-Aligned Matching.
@@ -99,10 +99,13 @@ Extraction performance across Oracle (clean gold text), Strong OCR (`gemini_raw`
 | **Weaker OCR (`tesseract_raw`)** | 0.5745 / 0.6323 | 0.0793 / 0.2086 | 0.3546 / 0.3546 | **21.89%** |
 
 ### 3.3 Three-Part Error Attribution
-Mathematically guaranteed decomposition:
+Let $F_{1,\text{Oracle}}$ denote extraction $F_1$ on clean gold text, $F_{1,\text{T1}}$ denote **Tier 1 (Strict Surface Match)** $F_1$, and $F_{1,\text{T2}}$ denote **Tier 2 (Position-Aligned Structural Match)** $F_1$ ($F_{1,\text{T2}} \ge F_{1,\text{T1}}$ guaranteed):
+$$\text{Total OCR Cost} = F_{1,\text{Oracle}} - F_{1,\text{T1}}$$
+$$\text{Surface Spelling Loss} = F_{1,\text{T2}} - F_{1,\text{T1}}$$
+$$\text{Structural Comprehension Loss} = F_{1,\text{Oracle}} - F_{1,\text{T2}}$$
 $$\text{Total OCR Cost} = \text{Surface Spelling Loss} + \text{Structural Comprehension Loss}$$
 
-**Table 3C: Three-Part Error Attribution (Decomposition of OCR Degradation)**
+**Table 3C: Three-Part Error Attribution (Uniform 4-Decimal Precision)**
 
 | Condition | Oracle $F_1$ | Tier 1 $F_1$ | Tier 2 $F_1$ | Total Cost | Surface Loss | Structural Loss |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
@@ -111,16 +114,17 @@ $$\text{Total OCR Cost} = \text{Surface Spelling Loss} + \text{Structural Compre
 
 *Dominant Bottlenecks: Strong OCR (`gemini_raw`) exhibits modest degradation (Total Cost = 0.4317), with surface spelling accounting for 0.0425. Weaker OCR (`tesseract_raw`) suffers substantial degradation (Total Cost = 0.5138), driven by both severe surface spelling corruption (0.0642) and structural comprehension failures (0.4496).*
 
-### 3.4 CER-Bin Analysis & Predictor Correlation
-- **CER Quality Bins:**
-  - **Low CER ($< 2\%$):** Mean extraction $F_1$ drop = **41.44%** (9 pages)
-  - **Moderate CER ($2\% - 5\%$):** Mean extraction $F_1$ drop = **52.01%** (2 pages)
-  - **High CER ($> 5\%$):** Mean extraction $F_1$ drop = **51.19%** (11 pages)
-- **Predictor Correlation:**
-  - Correlation between **Target Entity Accuracy** and Downstream $F_1$ Drop: $r = \mathbf{-0.1488}$
-  - Correlation between **Average Page CER** and Downstream $F_1$ Drop: $r = \mathbf{0.2093}$
-  - **Conclusion:** **Average CER** is the significantly superior predictor of downstream historical information extraction performance.
-- **McNemar's Paired Test:** $\chi^2 = 32.0294$, $p = \mathbf{0.000000}$ (statistically significant difference between Strong and Weaker OCR).
+### 3.4 CER-Bin Analysis & Predictor Correlation ($N = 22$ Page–OCR-Condition Pairs)
+Observations are pooled across the 2 core OCR conditions (`gemini_raw` and `tesseract_raw`) over the 11 Dev pages ($11 \times 2 = 22$ page–OCR-condition pairs):
+- **CER Quality Bins ($N = 22$ Page–OCR Pairs):**
+  - **Low CER ($< 2\%$):** Mean Tier 1 $F_1$ drop = **41.44%** (9 pairs: 9 Strong, 0 Weaker)
+  - **Moderate CER ($2\% - 5\%$):** Mean Tier 1 $F_1$ drop = **52.01%** (2 pairs: 1 Strong, 1 Weaker)
+  - **High CER ($> 5\%$):** Mean Tier 1 $F_1$ drop = **51.19%** (11 pairs: 1 Strong, 10 Weaker)
+- **Predictor Correlation ($N = 22$ Page–OCR Pairs):**
+  - Correlation between **Average Page CER** and Downstream Tier 1 $F_1$ Drop: $r = \mathbf{0.2093}$ (two-tailed $p = 0.3500$)
+  - Correlation between **Target Entity Accuracy** and Downstream Tier 1 $F_1$ Drop: $r = \mathbf{-0.1488}$ (two-tailed $p = 0.5087$)
+  - **Conclusion:** **Average CER** exhibits stronger linear correlation magnitude ($|r|$) with overall downstream $F_1$ drop, while Target Entity Accuracy serves as a domain-specific diagnostic for factual entity survival.
+- **McNemar's Paired Test:** $\chi^2 = 32.0294$, $p < 0.000001$ (statistically significant difference between Strong and Weaker OCR).
 
 ---
 

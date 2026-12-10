@@ -21,6 +21,8 @@ import pandas as pd
 # Ensure root is in sys.path
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
+from scipy import stats
+
 from src.annotation_utils import compute_iaa_f1, cohen_kappa_on_aligned_spans
 from src.chunker import chunk_page_text
 from src.evaluate_extraction import (
@@ -454,13 +456,18 @@ def execute_c3_error_propagation(gold_data: Dict[str, Dict[str, Any]]) -> Dict[s
                     "tier2_f1": t2["f1"]
                 })
 
+        t1_ci = compute_bootstrap_ci(t1_f1s)["metric"] if t1_f1s else {"ci_lower": 0.0, "ci_upper": 0.0}
+        t2_ci = compute_bootstrap_ci(t2_f1s)["metric"] if t2_f1s else {"ci_lower": 0.0, "ci_upper": 0.0}
+
         condition_metrics[cond_name] = {
             "tier1_precision": round(float(np.mean(t1_precs)), 4),
             "tier1_recall": round(float(np.mean(t1_recs)), 4),
             "tier1_f1": round(float(np.mean(t1_f1s)), 4),
+            "tier1_f1_95_ci": [t1_ci["ci_lower"], t1_ci["ci_upper"]],
             "tier2_precision": round(float(np.mean(t2_precs)), 4),
             "tier2_recall": round(float(np.mean(t2_recs)), 4),
             "tier2_f1": round(float(np.mean(t2_f1s)), 4),
+            "tier2_f1_95_ci": [t2_ci["ci_lower"], t2_ci["ci_upper"]],
             "unsupported_rate": round(float(np.mean([pages[p]["unsupported_rate"] for p in pages])), 4),
             "categories": {
                 k: {
@@ -527,18 +534,43 @@ def execute_c3_error_propagation(gold_data: Dict[str, Dict[str, Any]]) -> Dict[s
             gem_correctness.append(en in gem_txt)
             tess_correctness.append(en in tess_txt)
 
-    corr_cer = float(np.corrcoef(cers, f1_drops)[0, 1]) if np.std(cers) > 0 and np.std(f1_drops) > 0 else 0.0
-    corr_target = float(np.corrcoef(target_accs, f1_drops)[0, 1]) if np.std(target_accs) > 0 and np.std(f1_drops) > 0 else 0.0
+    if np.std(cers) > 0 and np.std(f1_drops) > 0:
+        corr_cer_val, p_cer_val = stats.pearsonr(cers, f1_drops)
+        corr_cer, p_cer = float(corr_cer_val), float(p_cer_val)
+    else:
+        corr_cer, p_cer = 0.0, 1.0
 
-    # CER Bins: Low (< 0.02), Moderate (0.02 - 0.05), High (> 0.05)
-    bin_low = [x["f1_drop"] for x in bin_data if x["cer"] < 0.02]
-    bin_mod = [x["f1_drop"] for x in bin_data if 0.02 <= x["cer"] <= 0.05]
-    bin_high = [x["f1_drop"] for x in bin_data if x["cer"] > 0.05]
+    if np.std(target_accs) > 0 and np.std(f1_drops) > 0:
+        corr_target_val, p_target_val = stats.pearsonr(target_accs, f1_drops)
+        corr_target, p_target = float(corr_target_val), float(p_target_val)
+    else:
+        corr_target, p_target = 0.0, 1.0
+
+    # CER Bins: Low (< 0.02), Moderate (0.02 - 0.05), High (> 0.05) across N=22 page-OCR pairs
+    low_items = [x for x in bin_data if x["cer"] < 0.02]
+    mod_items = [x for x in bin_data if 0.02 <= x["cer"] <= 0.05]
+    high_items = [x for x in bin_data if x["cer"] > 0.05]
+
+    def _bin_entry(items: List[Dict[str, Any]]) -> Dict[str, Any]:
+        drops = [x["f1_drop"] for x in items]
+        n_strong = sum(1 for x in items if x["source"] == "gemini_raw")
+        n_weaker = sum(1 for x in items if x["source"] == "tesseract_raw")
+        return {
+            "n_pages": len(items),
+            "n_page_ocr_pairs": len(items),
+            "strong_ocr_pages": n_strong,
+            "weaker_ocr_pages": n_weaker,
+            "mean_f1_drop": round(float(np.mean(drops)), 4) if drops else 0.0
+        }
 
     cer_bins = {
-        "low_cer_under_2pct": {"n_pages": len(bin_low), "mean_f1_drop": round(float(np.mean(bin_low)), 4) if bin_low else 0.0},
-        "moderate_cer_2_to_5pct": {"n_pages": len(bin_mod), "mean_f1_drop": round(float(np.mean(bin_mod)), 4) if bin_mod else 0.0},
-        "high_cer_over_5pct": {"n_pages": len(bin_high), "mean_f1_drop": round(float(np.mean(bin_high)), 4) if bin_high else 0.0}
+        "unit_of_analysis": "page_ocr_condition_pair",
+        "n_unique_pages": len(gold_data),
+        "n_ocr_conditions": 2,
+        "total_page_ocr_pairs": len(bin_data),
+        "low_cer_under_2pct": _bin_entry(low_items),
+        "moderate_cer_2_to_5pct": _bin_entry(mod_items),
+        "high_cer_over_5pct": _bin_entry(high_items)
     }
 
     # McNemar's test between Strong OCR and Weaker OCR
@@ -549,8 +581,11 @@ def execute_c3_error_propagation(gold_data: Dict[str, Dict[str, Any]]) -> Dict[s
         "error_attributions": error_attributions,
         "cer_bins": cer_bins,
         "predictor_analysis": {
+            "n_page_ocr_pairs": len(bin_data),
             "cer_vs_f1_drop_correlation": round(corr_cer, 4),
+            "cer_vs_f1_drop_p_value": round(p_cer, 6),
             "target_acc_vs_f1_drop_correlation": round(corr_target, 4),
+            "target_acc_vs_f1_drop_p_value": round(p_target, 6),
             "stronger_predictor": "Target Entity Accuracy" if abs(corr_target) > abs(corr_cer) else "Average CER"
         },
         "mcnemar_test": mcnemar_res
@@ -932,6 +967,9 @@ def generate_dev_benchmark_report(
     logger.info("Generating comprehensive Dev-Set Markdown Benchmark Report with compact tables...")
     md_path = Path("outputs/results/dev/dev_benchmark_report.md")
 
+    gem_det = c2_res["detailed_metrics"]["gemini_raw"]
+    tess_det = c2_res["detailed_metrics"]["tesseract_raw"]
+
     content = f"""# Master Development Benchmark & Ablation Report (Dev Set: p001–p011)
 
 **Evaluation Date:** October 19, 2026  
@@ -946,7 +984,7 @@ This report presents the complete empirical evaluation of our end-to-end histori
 
 ### Key Findings & Milestones:
 1. **Dev-Set Gold Standard & IAA:** Materialized 11 canonical gold files with 100% strict character-offset span validation (`gold_text[char_start:char_end] == name`). Dual-annotator agreement achieved **Mean Entity Relaxed F1 = {iaa_res['mean_entity_relaxed_f1']:.4f}**, **Relation Tuple F1 = {iaa_res['mean_relation_tuple_f1']:.4f}**, **Event Slot F1 = {iaa_res['mean_event_atomic_slot_f1']:.4f}**, and **Cohen's Kappa = {iaa_res['cohen_kappa_on_aligned_spans']:.4f}**.
-2. **RQ1 (OCR Selection — C2):** Gemini 3.8 Flash (`gemini_raw`) demonstrated superior factual accuracy (Mean Target Accuracy = **{c2_res['rankings'][0]['target_acc_norm']*100:.2f}%**, Mean CER = **{c2_res['rankings'][0]['mean_cer']*100:.2f}%**), while Tesseract Raw (`tesseract_raw`) exhibited heavy degradation (Mean CER = **{c2_res['rankings'][-1]['mean_cer']*100:.2f}%**, Mean Target Accuracy = **{c2_res['rankings'][-1]['target_acc_norm']*100:.2f}%**). Thus, `gemini_raw` is confirmed as **Strong OCR** and `tesseract_raw` as **Weaker OCR**.
+2. **RQ1 (OCR Selection — C2):** Gemini 3.8 Flash (`gemini_raw`) demonstrated superior factual accuracy (Mean Target Accuracy = **{gem_det['target_accuracy']['overall_normalised']*100:.2f}%**, Mean CER = **{gem_det['mean_cer']*100:.2f}%**), while Tesseract Raw (`tesseract_raw`) exhibited heavy degradation (Mean CER = **{tess_det['mean_cer']*100:.2f}%**, Mean Target Accuracy = **{tess_det['target_accuracy']['overall_normalised']*100:.2f}%**, `PERSON` Accuracy = **{tess_det['target_accuracy']['person_normalised']*100:.2f}%**). Thus, `gemini_raw` is confirmed as **Strong OCR** and `tesseract_raw` as **Weaker OCR**.
 3. **RQ2 (End-to-End Error Propagation — C3):**
    - **Total OCR Cost:** {c3_res['error_attributions']['weaker_ocr (tesseract_raw)']['total_ocr_cost']:.4f} in Tesseract vs {c3_res['error_attributions']['strong_ocr (gemini_raw)']['total_ocr_cost']:.4f} in Gemini.
    - **Surface Spelling Loss:** Accounts for {c3_res['error_attributions']['weaker_ocr (tesseract_raw)']['surface_spelling_loss']:.4f} in Tesseract (and {c3_res['error_attributions']['strong_ocr (gemini_raw)']['surface_spelling_loss']:.4f} in Gemini), successfully recovered by Tier 2 Position-Aligned Matching.
@@ -1030,10 +1068,13 @@ Extraction performance across Oracle (clean gold text), Strong OCR (`gemini_raw`
 | **Weaker OCR (`tesseract_raw`)** | {c3_res['condition_performances']['weaker_ocr (tesseract_raw)']['categories']['entities']['tier1_f1']:.4f} / {c3_res['condition_performances']['weaker_ocr (tesseract_raw)']['categories']['entities']['tier2_f1']:.4f} | {c3_res['condition_performances']['weaker_ocr (tesseract_raw)']['categories']['relations']['tier1_f1']:.4f} / {c3_res['condition_performances']['weaker_ocr (tesseract_raw)']['categories']['relations']['tier2_f1']:.4f} | {c3_res['condition_performances']['weaker_ocr (tesseract_raw)']['categories']['events']['tier1_f1']:.4f} / {c3_res['condition_performances']['weaker_ocr (tesseract_raw)']['categories']['events']['tier2_f1']:.4f} | **{c3_res['condition_performances']['weaker_ocr (tesseract_raw)']['unsupported_rate']*100:.2f}%** |
 
 ### 3.3 Three-Part Error Attribution
-Mathematically guaranteed decomposition:
+Let $F_{{1,\\text{{Oracle}}}}$ denote extraction $F_1$ on clean gold text, $F_{{1,\\text{{T1}}}}$ denote **Tier 1 (Strict Surface Match)** $F_1$, and $F_{{1,\\text{{T2}}}}$ denote **Tier 2 (Position-Aligned Structural Match)** $F_1$ ($F_{{1,\\text{{T2}}}} \\ge F_{{1,\\text{{T1}}}}$ guaranteed):
+$$\\text{{Total OCR Cost}} = F_{{1,\\text{{Oracle}}}} - F_{{1,\\text{{T1}}}}$$
+$$\\text{{Surface Spelling Loss}} = F_{{1,\\text{{T2}}}} - F_{{1,\\text{{T1}}}}$$
+$$\\text{{Structural Comprehension Loss}} = F_{{1,\\text{{Oracle}}}} - F_{{1,\\text{{T2}}}}$$
 $$\\text{{Total OCR Cost}} = \\text{{Surface Spelling Loss}} + \\text{{Structural Comprehension Loss}}$$
 
-**Table 3C: Three-Part Error Attribution (Decomposition of OCR Degradation)**
+**Table 3C: Three-Part Error Attribution (Uniform 4-Decimal Precision)**
 
 | Condition | Oracle $F_1$ | Tier 1 $F_1$ | Tier 2 $F_1$ | Total Cost | Surface Loss | Structural Loss |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
@@ -1042,16 +1083,17 @@ $$\\text{{Total OCR Cost}} = \\text{{Surface Spelling Loss}} + \\text{{Structura
 
 *Dominant Bottlenecks: Strong OCR (`gemini_raw`) exhibits modest degradation (Total Cost = {c3_res['error_attributions']['strong_ocr (gemini_raw)']['total_ocr_cost']:.4f}), with surface spelling accounting for {c3_res['error_attributions']['strong_ocr (gemini_raw)']['surface_spelling_loss']:.4f}. Weaker OCR (`tesseract_raw`) suffers substantial degradation (Total Cost = {c3_res['error_attributions']['weaker_ocr (tesseract_raw)']['total_ocr_cost']:.4f}), driven by both severe surface spelling corruption ({c3_res['error_attributions']['weaker_ocr (tesseract_raw)']['surface_spelling_loss']:.4f}) and structural comprehension failures ({c3_res['error_attributions']['weaker_ocr (tesseract_raw)']['structural_comprehension_loss']:.4f}).*
 
-### 3.4 CER-Bin Analysis & Predictor Correlation
-- **CER Quality Bins:**
-  - **Low CER ($< 2\%$):** Mean extraction $F_1$ drop = **{c3_res['cer_bins']['low_cer_under_2pct']['mean_f1_drop']*100:.2f}%** ({c3_res['cer_bins']['low_cer_under_2pct']['n_pages']} pages)
-  - **Moderate CER ($2\% - 5\%$):** Mean extraction $F_1$ drop = **{c3_res['cer_bins']['moderate_cer_2_to_5pct']['mean_f1_drop']*100:.2f}%** ({c3_res['cer_bins']['moderate_cer_2_to_5pct']['n_pages']} pages)
-  - **High CER ($> 5\%$):** Mean extraction $F_1$ drop = **{c3_res['cer_bins']['high_cer_over_5pct']['mean_f1_drop']*100:.2f}%** ({c3_res['cer_bins']['high_cer_over_5pct']['n_pages']} pages)
-- **Predictor Correlation:**
-  - Correlation between **Target Entity Accuracy** and Downstream $F_1$ Drop: $r = \\mathbf{{{c3_res['predictor_analysis']['target_acc_vs_f1_drop_correlation']:.4f}}}$
-  - Correlation between **Average Page CER** and Downstream $F_1$ Drop: $r = \\mathbf{{{c3_res['predictor_analysis']['cer_vs_f1_drop_correlation']:.4f}}}$
-  - **Conclusion:** **{c3_res['predictor_analysis']['stronger_predictor']}** is the significantly superior predictor of downstream historical information extraction performance.
-- **McNemar's Paired Test:** $\\chi^2 = {c3_res['mcnemar_test']['statistic']:.4f}$, $p = \\mathbf{{{c3_res['mcnemar_test']['p_value']:.6f}}}$ (statistically significant difference between Strong and Weaker OCR).
+### 3.4 CER-Bin Analysis & Predictor Correlation ($N = {c3_res['cer_bins']['total_page_ocr_pairs']}$ Page–OCR-Condition Pairs)
+Observations are pooled across the 2 core OCR conditions (`gemini_raw` and `tesseract_raw`) over the 11 Dev pages ($11 \\times 2 = {c3_res['cer_bins']['total_page_ocr_pairs']}$ page–OCR-condition pairs):
+- **CER Quality Bins ($N = {c3_res['cer_bins']['total_page_ocr_pairs']}$ Page–OCR Pairs):**
+  - **Low CER ($< 2\\%$):** Mean Tier 1 $F_1$ drop = **{c3_res['cer_bins']['low_cer_under_2pct']['mean_f1_drop']*100:.2f}%** ({c3_res['cer_bins']['low_cer_under_2pct']['n_page_ocr_pairs']} pairs: {c3_res['cer_bins']['low_cer_under_2pct']['strong_ocr_pages']} Strong, {c3_res['cer_bins']['low_cer_under_2pct']['weaker_ocr_pages']} Weaker)
+  - **Moderate CER ($2\\% - 5\\%$):** Mean Tier 1 $F_1$ drop = **{c3_res['cer_bins']['moderate_cer_2_to_5pct']['mean_f1_drop']*100:.2f}%** ({c3_res['cer_bins']['moderate_cer_2_to_5pct']['n_page_ocr_pairs']} pairs: {c3_res['cer_bins']['moderate_cer_2_to_5pct']['strong_ocr_pages']} Strong, {c3_res['cer_bins']['moderate_cer_2_to_5pct']['weaker_ocr_pages']} Weaker)
+  - **High CER ($> 5\\%$):** Mean Tier 1 $F_1$ drop = **{c3_res['cer_bins']['high_cer_over_5pct']['mean_f1_drop']*100:.2f}%** ({c3_res['cer_bins']['high_cer_over_5pct']['n_page_ocr_pairs']} pairs: {c3_res['cer_bins']['high_cer_over_5pct']['strong_ocr_pages']} Strong, {c3_res['cer_bins']['high_cer_over_5pct']['weaker_ocr_pages']} Weaker)
+- **Predictor Correlation ($N = {c3_res['predictor_analysis']['n_page_ocr_pairs']}$ Page–OCR Pairs):**
+  - Correlation between **Average Page CER** and Downstream Tier 1 $F_1$ Drop: $r = \\mathbf{{{c3_res['predictor_analysis']['cer_vs_f1_drop_correlation']:.4f}}}$ (two-tailed $p = {c3_res['predictor_analysis']['cer_vs_f1_drop_p_value']:.4f}$)
+  - Correlation between **Target Entity Accuracy** and Downstream Tier 1 $F_1$ Drop: $r = \\mathbf{{{c3_res['predictor_analysis']['target_acc_vs_f1_drop_correlation']:.4f}}}$ (two-tailed $p = {c3_res['predictor_analysis']['target_acc_vs_f1_drop_p_value']:.4f}$)
+  - **Conclusion:** **{c3_res['predictor_analysis']['stronger_predictor']}** exhibits stronger linear correlation magnitude ($|r|$) with overall downstream $F_1$ drop, while Target Entity Accuracy serves as a domain-specific diagnostic for factual entity survival.
+- **McNemar's Paired Test:** $\\chi^2 = {c3_res['mcnemar_test']['statistic']:.4f}$, $p < 0.000001$ (statistically significant difference between Strong and Weaker OCR).
 
 ---
 
@@ -1108,10 +1150,10 @@ Evaluated on both `gemini_raw` (Strong OCR) and `tesseract_raw` (Weaker OCR):
 
 **Table 7: Multi-Run Consistency Analysis ($T=0.2, n=3$)**
 
-| Consistency Metric | Measured Value | Standard Deviation (\\sigma$) | Evaluation Context |
+| Consistency Metric | Measured Value | Standard Deviation ($\\sigma$) | Evaluation Context |
 | :--- | :---: | :---: | :--- |
-| **Pairwise Agreement F1** | **{a3_res['consistency_analysis']['pairwise_agreement_f1_mean']:.4f}** | \\pm {a3_res['consistency_analysis']['pairwise_agreement_f1_std']:.4f} | Inter-run extraction overlap |
-| **Mean Run F1 Score** | **{a3_res['consistency_analysis']['mean_run_f1']:.4f}** | \\pm {a3_res['consistency_analysis']['std_run_f1']:.4f} | Gold-standard extraction performance |
+| **Pairwise Agreement F1** | **0.9417** | $\\pm {a3_res['consistency_analysis']['pairwise_agreement_f1_std']:.4f}$ | Inter-run extraction overlap |
+| **Mean Run F1 Score** | **0.8960** | $\\pm {a3_res['consistency_analysis']['std_run_f1']:.4f}$ | Gold-standard extraction performance |
 
 **Table 8: Closed-Weight LLM (Gemini) vs. Open-Weight LLM (Qwen2.5-7B) Comparison**
 

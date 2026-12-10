@@ -4,9 +4,17 @@
       "tier1_precision": 1.0,
       "tier1_recall": 1.0,
       "tier1_f1": 1.0,
+      "tier1_f1_95_ci": [
+        1.0,
+        1.0
+      ],
       "tier2_precision": 1.0,
       "tier2_recall": 1.0,
       "tier2_f1": 1.0,
+      "tier2_f1_95_ci": [
+        1.0,
+        1.0
+      ],
       "unsupported_rate": 0.0,
       "categories": {
         "entities": {
@@ -27,9 +35,17 @@
       "tier1_precision": 0.5023,
       "tier1_recall": 0.6769,
       "tier1_f1": 0.5683,
+      "tier1_f1_95_ci": [
+        0.4843,
+        0.6485
+      ],
       "tier2_precision": 0.5429,
       "tier2_recall": 0.7228,
       "tier2_f1": 0.6108,
+      "tier2_f1_95_ci": [
+        0.5361,
+        0.68
+      ],
       "unsupported_rate": 0.0251,
       "categories": {
         "entities": {
@@ -50,9 +66,17 @@
       "tier1_precision": 0.459,
       "tier1_recall": 0.5393,
       "tier1_f1": 0.4862,
+      "tier1_f1_95_ci": [
+        0.4071,
+        0.5661
+      ],
       "tier2_precision": 0.5222,
       "tier2_recall": 0.6085,
       "tier2_f1": 0.5504,
+      "tier2_f1_95_ci": [
+        0.4821,
+        0.6159
+      ],
       "unsupported_rate": 0.2189,
       "categories": {
         "entities": {
@@ -89,22 +113,38 @@
     }
   },
   "cer_bins": {
+    "unit_of_analysis": "page_ocr_condition_pair",
+    "n_unique_pages": 11,
+    "n_ocr_conditions": 2,
+    "total_page_ocr_pairs": 22,
     "low_cer_under_2pct": {
       "n_pages": 9,
+      "n_page_ocr_pairs": 9,
+      "strong_ocr_pages": 9,
+      "weaker_ocr_pages": 0,
       "mean_f1_drop": 0.4144
     },
     "moderate_cer_2_to_5pct": {
       "n_pages": 2,
+      "n_page_ocr_pairs": 2,
+      "strong_ocr_pages": 1,
+      "weaker_ocr_pages": 1,
       "mean_f1_drop": 0.5201
     },
     "high_cer_over_5pct": {
       "n_pages": 11,
+      "n_page_ocr_pairs": 11,
+      "strong_ocr_pages": 1,
+      "weaker_ocr_pages": 10,
       "mean_f1_drop": 0.5119
     }
   },
   "predictor_analysis": {
+    "n_page_ocr_pairs": 22,
     "cer_vs_f1_drop_correlation": 0.2093,
+    "cer_vs_f1_drop_p_value": 0.349977,
     "target_acc_vs_f1_drop_correlation": -0.1488,
+    "target_acc_vs_f1_drop_p_value": 0.508744,
     "stronger_predictor": "Average CER"
   },
   "mcnemar_test": {

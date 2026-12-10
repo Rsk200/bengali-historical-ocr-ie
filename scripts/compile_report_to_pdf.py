@@ -1,18 +1,32 @@
 #!/usr/bin/env python3
 """
-Compiles markdown benchmark reports into publication-ready PDFs.
-Uses Microsoft Edge / Google Chrome headless rendering engine for flawless Bengali Unicode ligature support.
-Supports both Dev Set (outputs/results/dev/dev_benchmark_report.md) and
-Test Set (outputs/results/test/final_test_benchmark_report.md).
+Compiles benchmark reports into publication-ready academic PDFs.
+Prefers MiKTeX pdflatex on .tex sources (producing booktabs academic PDFs matching supervisor format),
+with automatic fallback to Microsoft Edge / Chrome headless HTML-to-PDF rendering.
+Synchronizes compiled PDFs and Markdown sources across Work/outputs/results/,
+the parent Thesis work OCR/ folder, and the conversation artifact directory.
 """
 
+import os
 from pathlib import Path
 import shutil
 import subprocess
 import sys
-import markdown
 
 ART_DIR = Path("C:/Users/Yaad/.gemini/antigravity/brain/741db29d-032f-4cf6-88f8-879ce460bd3a")
+
+
+def locate_pdflatex():
+    candidates = [
+        shutil.which("pdflatex"),
+        r"C:\Users\Yaad\AppData\Local\Programs\MiKTeX\miktex\bin\x64\pdflatex.exe",
+        r"C:\Program Files\MiKTeX\miktex\bin\x64\pdflatex.exe",
+    ]
+    for c in candidates:
+        if c and Path(c).exists():
+            return str(c)
+    return None
+
 
 def locate_browser():
     candidates = [
@@ -24,7 +38,43 @@ def locate_browser():
     for c in candidates:
         if Path(c).exists():
             return c
-    raise FileNotFoundError("Neither Microsoft Edge nor Google Chrome found for headless PDF generation.")
+    return None
+
+
+def compile_tex_with_pdflatex(tex_path: Path, pdf_dest_path: Path, pdflatex_exe: str) -> bool:
+    if not tex_path.exists():
+        return False
+
+    work_dir = tex_path.parent
+    job_name = pdf_dest_path.stem
+
+    for pass_num in (1, 2):
+        cmd = [pdflatex_exe]
+        if "miktex" in pdflatex_exe.lower():
+            cmd.append("--enable-installer")
+        cmd.extend([
+            "-interaction=nonstopmode",
+            "-halt-on-error",
+            f"-jobname={job_name}",
+            tex_path.name,
+        ])
+        res = subprocess.run(cmd, cwd=str(work_dir), capture_output=True, text=True, encoding="utf-8", errors="replace")
+        if res.returncode != 0:
+            print(f"[pdflatex pass {pass_num}] Failed on {tex_path.name} (code {res.returncode}):")
+            print(res.stdout[-2000:])
+            return False
+
+    # Clean auxiliary files
+    for ext in (".aux", ".log", ".out", ".toc"):
+        aux_f = work_dir / f"{job_name}{ext}"
+        if aux_f.exists():
+            try:
+                aux_f.unlink()
+            except OSError:
+                pass
+
+    return pdf_dest_path.exists()
+
 
 def clean_latex_for_html(md_content: str) -> str:
     return (
@@ -35,6 +85,7 @@ def clean_latex_for_html(md_content: str) -> str:
         .replace(r"\kappa", "κ")
         .replace(r"\chi", "χ")
         .replace(r"\sigma", "σ")
+        .replace(r"\times", "×")
         .replace(r"\mathbf", "")
         .replace(r"\text{Total OCR Cost}", "Total OCR Cost")
         .replace(r"\text{Surface Spelling Loss}", "Surface Spelling Loss")
@@ -43,119 +94,13 @@ def clean_latex_for_html(md_content: str) -> str:
         .replace(r"$", "")
     )
 
-def compile_report(md_path: Path, html_path: Path, pdf_path: Path, title: str, browser_exe: str):
-    if not md_path.exists():
-        raise FileNotFoundError(f"Markdown report not found: {md_path}")
 
+def compile_md_with_browser(md_path: Path, html_path: Path, pdf_path: Path, title: str, browser_exe: str) -> bool:
+    import markdown
     md_content = md_path.read_text(encoding="utf-8")
-    md_content_clean = clean_latex_for_html(md_content)
-    body = markdown.markdown(md_content_clean, extensions=["tables", "fenced_code", "nl2br"])
-
-    html_content = f"""<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<title>{title}</title>
-<style>
-  @page {{
-    size: A4 portrait;
-    margin: 18mm 14mm 18mm 14mm;
-    @bottom-center {{
-      content: "Page " counter(page) " of " counter(pages);
-      font-size: 8.5pt;
-      color: #6b7280;
-    }}
-  }}
-  body {{
-    font-family: 'Segoe UI', system-ui, -apple-system, 'Noto Sans Bengali', 'SolaimanLipi', 'Kalpurush', sans-serif;
-    color: #1f2937;
-    line-height: 1.55;
-    font-size: 10pt;
-    background: #fff;
-    margin: 0;
-    padding: 0;
-  }}
-  h1 {{
-    color: #111827;
-    font-size: 17pt;
-    border-bottom: 2.5px solid #2563eb;
-    padding-bottom: 6px;
-    margin-top: 0;
-    margin-bottom: 10px;
-    letter-spacing: -0.02em;
-  }}
-  h2 {{
-    color: #1e40af;
-    font-size: 12.5pt;
-    border-bottom: 1px solid #e5e7eb;
-    padding-bottom: 4px;
-    margin-top: 18px;
-    margin-bottom: 8px;
-    page-break-after: avoid;
-  }}
-  h3 {{
-    color: #1f2937;
-    font-size: 10.5pt;
-    margin-top: 13px;
-    margin-bottom: 6px;
-    page-break-after: avoid;
-  }}
-  p, li {{
-    color: #374151;
-    font-size: 9.5pt;
-  }}
-  strong {{
-    color: #111827;
-  }}
-  table {{
-    width: 100%;
-    border-collapse: collapse;
-    margin: 12px 0 16px 0;
-    font-size: 8.5pt;
-    page-break-inside: avoid;
-  }}
-  th, td {{
-    border: 1px solid #d1d5db;
-    padding: 5px 6.5px;
-    text-align: left;
-  }}
-  th {{
-    background-color: #f3f4f6;
-    color: #111827;
-    font-weight: 600;
-  }}
-  tr:nth-child(even) {{
-    background-color: #f9fafb;
-  }}
-  hr {{
-    border: none;
-    border-top: 1px solid #e5e7eb;
-    margin: 14px 0;
-  }}
-  code {{
-    font-family: Consolas, 'Courier New', Monaco, monospace;
-    background-color: #f3f4f6;
-    padding: 1px 4px;
-    border-radius: 3px;
-    font-size: 8.5pt;
-    color: #b91c1c;
-  }}
-  ul {{
-    padding-left: 22px;
-    margin: 8px 0;
-  }}
-  li {{
-    margin-bottom: 4px;
-  }}
-</style>
-</head>
-<body>
-{body}
-</body>
-</html>
-"""
+    body = markdown.markdown(clean_latex_for_html(md_content), extensions=["tables", "fenced_code", "nl2br"])
+    html_content = f"<!DOCTYPE html><html><head><meta charset='UTF-8'><title>{title}</title></head><body>{body}</body></html>"
     html_path.write_text(html_content, encoding="utf-8")
-    print(f"Generated HTML: {html_path}")
 
     cmd = [
         browser_exe,
@@ -166,48 +111,76 @@ def compile_report(md_path: Path, html_path: Path, pdf_path: Path, title: str, b
         f"--print-to-pdf={pdf_path.resolve()}",
         str(html_path.resolve())
     ]
-    res = subprocess.run(cmd, capture_output=True, text=True)
-    if res.returncode != 0:
-        print(f"Warning: Renderer exited with code {res.returncode}: {res.stderr}")
+    subprocess.run(cmd, capture_output=True, text=True)
+    return pdf_path.exists()
 
-    if pdf_path.exists():
-        size_kb = pdf_path.stat().st_size / 1024
-        print(f"Successfully compiled PDF: {pdf_path} ({size_kb:.1f} KB)")
-        if ART_DIR.exists():
-            dest = ART_DIR / pdf_path.name
-            shutil.copy2(pdf_path, dest)
-            print(f"Synchronized PDF to artifact directory: {dest}")
-    else:
-        print(f"Error: PDF file {pdf_path} was not created.")
 
 def main():
     root_dir = Path(__file__).resolve().parent.parent
+    parent_thesis_dir = root_dir.parent
+    pdflatex_exe = locate_pdflatex()
     browser_exe = locate_browser()
-    print(f"Using browser renderer: {browser_exe}")
+
+    print(f"LaTeX compiler: {pdflatex_exe or 'NOT FOUND'}")
+    print(f"Browser fallback: {browser_exe or 'NOT FOUND'}")
 
     targets = [
         {
+            "name": "dev",
+            "tex": root_dir / "outputs" / "results" / "dev" / "final_dev_benchmark_report.tex",
             "md": root_dir / "outputs" / "results" / "dev" / "dev_benchmark_report.md",
             "html": root_dir / "outputs" / "results" / "dev" / "dev_benchmark_report.html",
             "pdf": root_dir / "outputs" / "results" / "dev" / "dev_benchmark_report.pdf",
-            "title": "Master Development Benchmark & Ablation Report (Dev Set: p001–p011)"
+            "parent_pdf": parent_thesis_dir / "final_dev_benchmark_report.pdf",
+            "title": "Master Development Benchmark & Ablation Report (Dev Set: p001-p011)"
         },
         {
+            "name": "test",
+            "tex": root_dir / "outputs" / "results" / "test" / "final_test_benchmark_report.tex",
             "md": root_dir / "outputs" / "results" / "test" / "final_test_benchmark_report.md",
             "html": root_dir / "outputs" / "results" / "test" / "final_test_benchmark_report.html",
             "pdf": root_dir / "outputs" / "results" / "test" / "final_test_benchmark_report.pdf",
+            "parent_pdf": parent_thesis_dir / "final_test_benchmark_report.pdf",
             "title": "Final Master Benchmark Report on Held-Out Test Set"
         }
     ]
 
-    # If specific target requested via argv
     filter_arg = sys.argv[1].lower() if len(sys.argv) > 1 else None
     for t in targets:
-        if filter_arg:
-            if filter_arg not in str(t["md"]).lower():
-                continue
-        print(f"\n--- Compiling {t['md'].name} ---")
-        compile_report(t["md"], t["html"], t["pdf"], t["title"], browser_exe)
+        if filter_arg and filter_arg not in t["name"]:
+            continue
+
+        print(f"\n--- Compiling {t['name'].upper()} Report ---")
+        compiled = False
+        if pdflatex_exe and t["tex"].exists():
+            compiled = compile_tex_with_pdflatex(t["tex"], t["pdf"], pdflatex_exe)
+            if compiled:
+                print(f"[pdflatex] Compiled academic LaTeX PDF: {t['pdf']} ({t['pdf'].stat().st_size / 1024:.1f} KB)")
+
+        if not compiled:
+            if not browser_exe:
+                raise RuntimeError(f"Failed to compile {t['pdf']}: neither pdflatex nor headless browser succeeded.")
+            compiled = compile_md_with_browser(t["md"], t["html"], t["pdf"], t["title"], browser_exe)
+            print(f"[browser] Compiled HTML->PDF: {t['pdf']} ({t['pdf'].stat().st_size / 1024:.1f} KB)")
+
+        if compiled and t["pdf"].exists():
+            # Also save final_dev_benchmark_report.pdf alias if dev
+            if t["name"] == "dev":
+                alias_pdf = t["pdf"].parent / "final_dev_benchmark_report.pdf"
+                shutil.copy2(t["pdf"], alias_pdf)
+            # Sync to parent Thesis work OCR folder
+            if parent_thesis_dir.exists():
+                shutil.copy2(t["pdf"], t["parent_pdf"])
+                print(f"Synchronized to parent thesis folder: {t['parent_pdf']}")
+            # Sync PDF and MD to artifact directory
+            if ART_DIR.exists():
+                shutil.copy2(t["pdf"], ART_DIR / t["pdf"].name)
+                if t["name"] == "dev":
+                    shutil.copy2(t["pdf"], ART_DIR / "final_dev_benchmark_report.pdf")
+                if t["md"].exists():
+                    shutil.copy2(t["md"], ART_DIR / t["md"].name)
+                print(f"Synchronized PDF & MD to artifact directory: {ART_DIR / t['pdf'].name}")
+
 
 if __name__ == "__main__":
     main()

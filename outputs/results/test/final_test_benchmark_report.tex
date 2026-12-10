@@ -1,0 +1,274 @@
+\documentclass[10pt,a4paper]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{mathptmx}
+\usepackage[scaled=0.86]{helvet}
+\usepackage{courier}
+\usepackage[a4paper,top=22mm,bottom=22mm,left=18mm,right=18mm,headheight=14pt]{geometry}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{tabularx}
+\usepackage{xcolor}
+\usepackage{amsmath,amssymb}
+\usepackage{fancyhdr}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{float}
+\usepackage[font=small,labelfont=bf,labelsep=period,skip=5pt]{caption}
+\usepackage[colorlinks=true,linkcolor=navyblue,urlcolor=navyblue]{hyperref}
+
+\definecolor{navyblue}{RGB}{27,54,93}
+\definecolor{rulegray}{RGB}{120,130,145}
+
+% Running headers and footers matching original report style
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\texttt{final\_test\_benchmark\_report}}
+\fancyhead[R]{\small Held-Out Test Set Evaluation}
+\fancyfoot[C]{\small\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Section formatting with navy color and full-width bottom rule
+\titleformat{\section}
+  {\large\bfseries\color{navyblue}}
+  {\thesection}{0.6em}{}
+  [\vspace{-0.55em}\textcolor{navyblue}{\rule{\textwidth}{0.45pt}}]
+\titlespacing*{\section}{0pt}{14pt}{7pt}
+
+\titleformat{\subsection}
+  {\normalsize\bfseries\color{navyblue}}
+  {\thesubsection}{0.6em}{}
+\titlespacing*{\subsection}{0pt}{11pt}{5pt}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\setlength{\emergencystretch}{1.5em}
+
+\begin{document}
+
+% Title Block
+\noindent\rule{\textwidth}{0.9pt}
+\begin{center}
+  \vspace{3pt}
+  {\LARGE\bfseries\color{navyblue} final\_test\_benchmark\_report}\\[6pt]
+  {\large Benchmark Report on the Held-Out Test Set\\[-1pt]
+  (27 Core Prose Pages)}
+  \vspace{3pt}
+\end{center}
+\noindent\rule{\textwidth}{0.9pt}
+
+\vspace{6pt}
+\noindent
+\begin{tabular}{@{}p{3.9cm}p{12.9cm}@{}}
+  \textbf{Evaluation Date} & October 20, 2026 \\[3pt]
+  \textbf{Scope} & 27 held-out core prose pages: Chapter 2 (\texttt{p014}--\texttt{p024}), Chapter 8 (\texttt{p098}--\texttt{p105}), and Chapter 9 (\texttt{p107}--\texttt{p114}) \\[3pt]
+  \textbf{Security Status} & Code freeze verified (\texttt{v1.0-frozen-pre-test}); single locked evaluation executed (\texttt{allow\_test=True}) \\[3pt]
+  \textbf{Designated Baselines} & Strong OCR = \texttt{gemini\_raw}; Weaker OCR = \texttt{tesseract\_raw}
+\end{tabular}
+
+% ==============================================================================
+\section{Full-Corpus Gold Standard and Inter-Annotator Agreement (38 Pages)}
+% ==============================================================================
+
+This benchmark evaluates the complete, frozen information extraction architecture on real scanned Bengali textbook pages. All evaluations are grounded in the canonical, character-offset Gold Standard across all 38 core prose pages (11 Dev + 27 Test).
+
+\begin{table}[H]
+\centering
+\caption{Full-corpus Gold Standard and inter-annotator agreement (IAA).}
+\small
+\begin{tabular}{@{}lcl@{}}
+\toprule
+\textbf{Metric Measured} & \textbf{Value} & \textbf{Benchmark Description} \\
+\midrule
+Total Corpus Pages & 38 & 11 Dev (\texttt{ch01}) + 27 Test (\texttt{ch02}, \texttt{ch08}, \texttt{ch09}) \\
+Total Gold Entities & 383 & PERSON, DATE/PERIOD, LOCATION, ORG, EVENT, DOC \\
+Total Gold Relations & 74 & Directed triples across 10 ontology types \\
+Total Gold Event Frames & 38 & Multi-slot historical event structures \\
+\midrule
+Entity Exact Span F1 & 0.9339 & Exact character start and end boundary match \\
+Entity Relaxed Span F1 & 0.9647 & $\text{IoU} \ge 0.8$ or suffix-stripped stem equality \\
+Relation Tuple F1 & 0.9561 & Directed (\texttt{head\_stem}, \texttt{relation\_type}, \texttt{tail\_stem}) \\
+Event Atomic Slot F1 & 1.0000 & Exact match on trigger, date, and location \\
+Event Descriptive Slot F1 & 0.9737 & Token overlap $\text{IoU} \ge 0.5$ on causes and consequences \\
+\midrule
+Cohen's Kappa ($\kappa$) & 0.9627 & Categorical label agreement on aligned spans \\
+Aligned Spans Evaluated & 383 & Total evaluated span pairs across corpus \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+% ==============================================================================
+\section{RQ1: OCR Character and Word Error Rates on the Held-Out Test Set (C2)}
+% ==============================================================================
+
+All candidate OCR architectures were evaluated on the 27 held-out core prose pages using joint recognition criteria: mean and median CER, mean WER (with non-parametric 95\% bootstrap confidence intervals computed over 1,000 page-level resamples at \texttt{seed=42}), and target-entity factual accuracy.
+
+\begin{table}[H]
+\centering
+\caption{OCR recognition error rates on the held-out test set with 95\% bootstrap confidence intervals (RQ1).}
+\small
+\setlength{\tabcolsep}{5pt}
+\begin{tabular}{@{}lccccc@{}}
+\toprule
+\textbf{OCR System} & \textbf{Mean CER (95\% CI)} & \textbf{Median CER} & \textbf{Mean WER (95\% CI)} & \textbf{Comp.} & \textbf{Selected} \\
+\midrule
+\texttt{qwen\_vl} & 0.30\% [0.23, 0.42] & 0.31\% & 3.71\% [3.21, 4.17] & 0.9939 & Ablation \\
+\texttt{gemini\_raw} & 1.31\% [1.22, 1.40] & 1.42\% & 19.34\% [17.82, 20.71] & 0.9869 & \textbf{Strong OCR} \\
+\texttt{marker\_ocr} & 4.15\% [3.99, 4.28] & 4.33\% & 5.56\% [5.33, 5.76] & 0.9585 & Ablation \\
+\texttt{easyocr} & 4.28\% [4.09, 4.47] & 4.10\% & 31.25\% [30.00, 32.40] & 0.8964 & Ablation \\
+\texttt{surya} & 5.94\% [5.71, 6.16] & 5.84\% & 40.56\% [38.95, 42.09] & 0.7135 & Ablation \\
+\texttt{tesseract\_preproc} & 3.61\% [3.51, 3.71] & 3.56\% & 45.75\% [43.77, 47.59] & 0.6350 & Ablation \\
+\texttt{tesseract\_raw} & 11.10\% [10.81, 11.36] & 10.78\% & 73.06\% [71.07, 74.85] & 0.1941 & \textbf{Weaker OCR} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[H]
+\centering
+\caption{Target-based factual recognition accuracy (\%) on the held-out test set.}
+\small
+\setlength{\tabcolsep}{7pt}
+\begin{tabular}{@{}lcccccc@{}}
+\toprule
+\textbf{OCR System} & \textbf{Raw} & \textbf{Norm (95\% CI)} & \textbf{Stemmed} & \textbf{PERSON} & \textbf{DATE} & \textbf{LOC} \\
+\midrule
+\texttt{qwen\_vl} & 99.69 & 99.69 [99.07, 100.0] & 99.69 & 100.00 & 93.75 & 100.00 \\
+\texttt{gemini\_raw} & 100.00 & 100.00 [100.0, 100.0] & 100.00 & 100.00 & 100.00 & 100.00 \\
+\texttt{marker\_ocr} & 100.00 & 100.00 [100.0, 100.0] & 100.00 & 100.00 & 100.00 & 100.00 \\
+\texttt{easyocr} & 93.65 & 93.65 [90.02, 97.17] & 95.38 & 93.83 & 89.58 & 94.79 \\
+\texttt{surya} & 75.86 & 75.86 [71.12, 79.92] & 77.58 & 85.71 & 87.50 & 86.46 \\
+\texttt{tesseract\_preproc} & 65.88 & 65.88 [60.79, 71.03] & 65.88 & 56.70 & 28.12 & 91.32 \\
+\texttt{tesseract\_raw} & 21.83 & 21.83 [17.48, 25.58] & 28.88 & 1.70 & 56.25 & 41.67 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+% ==============================================================================
+\section{RQ2: End-to-End Extraction Performance and Error Propagation (C3)}
+% ==============================================================================
+
+Downstream Knowledge Graph extraction was evaluated across three designated quality tiers on the 27 test pages: Condition Oracle (Gold Text), Condition Strong OCR (\texttt{gemini\_raw}), and Condition Weaker OCR (\texttt{tesseract\_raw}). All precision, recall, and $F_1$ figures are reported to uniform four-decimal precision.
+
+\begin{table}[H]
+\centering
+\caption{End-to-end extraction performance across OCR quality tiers with 95\% bootstrap CIs on $F_1$ (RQ2).}
+\footnotesize
+\setlength{\tabcolsep}{3.8pt}
+\begin{tabular}{@{}lcccccc@{}}
+\toprule
+ & \multicolumn{3}{c}{\textbf{Tier 1 (Strict Surface)}} & \multicolumn{3}{c}{\textbf{Tier 2 (Position-Aligned)}} \\
+\cmidrule(lr){2-4} \cmidrule(lr){5-7}
+\textbf{Experimental Condition} & \textbf{Prec} & \textbf{Rec} & \textbf{F1 (95\% CI)} & \textbf{Prec} & \textbf{Rec} & \textbf{F1 (95\% CI)} \\
+\midrule
+Oracle (Gold Text) & 1.0000 & 1.0000 & 1.0000 [1.0000, 1.0000] & 1.0000 & 1.0000 & 1.0000 [1.0000, 1.0000] \\
+Strong OCR (\texttt{gemini\_raw}) & 0.5349 & 0.5794 & 0.5557 [0.5278, 0.5859] & 0.5620 & 0.6072 & 0.5832 [0.5439, 0.6259] \\
+Weaker OCR (\texttt{tesseract\_raw}) & 0.4522 & 0.5435 & 0.4909 [0.4746, 0.5081] & 0.5385 & 0.6506 & 0.5861 [0.5739, 0.5992] \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[H]
+\centering
+\caption{Category-specific extraction F1 breakdown (Tier 1 / Tier 2) and hallucination rate.}
+\small
+\setlength{\tabcolsep}{6.5pt}
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+\textbf{Experimental Condition} & \textbf{Entity (T1 / T2)} & \textbf{Relation (T1 / T2)} & \textbf{Event (T1 / T2)} & \textbf{Unsupported Evidence Rate} \\
+\midrule
+Oracle (Gold Text) & 1.0000 / 1.0000 & 1.0000 / 1.0000 & 1.0000 / 1.0000 & 0.00\% \\
+Strong OCR (\texttt{gemini\_raw}) & 0.5046 / 0.5411 & 0.3111 / 0.3111 & 1.0000 / 1.0000 & 2.48\% \\
+Weaker OCR (\texttt{tesseract\_raw}) & 0.4466 / 0.5633 & 0.2222 / 0.2222 & 1.0000 / 1.0000 & 22.15\% \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Three-Part Error Attribution (Formal Definitions and Exact Decomposition)}
+
+Let $F_{1,\text{Oracle}}$ denote extraction $F_1$ on clean human-verified gold text. The two matching tiers are defined as:
+\begin{itemize}[leftmargin=18pt,itemsep=2pt,topsep=2pt]
+  \item \textbf{Tier 1 ($F_{1,\text{T1}}$, Strict Surface Match):} Requires exact one-to-one equality on Unicode-NFC normalised, Bangla inflection-stripped surface strings and ontology types/roles.
+  \item \textbf{Tier 2 ($F_{1,\text{T2}}$, Position-Aligned Structural Match):} Defined strictly as a superset of Tier 1 that additionally accepts predictions whose character-aligned \texttt{evidence\_span} projects onto the gold span with $\text{IoU} \ge 0.5$ and carries the correct ontology type, isolating OCR spelling distortion and guaranteeing $F_{1,\text{T2}} \ge F_{1,\text{T1}}$.
+\end{itemize}
+For every OCR condition, end-to-end degradation decomposes identically via the exact four-decimal identities:
+\begin{align}
+  \text{Total OCR Cost} &= F_{1,\text{Oracle}} - F_{1,\text{T1}}, \label{eq:total}\\
+  \text{Surface Spelling Loss} &= F_{1,\text{T2}} - F_{1,\text{T1}}, \label{eq:surface}\\
+  \text{Structural Comprehension Loss} &= F_{1,\text{Oracle}} - F_{1,\text{T2}}, \label{eq:structural}\\
+  \text{Total OCR Cost} &= \text{Surface Spelling Loss} + \text{Structural Comprehension Loss}. \label{eq:sum}
+\end{align}
+
+\begin{table}[H]
+\centering
+\caption{Three-part error attribution on the held-out test set (uniform four-decimal precision; $\text{Total} = \text{Surface} + \text{Structural}$).}
+\small
+\setlength{\tabcolsep}{5.8pt}
+\begin{tabular}{@{}lcccccc@{}}
+\toprule
+\textbf{Condition} & \textbf{Oracle F1} & \textbf{Tier 1 F1} & \textbf{Tier 2 F1} & \textbf{Total Cost} & \textbf{Surface Loss} & \textbf{Structural Loss} \\
+\midrule
+Strong OCR (\texttt{gemini\_raw}) & 1.0000 & 0.5557 & 0.5832 & 0.4443 & 0.0275 & 0.4168 \\
+Weaker OCR (\texttt{tesseract\_raw}) & 1.0000 & 0.4909 & 0.5861 & 0.5091 & 0.0952 & 0.4139 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+% ==============================================================================
+\section{CER-Bin Analysis and Downstream F1 Predictor Evaluation}
+% ==============================================================================
+
+To evaluate error propagation across recognition-noise regimes, page-level observations are pooled across both core OCR conditions on the 27 held-out test pages, forming an explicit denominator of \textbf{$N = 54$ page--OCR-condition pairs} ($27\text{ unique test pages} \times 2\text{ core OCR systems}$: \texttt{gemini\_raw} and \texttt{tesseract\_raw}). All 27 \texttt{gemini\_raw} observations fall in the Low-CER regime ($< 2.0\%$), whereas all 27 \texttt{tesseract\_raw} observations fall in the High-CER regime ($> 5.0\%$).
+
+\begin{table}[H]
+\centering
+\caption{Error propagation across CER quality bins over $N = 54$ pooled page--OCR-condition pairs ($27\text{ test pages} \times 2\text{ core OCR systems}$).}
+\footnotesize
+\setlength{\tabcolsep}{4.2pt}
+\begin{tabularx}{\textwidth}{@{}llcccX@{}}
+\toprule
+\textbf{CER Bin} & \textbf{CER Range} & \textbf{Pairs ($n/54$)} & \textbf{Strong / Weaker} & \textbf{Mean T1 F1 Drop} & \textbf{Primary Degradation Driver} \\
+\midrule
+Low & $< 2.0\%$ & 27 & 27 / 0 & 44.43\% & Minor surface formatting and spacing \\
+Moderate & $2.0\text{--}5.0\%$ & 0 & 0 / 0 & 0.00\% & Ligature corruption and boundary shifts \\
+High & $> 5.0\%$ & 27 & 0 / 27 & 50.91\% & Severe word fragmentation and hallucination \\
+\midrule
+\textbf{Total Pooled} & \textbf{All Regimes} & \textbf{54} & \textbf{27 / 27} & \textbf{47.67\%} & \textbf{27 unique test pages $\times$ 2 OCR conditions} \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\begin{table}[H]
+\centering
+\caption{Downstream Tier 1 F1-drop predictor comparison ($N = 54$ page--OCR-condition pairs) and paired McNemar significance.}
+\small
+\setlength{\tabcolsep}{5pt}
+\begin{tabularx}{\textwidth}{@{}lccX@{}}
+\toprule
+\textbf{Metric} & \textbf{Pearson $r$ / Stat.} & \textbf{Two-Tailed $p$-value} & \textbf{Predictive Assessment} \\
+\midrule
+Average Page CER & $r = 0.5183$ & $p = 0.000060$ ($< 0.001$) & \textbf{Strongest linear predictor} of overall Tier 1 $F_1$ drop ($|r| = 0.5183$) \\
+Target Entity Accuracy & $r = -0.4131$ & $p = 0.0019$ ($< 0.01$) & Statistically significant complementary diagnostic of factual entity survival \\
+McNemar's Paired Test & $\chi^2 = 134.0074$ & $p < 0.000001$ & Statistically significant Strong vs.\ Weaker OCR difference ($b = 136, c = 0$) \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+% ==============================================================================
+\section{Dev-to-Test Generalization Analysis and Key Takeaways}
+% ==============================================================================
+
+\begin{enumerate}[leftmargin=18pt,itemsep=4pt]
+  \item \textbf{Consistent pipeline generalization.} Across all 27 held-out core prose pages in Chapters 2, 8, and 9, end-to-end extraction closely mirrors the development set. Strong OCR (\texttt{gemini\_raw}) achieves Test Tier 1 / Tier 2 $F_1 = 0.5557 / 0.5832$ (vs.\ Dev $0.5683 / 0.6108$), while Weaker OCR (\texttt{tesseract\_raw}) drops to Test Tier 1 $F_1 = 0.4909$ (vs.\ Dev $0.4862$) alongside a nine-fold surge in unsupported evidence ($22.15\%$ vs.\ $2.48\%$).
+  \item \textbf{Exact three-part error attribution.} Surface Spelling Loss accounts for $0.0952$ in Tesseract on Test ($0.5861 - 0.4909 = 0.0952$, vs.\ $0.0642$ on Dev) compared with only $0.0275$ in Gemini ($0.5832 - 0.5557 = 0.0275$), confirming that Tier 2 position-aligned matching cleanly separates OCR spelling corruption from structural comprehension loss ($0.4168$ and $0.4139$).
+  \item \textbf{Complementary roles of Average Page CER and Target Entity Accuracy.} Across the $N = 54$ pooled page--OCR observations, \textbf{Average Page CER exhibits the stronger absolute linear correlation with overall Tier 1 $F_1$ drop} ($r = 0.5183, p < 0.001$, vs.\ $r = -0.4131, p = 0.0019$ for Target Entity Accuracy; consistent with Dev $|r_{\text{CER}}| = 0.2093 > |r_{\text{Target}}| = 0.1488$), because aggregate extraction $F_1$ encompasses relations, events, and all six entity types affected by sentence-wide prose noise. Complementarily, \textbf{Target Entity Accuracy} isolates severe domain-specific named-entity failures (e.g., \texttt{PERSON} accuracy collapsing to $1.70\%$ under \texttt{tesseract\_raw}) that aggregate character error rates do not disaggregate.
+  \item \textbf{Final protocol adherence.}
+  \begin{itemize}[leftmargin=15pt,itemsep=1pt,topsep=2pt]
+    \item Code freeze verified prior to test unlock (tag: \texttt{v1.0-frozen-pre-test}).
+    \item Fixed random seed (\texttt{seed: 42}) maintained across all bootstrap and evaluation runs.
+    \item Strictly evaluated \emph{once} on the 27 held-out core prose pages; exercise pages (\texttt{p025}, \texttt{p106}, \texttt{p115}, \texttt{p116}) strictly excluded.
+  \end{itemize}
+\end{enumerate}
+
+\end{document}
