@@ -1,0 +1,1076 @@
+{
+  "page_id": "p017",
+  "source_name": "tesseract_raw",
+  "model_name": "gemini",
+  "split": "test",
+  "chunk_count": 2,
+  "entities": [
+    {
+      "entity_id": "e1",
+      "name": "মুজিবনগর সরকার",
+      "entity_type": "ORGANIZATION",
+      "page_id": "p017",
+      "chunk_id": "p017_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "মুজিবনগর সরকার"
+    },
+    {
+      "entity_id": "e2",
+      "name": "১৯৭১ সালের ১০ই এপ্রিল",
+      "entity_type": "DATE/PERIOD",
+      "page_id": "p017",
+      "chunk_id": "p017_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "১৯৭১ সালের ১০ই এপ্রিল"
+    },
+    {
+      "entity_id": "e3",
+      "name": "বাংলাদেশের স্বাধীনতার ঘোষণা পত্র",
+      "entity_type": "DOCUMENT/TREATY/LAW",
+      "page_id": "p017",
+      "chunk_id": "p017_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "বাংলাদেশের স্বাধীনতার ঘোষণা পত্র"
+    },
+    {
+      "entity_id": "e4",
+      "name": "১৯৭১ সালের ১৭ই এপ্রিল",
+      "entity_type": "DATE/PERIOD",
+      "page_id": "p017",
+      "chunk_id": "p017_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "১৯৭১ সালের ১৭ই এপ্রিল"
+    },
+    {
+      "entity_id": "e5",
+      "name": "সৈয়দ নজরুল ইসলাম",
+      "entity_type": "PERSON",
+      "page_id": "p017",
+      "chunk_id": "p017_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "সৈয়দ নজরুল ইসলাম"
+    },
+    {
+      "entity_id": "e6",
+      "name": "তাজউদ্দীন আহমদ",
+      "entity_type": "PERSON",
+      "page_id": "p017",
+      "chunk_id": "p017_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "তাজউদ্দীন আহমদ"
+    },
+    {
+      "entity_id": "e7",
+      "name": "এম. মনসুর আলী",
+      "entity_type": "PERSON",
+      "page_id": "p017",
+      "chunk_id": "p017_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "এম. মনসুর আলী"
+    },
+    {
+      "entity_id": "e8",
+      "name": "এ.এইচ.এম. কামারুজ্জামান",
+      "entity_type": "PERSON",
+      "page_id": "p017",
+      "chunk_id": "p017_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "এ.এইচ.এম. কামারুজ্জামান"
+    },
+    {
+      "entity_id": "e9",
+      "name": "খন্দকার মোশতাক আহমেদ",
+      "entity_type": "PERSON",
+      "page_id": "p017",
+      "chunk_id": "p017_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "খন্দকার মোশতাক আহমেদ"
+    },
+    {
+      "entity_id": "e10",
+      "name": "উপদেষ্টা পরিষদ",
+      "entity_type": "ORGANIZATION",
+      "page_id": "p017",
+      "chunk_id": "p017_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "উপদেষ্টা পরিষদ"
+    },
+    {
+      "entity_id": "e11",
+      "name": "মওলানা আব্দুল হামিদ খান ভাসানী",
+      "entity_type": "PERSON",
+      "page_id": "p017",
+      "chunk_id": "p017_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "মওলানা আব্দুল হামিদ খান ভাসানী"
+    },
+    {
+      "entity_id": "e12",
+      "name": "অধ্যাপক মোজাফ্ফর আহমেদ",
+      "entity_type": "PERSON",
+      "page_id": "p017",
+      "chunk_id": "p017_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "অধ্যাপক মোজাফ্ফর আহমেদ"
+    },
+    {
+      "entity_id": "e13",
+      "name": "কমরেড মণি সিং",
+      "entity_type": "PERSON",
+      "page_id": "p017",
+      "chunk_id": "p017_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "কমরেড মণি সিং"
+    },
+    {
+      "entity_id": "e14",
+      "name": "শ্রী মনোরঞ্জন ধর",
+      "entity_type": "PERSON",
+      "page_id": "p017",
+      "chunk_id": "p017_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "শ্রী মনোরঞ্জন ধর"
+    },
+    {
+      "entity_id": "e15",
+      "name": "এম.এ.জি ওসমানী",
+      "entity_type": "PERSON",
+      "page_id": "p017",
+      "chunk_id": "p017_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "এম.এ.জি ওসমানী"
+    },
+    {
+      "entity_id": "e16",
+      "name": "কলকাতা",
+      "entity_type": "LOCATION",
+      "page_id": "p017",
+      "chunk_id": "p017_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "কলকাতা"
+    },
+    {
+      "entity_id": "e17",
+      "name": "দিল্লি",
+      "entity_type": "LOCATION",
+      "page_id": "p017",
+      "chunk_id": "p017_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "দিল্লি"
+    },
+    {
+      "entity_id": "e18",
+      "name": "লন্ডন",
+      "entity_type": "LOCATION",
+      "page_id": "p017",
+      "chunk_id": "p017_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "লন্ডন"
+    },
+    {
+      "entity_id": "e19",
+      "name": "ওয়াশিংটন",
+      "entity_type": "LOCATION",
+      "page_id": "p017",
+      "chunk_id": "p017_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "ওয়াশিংটন"
+    },
+    {
+      "entity_id": "e20",
+      "name": "নিউইয়র্ক",
+      "entity_type": "LOCATION",
+      "page_id": "p017",
+      "chunk_id": "p017_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "নিউইয়র্ক"
+    },
+    {
+      "entity_id": "e21",
+      "name": "স্টকহোম",
+      "entity_type": "LOCATION",
+      "page_id": "p017",
+      "chunk_id": "p017_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "স্টকহোম"
+    },
+    {
+      "entity_id": "e1",
+      "name": "মুক্তিযুদ্ধ",
+      "entity_type": "EVENT",
+      "page_id": "p017",
+      "chunk_id": "p017_c002",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "মুক্তিযুদ্ধে"
+    },
+    {
+      "entity_id": "e2",
+      "name": "মুজিবনগর সরকার",
+      "entity_type": "ORGANIZATION",
+      "page_id": "p017",
+      "chunk_id": "p017_c002",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "মুজিবনগর সরকারের"
+    },
+    {
+      "entity_id": "e3",
+      "name": "১৯৭১",
+      "entity_type": "DATE/PERIOD",
+      "page_id": "p017",
+      "chunk_id": "p017_c002",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "১৯৭১"
+    },
+    {
+      "entity_id": "e4",
+      "name": "পাকিস্তান বাহিনী",
+      "entity_type": "ORGANIZATION",
+      "page_id": "p017",
+      "chunk_id": "p017_c002",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "পাকিস্তানি বাহিনী"
+    },
+    {
+      "entity_id": "e5",
+      "name": "রাজাকার বাহিনী",
+      "entity_type": "ORGANIZATION",
+      "page_id": "p017",
+      "chunk_id": "p017_c002",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "রাজাকার বাহিনীর"
+    }
+  ],
+  "relations": [
+    {
+      "relation_id": "r1",
+      "head_text": "মুজিবনগর সরকার",
+      "head_type": "DOCUMENT/TREATY/LAW",
+      "relation_type": "occurred_on",
+      "tail_text": "১৯৭১ সালের ১০ই এপ্রিল",
+      "tail_type": "DATE/PERIOD",
+      "page_id": "p017",
+      "chunk_id": "p017_c001",
+      "evidence_span": "প্রাদেশিক পরিষদের প্রতিনিধিদের নিয়ে ১৯৭১ সালের ১০ই এপ্রিল \"মুজিবনগর সরকার” গঠন করা হয়।"
+    },
+    {
+      "relation_id": "r2",
+      "head_text": "বাংলাদেশের স্বাধীনতার ঘোষণা পত্র",
+      "head_type": "DOCUMENT/TREATY/LAW",
+      "relation_type": "occurred_on",
+      "tail_text": "১৯৭১ সালের ১০ই এপ্রিল",
+      "tail_type": "DATE/PERIOD",
+      "page_id": "p017",
+      "chunk_id": "p017_c001",
+      "evidence_span": "এ দিনই আনুষ্ঠানিকভাবে ঘোষিত হয় “বাংলাদেশের স্বাধীনতার ঘোষণা পত্র'।"
+    },
+    {
+      "relation_id": "r3",
+      "head_text": "মুজিবনগর সরকার",
+      "head_type": "DOCUMENT/TREATY/LAW",
+      "relation_type": "occurred_on",
+      "tail_text": "১৯৭১ সালের ১৭ই এপ্রিল",
+      "tail_type": "DATE/PERIOD",
+      "page_id": "p017",
+      "chunk_id": "p017_c001",
+      "evidence_span": "মুজিবনগর সরকার শপথ গ্রহণ করে ১৯৭১ সালের ১৭ই এপ্রিল।"
+    },
+    {
+      "relation_id": "r4",
+      "head_text": "সৈয়দ নজরুল ইসলাম",
+      "head_type": "PERSON",
+      "relation_type": "member_of",
+      "tail_text": "মুজিবনগর সরকার",
+      "tail_type": "ORGANIZATION",
+      "page_id": "p017",
+      "chunk_id": "p017_c001",
+      "evidence_span": "উপ- রাষ্ট্রপতি : সৈয়দ নজরুল ইসলাম"
+    },
+    {
+      "relation_id": "r5",
+      "head_text": "তাজউদ্দীন আহমদ",
+      "head_type": "PERSON",
+      "relation_type": "member_of",
+      "tail_text": "মুজিবনগর সরকার",
+      "tail_type": "ORGANIZATION",
+      "page_id": "p017",
+      "chunk_id": "p017_c001",
+      "evidence_span": "প্রধানমন্ত্রী : তাজউদ্দীন আহমদ"
+    },
+    {
+      "relation_id": "r6",
+      "head_text": "এম. মনসুর আলী",
+      "head_type": "PERSON",
+      "relation_type": "member_of",
+      "tail_text": "মুজিবনগর সরকার",
+      "tail_type": "ORGANIZATION",
+      "page_id": "p017",
+      "chunk_id": "p017_c001",
+      "evidence_span": "অর্থমন্ত্রী : এম. মনসুর আলী"
+    },
+    {
+      "relation_id": "r7",
+      "head_text": "এ.এইচ.এম. কামারুজ্জামান",
+      "head_type": "PERSON",
+      "relation_type": "member_of",
+      "tail_text": "মুজিবনগর সরকার",
+      "tail_type": "ORGANIZATION",
+      "page_id": "p017",
+      "chunk_id": "p017_c001",
+      "evidence_span": "স্বরাষ্ট্র, ত্রাণ ও পুনর্বাসন মন্ত্রী : এ.এইচ.এম. কামারুজ্জামান"
+    },
+    {
+      "relation_id": "r8",
+      "head_text": "খন্দকার মোশতাক আহমেদ",
+      "head_type": "PERSON",
+      "relation_type": "member_of",
+      "tail_text": "মুজিবনগর সরকার",
+      "tail_type": "ORGANIZATION",
+      "page_id": "p017",
+      "chunk_id": "p017_c001",
+      "evidence_span": "পররাষ্ট্র ও আইনমন্ত্রী : খন্দকার মোশতাক আহমেদ"
+    },
+    {
+      "relation_id": "r9",
+      "head_text": "মওলানা আব্দুল হামিদ খান ভাসানী",
+      "head_type": "PERSON",
+      "relation_type": "member_of",
+      "tail_text": "উপদেষ্টা পরিষদ",
+      "tail_type": "ORGANIZATION",
+      "page_id": "p017",
+      "chunk_id": "p017_c001",
+      "evidence_span": "মওলানা আব্দুল হামিদ খান ভাসানী... কে নিয়ে মোট ৬ সদস্য বিশিষ্ট উপদেষ্টা পরিষদ গঠিত হয়।"
+    },
+    {
+      "relation_id": "r10",
+      "head_text": "অধ্যাপক মোজাফ্ফর আহমেদ",
+      "head_type": "PERSON",
+      "relation_type": "member_of",
+      "tail_text": "উপদেষ্টা পরিষদ",
+      "tail_type": "ORGANIZATION",
+      "page_id": "p017",
+      "chunk_id": "p017_c001",
+      "evidence_span": "অধ্যাপক মোজাফ্ফর আহমেদ... কে নিয়ে মোট ৬ সদস্য বিশিষ্ট উপদেষ্টা পরিষদ গঠিত হয়।"
+    },
+    {
+      "relation_id": "r11",
+      "head_text": "কমরেড মণি সিং",
+      "head_type": "PERSON",
+      "relation_type": "member_of",
+      "tail_text": "উপদেষ্টা পরিষদ",
+      "tail_type": "ORGANIZATION",
+      "page_id": "p017",
+      "chunk_id": "p017_c001",
+      "evidence_span": "কমরেড মণি সিং... কে নিয়ে মোট ৬ সদস্য বিশিষ্ট উপদেষ্টা পরিষদ গঠিত হয়।"
+    },
+    {
+      "relation_id": "r12",
+      "head_text": "শ্রী মনোরঞ্জন ধর",
+      "head_type": "PERSON",
+      "relation_type": "member_of",
+      "tail_text": "উপদেষ্টা পরিষদ",
+      "tail_type": "ORGANIZATION",
+      "page_id": "p017",
+      "chunk_id": "p017_c001",
+      "evidence_span": "শ্রী মনোরঞ্জন ধর... কে নিয়ে মোট ৬ সদস্য বিশিষ্ট উপদেষ্টা পরিষদ গঠিত হয়।"
+    },
+    {
+      "relation_id": "r13",
+      "head_text": "তাজউদ্দীন আহমদ",
+      "head_type": "PERSON",
+      "relation_type": "member_of",
+      "tail_text": "উপদেষ্টা পরিষদ",
+      "tail_type": "ORGANIZATION",
+      "page_id": "p017",
+      "chunk_id": "p017_c001",
+      "evidence_span": "তাজউদ্দীন আহমদ... কে নিয়ে মোট ৬ সদস্য বিশিষ্ট উপদেষ্টা পরিষদ গঠিত হয়।"
+    },
+    {
+      "relation_id": "r14",
+      "head_text": "খন্দকার মোশতাক আহমেদ",
+      "head_type": "PERSON",
+      "relation_type": "member_of",
+      "tail_text": "উপদেষ্টা পরিষদ",
+      "tail_type": "ORGANIZATION",
+      "page_id": "p017",
+      "chunk_id": "p017_c001",
+      "evidence_span": "খন্দকার মোশতাক আহমেদ... কে নিয়ে মোট ৬ সদস্য বিশিষ্ট উপদেষ্টা পরিষদ গঠিত হয়।"
+    },
+    {
+      "relation_id": "r1",
+      "head_text": "মুক্তিযুদ্ধ",
+      "head_type": "EVENT",
+      "relation_type": "occurred_on",
+      "tail_text": "১৯৭১",
+      "tail_type": "DATE/PERIOD",
+      "page_id": "p017",
+      "chunk_id": "p017_c002",
+      "evidence_span": "১৯৭১ সালে মুক্তিযোদধাগণ মুজিবনগর সরকারের"
+    }
+  ],
+  "events": [
+    {
+      "event_id": "ev1",
+      "event_type": "FORMATION",
+      "trigger_name": "গঠন",
+      "participants": [
+        {
+          "name": "মুজিবনগর সরকার",
+          "entity_type": "ORGANIZATION",
+          "role": "ORGANIZATION"
+        }
+      ],
+      "location": "",
+      "date": "১৯৭১ সালের ১০ই এপ্রিল",
+      "causes": [],
+      "consequences": [],
+      "page_id": "p017",
+      "chunk_id": "p017_c001",
+      "evidence_span": "প্রাতিক পরিষদের প্রতিনিধিদের নিয়ে ১৯৭১ সালের ১০ই এপ্রিল \"মুজিবনগর সরকার” গঠন করা হয়।"
+    },
+    {
+      "event_id": "ev2",
+      "event_type": "OATH_TAKING",
+      "trigger_name": "শপথ গ্রহণ",
+      "participants": [
+        {
+          "name": "মুজিবনগর সরকার",
+          "entity_type": "ORGANIZATION",
+          "role": "GOVERNMENT"
+        }
+      ],
+      "location": "",
+      "date": "১৯৭১ সালের ১৭ই এপ্রিল",
+      "causes": [],
+      "consequences": [],
+      "page_id": "p017",
+      "chunk_id": "p017_c001",
+      "evidence_span": "মুজিবনগর সরকার শপথ গ্রহণ করে ১৯৭১ সালের ১৭ই এপ্রিল।"
+    },
+    {
+      "event_id": "ev1",
+      "event_type": "WAR",
+      "trigger_name": "যুদ্ধ",
+      "participants": [
+        {
+          "name": "পাকিস্তান বাহিনী",
+          "entity_type": "ORGANIZATION",
+          "role": "combatant"
+        },
+        {
+          "name": "রাজাকার বাহিনী",
+          "entity_type": "ORGANIZATION",
+          "role": "combatant"
+        }
+      ],
+      "location": "",
+      "date": "",
+      "causes": [],
+      "consequences": [],
+      "page_id": "p017",
+      "chunk_id": "p017_c002",
+      "evidence_span": "পাকিস্তানি বাহিনী ও রাজাকার বাহিনীর বিরুদ্ধে যুদ্ধে"
+    }
+  ],
+  "chunk_metadata": [
+    {
+      "attempts": 1,
+      "latency_sec": 11.891,
+      "status": "SUCCESS",
+      "ungrounded_count": 10,
+      "unsupported_item_rate": 0.2703
+    },
+    {
+      "attempts": 1,
+      "latency_sec": 5.827,
+      "status": "SUCCESS",
+      "ungrounded_count": 1,
+      "unsupported_item_rate": 0.1429
+    }
+  ],
+  "postprocessed_kg": {
+    "entities": [
+      {
+        "entity_id": "e4",
+        "name": "পাকিস্তান বাহিনী",
+        "entity_type": "ORGANIZATION",
+        "page_id": "p017",
+        "chunk_id": "p017_c002",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "পাকিস্তানি বাহিনী",
+        "aliases": [
+          "পাকিস্তান বাহিনী"
+        ]
+      },
+      {
+        "entity_id": "e10",
+        "name": "উপদেষ্টা পরিষদ",
+        "entity_type": "ORGANIZATION",
+        "page_id": "p017",
+        "chunk_id": "p017_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "উপদেষ্টা পরিষদ",
+        "aliases": [
+          "উপদেষ্টা পরিষদ"
+        ]
+      },
+      {
+        "entity_id": "e5",
+        "name": "রাজাকার বাহিনী",
+        "entity_type": "ORGANIZATION",
+        "page_id": "p017",
+        "chunk_id": "p017_c002",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "রাজাকার বাহিনীর",
+        "aliases": [
+          "রাজাকার বাহিনী"
+        ]
+      },
+      {
+        "entity_id": "e1",
+        "name": "মুজিবনগর সরকার",
+        "entity_type": "ORGANIZATION",
+        "page_id": "p017",
+        "chunk_id": "p017_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "মুজিবনগর সরকার",
+        "aliases": [
+          "মুজিবনগর সরকার"
+        ]
+      },
+      {
+        "entity_id": "e2",
+        "name": "১৯৭১ সালের ১০ই এপ্রিল",
+        "entity_type": "DATE/PERIOD",
+        "page_id": "p017",
+        "chunk_id": "p017_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "১৯৭১ সালের ১০ই এপ্রিল",
+        "aliases": [
+          "১৯৭১ সালের ১০ই এপ্রিল"
+        ]
+      },
+      {
+        "entity_id": "e4",
+        "name": "১৯৭১ সালের ১৭ই এপ্রিল",
+        "entity_type": "DATE/PERIOD",
+        "page_id": "p017",
+        "chunk_id": "p017_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "১৯৭১ সালের ১৭ই এপ্রিল",
+        "aliases": [
+          "১৯৭১ সালের ১৭ই এপ্রিল"
+        ]
+      },
+      {
+        "entity_id": "e3",
+        "name": "১৯৭১",
+        "entity_type": "DATE/PERIOD",
+        "page_id": "p017",
+        "chunk_id": "p017_c002",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "১৯৭১",
+        "aliases": [
+          "১৯৭১"
+        ]
+      },
+      {
+        "entity_id": "e3",
+        "name": "বাংলাদেশের স্বাধীনতার ঘোষণা পত্র",
+        "entity_type": "DOCUMENT/TREATY/LAW",
+        "page_id": "p017",
+        "chunk_id": "p017_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "বাংলাদেশের স্বাধীনতার ঘোষণা পত্র",
+        "aliases": [
+          "বাংলাদেশের স্বাধীনতার ঘোষণা পত্র"
+        ]
+      },
+      {
+        "entity_id": "e11",
+        "name": "মওলানা আব্দুল হামিদ খান ভাসানী",
+        "entity_type": "PERSON",
+        "page_id": "p017",
+        "chunk_id": "p017_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "মওলানা আব্দুল হামিদ খান ভাসানী",
+        "aliases": [
+          "মওলানা আব্দুল হামিদ খান ভাসানী"
+        ]
+      },
+      {
+        "entity_id": "e8",
+        "name": "এ.এইচ.এম. কামারুজ্জামান",
+        "entity_type": "PERSON",
+        "page_id": "p017",
+        "chunk_id": "p017_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "এ.এইচ.এম. কামারুজ্জামান",
+        "aliases": [
+          "এ.এইচ.এম. কামারুজ্জামান"
+        ]
+      },
+      {
+        "entity_id": "e12",
+        "name": "অধ্যাপক মোজাফ্ফর আহমেদ",
+        "entity_type": "PERSON",
+        "page_id": "p017",
+        "chunk_id": "p017_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "অধ্যাপক মোজাফ্ফর আহমেদ",
+        "aliases": [
+          "অধ্যাপক মোজাফ্ফর আহমেদ"
+        ]
+      },
+      {
+        "entity_id": "e9",
+        "name": "খন্দকার মোশতাক আহমেদ",
+        "entity_type": "PERSON",
+        "page_id": "p017",
+        "chunk_id": "p017_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "খন্দকার মোশতাক আহমেদ",
+        "aliases": [
+          "খন্দকার মোশতাক আহমেদ"
+        ]
+      },
+      {
+        "entity_id": "e5",
+        "name": "সৈয়দ নজরুল ইসলাম",
+        "entity_type": "PERSON",
+        "page_id": "p017",
+        "chunk_id": "p017_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "সৈয়দ নজরুল ইসলাম",
+        "aliases": [
+          "সৈয়দ নজরুল ইসলাম"
+        ]
+      },
+      {
+        "entity_id": "e6",
+        "name": "তাজউদ্দীন আহমদ",
+        "entity_type": "PERSON",
+        "page_id": "p017",
+        "chunk_id": "p017_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "তাজউদ্দীন আহমদ",
+        "aliases": [
+          "তাজউদ্দীন আহমদ"
+        ]
+      },
+      {
+        "entity_id": "e15",
+        "name": "এম.এ.জি ওসমানী",
+        "entity_type": "PERSON",
+        "page_id": "p017",
+        "chunk_id": "p017_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "এম.এ.জি ওসমানী",
+        "aliases": [
+          "এম.এ.জি ওসমানী"
+        ]
+      },
+      {
+        "entity_id": "e7",
+        "name": "এম. মনসুর আলী",
+        "entity_type": "PERSON",
+        "page_id": "p017",
+        "chunk_id": "p017_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "এম. মনসুর আলী",
+        "aliases": [
+          "এম. মনসুর আলী"
+        ]
+      },
+      {
+        "entity_id": "e13",
+        "name": "কমরেড মণি সিং",
+        "entity_type": "PERSON",
+        "page_id": "p017",
+        "chunk_id": "p017_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "কমরেড মণি সিং",
+        "aliases": [
+          "কমরেড মণি সিং"
+        ]
+      },
+      {
+        "entity_id": "e14",
+        "name": "শ্রী মনোরঞ্জন ধর",
+        "entity_type": "PERSON",
+        "page_id": "p017",
+        "chunk_id": "p017_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "শ্রী মনোরঞ্জন ধর",
+        "aliases": [
+          "শ্রী মনোরঞ্জন ধর"
+        ]
+      },
+      {
+        "entity_id": "e19",
+        "name": "ওয়াশিংটন",
+        "entity_type": "LOCATION",
+        "page_id": "p017",
+        "chunk_id": "p017_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "ওয়াশিংটন",
+        "aliases": [
+          "ওয়াশিংটন"
+        ]
+      },
+      {
+        "entity_id": "e20",
+        "name": "নিউইয়র্ক",
+        "entity_type": "LOCATION",
+        "page_id": "p017",
+        "chunk_id": "p017_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "নিউইয়র্ক",
+        "aliases": [
+          "নিউইয়র্ক"
+        ]
+      },
+      {
+        "entity_id": "e21",
+        "name": "স্টকহোম",
+        "entity_type": "LOCATION",
+        "page_id": "p017",
+        "chunk_id": "p017_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "স্টকহোম",
+        "aliases": [
+          "স্টকহোম"
+        ]
+      },
+      {
+        "entity_id": "e16",
+        "name": "কলকাতা",
+        "entity_type": "LOCATION",
+        "page_id": "p017",
+        "chunk_id": "p017_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "কলকাতা",
+        "aliases": [
+          "কলকাতা"
+        ]
+      },
+      {
+        "entity_id": "e17",
+        "name": "দিল্লি",
+        "entity_type": "LOCATION",
+        "page_id": "p017",
+        "chunk_id": "p017_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "দিল্লি",
+        "aliases": [
+          "দিল্লি"
+        ]
+      },
+      {
+        "entity_id": "e18",
+        "name": "লন্ডন",
+        "entity_type": "LOCATION",
+        "page_id": "p017",
+        "chunk_id": "p017_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "লন্ডন",
+        "aliases": [
+          "লন্ডন"
+        ]
+      },
+      {
+        "entity_id": "e1",
+        "name": "মুক্তিযুদ্ধ",
+        "entity_type": "EVENT",
+        "page_id": "p017",
+        "chunk_id": "p017_c002",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "মুক্তিযুদ্ধে",
+        "aliases": [
+          "মুক্তিযুদ্ধ"
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "relation_id": "r1",
+        "head_text": "মুজিবনগর সরকার",
+        "head_type": "DOCUMENT/TREATY/LAW",
+        "relation_type": "occurred_on",
+        "tail_text": "১৯৭১ সালের ১০ই এপ্রিল",
+        "tail_type": "DATE/PERIOD",
+        "page_id": "p017",
+        "chunk_id": "p017_c001",
+        "evidence_span": "প্রাদেশিক পরিষদের প্রতিনিধিদের নিয়ে ১৯৭১ সালের ১০ই এপ্রিল \"মুজিবনগর সরকার” গঠন করা হয়।"
+      },
+      {
+        "relation_id": "r2",
+        "head_text": "বাংলাদেশের স্বাধীনতার ঘোষণা পত্র",
+        "head_type": "DOCUMENT/TREATY/LAW",
+        "relation_type": "occurred_on",
+        "tail_text": "১৯৭১ সালের ১০ই এপ্রিল",
+        "tail_type": "DATE/PERIOD",
+        "page_id": "p017",
+        "chunk_id": "p017_c001",
+        "evidence_span": "এ দিনই আনুষ্ঠানিকভাবে ঘোষিত হয় “বাংলাদেশের স্বাধীনতার ঘোষণা পত্র'।"
+      },
+      {
+        "relation_id": "r3",
+        "head_text": "মুজিবনগর সরকার",
+        "head_type": "DOCUMENT/TREATY/LAW",
+        "relation_type": "occurred_on",
+        "tail_text": "১৯৭১ সালের ১৭ই এপ্রিল",
+        "tail_type": "DATE/PERIOD",
+        "page_id": "p017",
+        "chunk_id": "p017_c001",
+        "evidence_span": "মুজিবনগর সরকার শপথ গ্রহণ করে ১৯৭১ সালের ১৭ই এপ্রিল।"
+      },
+      {
+        "relation_id": "r4",
+        "head_text": "সৈয়দ নজরুল ইসলাম",
+        "head_type": "PERSON",
+        "relation_type": "member_of",
+        "tail_text": "মুজিবনগর সরকার",
+        "tail_type": "ORGANIZATION",
+        "page_id": "p017",
+        "chunk_id": "p017_c001",
+        "evidence_span": "উপ- রাষ্ট্রপতি : সৈয়দ নজরুল ইসলাম"
+      },
+      {
+        "relation_id": "r5",
+        "head_text": "তাজউদ্দীন আহমদ",
+        "head_type": "PERSON",
+        "relation_type": "member_of",
+        "tail_text": "মুজিবনগর সরকার",
+        "tail_type": "ORGANIZATION",
+        "page_id": "p017",
+        "chunk_id": "p017_c001",
+        "evidence_span": "প্রধানমন্ত্রী : তাজউদ্দীন আহমদ"
+      },
+      {
+        "relation_id": "r6",
+        "head_text": "এম. মনসুর আলী",
+        "head_type": "PERSON",
+        "relation_type": "member_of",
+        "tail_text": "মুজিবনগর সরকার",
+        "tail_type": "ORGANIZATION",
+        "page_id": "p017",
+        "chunk_id": "p017_c001",
+        "evidence_span": "অর্থমন্ত্রী : এম. মনসুর আলী"
+      },
+      {
+        "relation_id": "r7",
+        "head_text": "এ.এইচ.এম. কামারুজ্জামান",
+        "head_type": "PERSON",
+        "relation_type": "member_of",
+        "tail_text": "মুজিবনগর সরকার",
+        "tail_type": "ORGANIZATION",
+        "page_id": "p017",
+        "chunk_id": "p017_c001",
+        "evidence_span": "স্বরাষ্ট্র, ত্রাণ ও পুনর্বাসন মন্ত্রী : এ.এইচ.এম. কামারুজ্জামান"
+      },
+      {
+        "relation_id": "r8",
+        "head_text": "খন্দকার মোশতাক আহমেদ",
+        "head_type": "PERSON",
+        "relation_type": "member_of",
+        "tail_text": "মুজিবনগর সরকার",
+        "tail_type": "ORGANIZATION",
+        "page_id": "p017",
+        "chunk_id": "p017_c001",
+        "evidence_span": "পররাষ্ট্র ও আইনমন্ত্রী : খন্দকার মোশতাক আহমেদ"
+      },
+      {
+        "relation_id": "r9",
+        "head_text": "মওলানা আব্দুল হামিদ খান ভাসানী",
+        "head_type": "PERSON",
+        "relation_type": "member_of",
+        "tail_text": "উপদেষ্টা পরিষদ",
+        "tail_type": "ORGANIZATION",
+        "page_id": "p017",
+        "chunk_id": "p017_c001",
+        "evidence_span": "মওলানা আব্দুল হামিদ খান ভাসানী... কে নিয়ে মোট ৬ সদস্য বিশিষ্ট উপদেষ্টা পরিষদ গঠিত হয়।"
+      },
+      {
+        "relation_id": "r10",
+        "head_text": "অধ্যাপক মোজাফ্ফর আহমেদ",
+        "head_type": "PERSON",
+        "relation_type": "member_of",
+        "tail_text": "উপদেষ্টা পরিষদ",
+        "tail_type": "ORGANIZATION",
+        "page_id": "p017",
+        "chunk_id": "p017_c001",
+        "evidence_span": "অধ্যাপক মোজাফ্ফর আহমেদ... কে নিয়ে মোট ৬ সদস্য বিশিষ্ট উপদেষ্টা পরিষদ গঠিত হয়।"
+      },
+      {
+        "relation_id": "r11",
+        "head_text": "কমরেড মণি সিং",
+        "head_type": "PERSON",
+        "relation_type": "member_of",
+        "tail_text": "উপদেষ্টা পরিষদ",
+        "tail_type": "ORGANIZATION",
+        "page_id": "p017",
+        "chunk_id": "p017_c001",
+        "evidence_span": "কমরেড মণি সিং... কে নিয়ে মোট ৬ সদস্য বিশিষ্ট উপদেষ্টা পরিষদ গঠিত হয়।"
+      },
+      {
+        "relation_id": "r12",
+        "head_text": "শ্রী মনোরঞ্জন ধর",
+        "head_type": "PERSON",
+        "relation_type": "member_of",
+        "tail_text": "উপদেষ্টা পরিষদ",
+        "tail_type": "ORGANIZATION",
+        "page_id": "p017",
+        "chunk_id": "p017_c001",
+        "evidence_span": "শ্রী মনোরঞ্জন ধর... কে নিয়ে মোট ৬ সদস্য বিশিষ্ট উপদেষ্টা পরিষদ গঠিত হয়।"
+      },
+      {
+        "relation_id": "r13",
+        "head_text": "তাজউদ্দীন আহমদ",
+        "head_type": "PERSON",
+        "relation_type": "member_of",
+        "tail_text": "উপদেষ্টা পরিষদ",
+        "tail_type": "ORGANIZATION",
+        "page_id": "p017",
+        "chunk_id": "p017_c001",
+        "evidence_span": "তাজউদ্দীন আহমদ... কে নিয়ে মোট ৬ সদস্য বিশিষ্ট উপদেষ্টা পরিষদ গঠিত হয়।"
+      },
+      {
+        "relation_id": "r14",
+        "head_text": "খন্দকার মোশতাক আহমেদ",
+        "head_type": "PERSON",
+        "relation_type": "member_of",
+        "tail_text": "উপদেষ্টা পরিষদ",
+        "tail_type": "ORGANIZATION",
+        "page_id": "p017",
+        "chunk_id": "p017_c001",
+        "evidence_span": "খন্দকার মোশতাক আহমেদ... কে নিয়ে মোট ৬ সদস্য বিশিষ্ট উপদেষ্টা পরিষদ গঠিত হয়।"
+      },
+      {
+        "relation_id": "r1",
+        "head_text": "মুক্তিযুদ্ধ",
+        "head_type": "EVENT",
+        "relation_type": "occurred_on",
+        "tail_text": "১৯৭১",
+        "tail_type": "DATE/PERIOD",
+        "page_id": "p017",
+        "chunk_id": "p017_c002",
+        "evidence_span": "১৯৭১ সালে মুক্তিযোদধাগণ মুজিবনগর সরকারের"
+      }
+    ],
+    "events": [
+      {
+        "event_id": "ev1",
+        "event_type": "FORMATION",
+        "trigger_name": "গঠন",
+        "participants": [
+          {
+            "name": "মুজিবনগর সরকার",
+            "entity_type": "ORGANIZATION",
+            "role": "ORGANIZATION"
+          }
+        ],
+        "location": "",
+        "date": "১৯৭১ সালের ১০ই এপ্রিল",
+        "causes": [],
+        "consequences": [],
+        "page_id": "p017",
+        "chunk_id": "p017_c001",
+        "evidence_span": "প্রাতিক পরিষদের প্রতিনিধিদের নিয়ে ১৯৭১ সালের ১০ই এপ্রিল \"মুজিবনগর সরকার” গঠন করা হয়।"
+      },
+      {
+        "event_id": "ev2",
+        "event_type": "OATH_TAKING",
+        "trigger_name": "শপথ গ্রহণ",
+        "participants": [
+          {
+            "name": "মুজিবনগর সরকার",
+            "entity_type": "ORGANIZATION",
+            "role": "GOVERNMENT"
+          }
+        ],
+        "location": "",
+        "date": "১৯৭১ সালের ১৭ই এপ্রিল",
+        "causes": [],
+        "consequences": [],
+        "page_id": "p017",
+        "chunk_id": "p017_c001",
+        "evidence_span": "মুজিবনগর সরকার শপথ গ্রহণ করে ১৯৭১ সালের ১৭ই এপ্রিল।"
+      },
+      {
+        "event_id": "ev1",
+        "event_type": "WAR",
+        "trigger_name": "যুদ্ধ",
+        "participants": [
+          {
+            "name": "পাকিস্তান বাহিনী",
+            "entity_type": "ORGANIZATION",
+            "role": "combatant"
+          },
+          {
+            "name": "রাজাকার বাহিনী",
+            "entity_type": "ORGANIZATION",
+            "role": "combatant"
+          }
+        ],
+        "location": "",
+        "date": "",
+        "causes": [],
+        "consequences": [],
+        "page_id": "p017",
+        "chunk_id": "p017_c002",
+        "evidence_span": "পাকিস্তানি বাহিনী ও রাজাকার বাহিনীর বিরুদ্ধে যুদ্ধে"
+      }
+    ]
+  }
+}

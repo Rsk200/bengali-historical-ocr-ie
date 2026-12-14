@@ -1,0 +1,72 @@
+{
+  "page_id": "p098",
+  "source_name": "tesseract_raw",
+  "model_name": "gemini",
+  "split": "test",
+  "chunk_count": 1,
+  "entities": [
+    {
+      "entity_id": "e1",
+      "name": "আব্রাহাম লিংকন",
+      "entity_type": "PERSON",
+      "page_id": "p098",
+      "chunk_id": "p098_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "আব্রাহাম লিংকন"
+    },
+    {
+      "entity_id": "e2",
+      "name": "গেটেল",
+      "entity_type": "PERSON",
+      "page_id": "p098",
+      "chunk_id": "p098_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "গেটেল"
+    }
+  ],
+  "relations": [],
+  "events": [],
+  "chunk_metadata": [
+    {
+      "attempts": 1,
+      "latency_sec": 5.478,
+      "status": "SUCCESS",
+      "ungrounded_count": 0,
+      "unsupported_item_rate": 0.0
+    }
+  ],
+  "postprocessed_kg": {
+    "entities": [
+      {
+        "entity_id": "e1",
+        "name": "আব্রাহাম লিংকন",
+        "entity_type": "PERSON",
+        "page_id": "p098",
+        "chunk_id": "p098_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "আব্রাহাম লিংকন",
+        "aliases": [
+          "আব্রাহাম লিংকন"
+        ]
+      },
+      {
+        "entity_id": "e2",
+        "name": "গেটেল",
+        "entity_type": "PERSON",
+        "page_id": "p098",
+        "chunk_id": "p098_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "গেটেল",
+        "aliases": [
+          "গেটেল"
+        ]
+      }
+    ],
+    "relations": [],
+    "events": []
+  }
+}

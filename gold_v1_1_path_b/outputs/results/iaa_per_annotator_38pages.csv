@@ -1,0 +1,4 @@
+﻿split,n_pages,a1_entities,a2_entities,gold_entities,a1_relations,a2_relations,gold_relations,a1_events,a2_events,gold_events,entity_exact_f1,entity_relaxed_f1,relation_tuple_f1,event_atomic_slot_f1,event_descriptive_slot_f1,cohen_kappa
+dev,11,192,192,192,28,28,28,11,11,11,0.7716,0.8779,0.8485,1.0,0.9091,0.993
+test,27,338,338,338,91,91,91,27,27,27,0.9526,0.9772,0.9815,1.0,1.0,0.9816
+full_corpus,38,530,530,530,119,119,119,38,38,38,0.9002,0.9484,0.943,1.0,0.9737,0.9552

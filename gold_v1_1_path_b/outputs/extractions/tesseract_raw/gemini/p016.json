@@ -1,0 +1,596 @@
+{
+  "page_id": "p016",
+  "source_name": "tesseract_raw",
+  "model_name": "gemini",
+  "split": "test",
+  "chunk_count": 1,
+  "entities": [
+    {
+      "entity_id": "e1",
+      "name": "শেখ মুজিবুর রহমান",
+      "entity_type": "PERSON",
+      "page_id": "p016",
+      "chunk_id": "p016_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "শেখ মুজিবুর রহমান"
+    },
+    {
+      "entity_id": "e2",
+      "name": "অপারেশন সার্চলাইট",
+      "entity_type": "EVENT",
+      "page_id": "p016",
+      "chunk_id": "p016_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "অপারেশন সার্চলাইট"
+    },
+    {
+      "entity_id": "e3",
+      "name": "২৫শে মার্চ",
+      "entity_type": "DATE/PERIOD",
+      "page_id": "p016",
+      "chunk_id": "p016_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "২৫শে মার্চ"
+    },
+    {
+      "entity_id": "e4",
+      "name": "টিক্কা খান",
+      "entity_type": "PERSON",
+      "page_id": "p016",
+      "chunk_id": "p016_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "টিকা খান"
+    },
+    {
+      "entity_id": "ই১",
+      "name": "রাও ফরমান আলী",
+      "entity_type": "PERSON",
+      "page_id": "p016",
+      "chunk_id": "p016_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "রাও ফরমান আলী"
+    },
+    {
+      "entity_id": "e5",
+      "name": "১৭ই মার্চ",
+      "entity_type": "DATE/PERIOD",
+      "page_id": "p016",
+      "chunk_id": "p016_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "১৭ই মার্চ"
+    },
+    {
+      "entity_id": "e6",
+      "name": "রাজারবাগ পুলিশ লাইনস",
+      "entity_type": "LOCATION",
+      "page_id": "p016",
+      "chunk_id": "p016_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "রাজারবাগ পুলিশ লাইনস"
+    },
+    {
+      "entity_id": "e7",
+      "name": "পিলখানা ইপিআর সদর দপ্তর",
+      "entity_type": "LOCATION",
+      "page_id": "p016",
+      "chunk_id": "p016_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "পিলখানা ইপিআর সদর দপ্তর"
+    },
+    {
+      "entity_id": "e8",
+      "name": "ঢাকা বিশ্ববিদ্যালয়",
+      "entity_type": "ORGANIZATION",
+      "page_id": "p016",
+      "chunk_id": "p016_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "ঢাকা বিশ্ববিদ্যালয়"
+    },
+    {
+      "entity_id": "e9",
+      "name": "কালরাত্রি",
+      "entity_type": "EVENT",
+      "page_id": "p016",
+      "chunk_id": "p016_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "কালরাত্রি"
+    },
+    {
+      "entity_id": "e10",
+      "name": "জাতীয় গণহত্যা দিবস",
+      "entity_type": "EVENT",
+      "page_id": "p016",
+      "chunk_id": "p016_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "জাতীয় গণহত্যা দিবস"
+    },
+    {
+      "entity_id": "e11",
+      "name": "২৬শে মার্চ",
+      "entity_type": "DATE/PERIOD",
+      "page_id": "p016",
+      "chunk_id": "p016_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "২৬শে মার্চ"
+    },
+    {
+      "entity_id": "e12",
+      "name": "মেজর জিয়াউর রহমান",
+      "entity_type": "PERSON",
+      "page_id": "p016",
+      "chunk_id": "p016_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "মেজর জিয়াউর রহমান"
+    },
+    {
+      "entity_id": "e13",
+      "name": "চট্টগ্রামের কালুরঘাট বেতার কেন্দ্র",
+      "entity_type": "LOCATION",
+      "page_id": "p016",
+      "chunk_id": "p016_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "চট্টগ্রামের কালুরঘাট বেতার কেন্দ্র"
+    },
+    {
+      "entity_id": "e14",
+      "name": "২৭শে মার্চ",
+      "entity_type": "DATE/PERIOD",
+      "page_id": "p016",
+      "chunk_id": "p016_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "২৭শে মার্চ"
+    },
+    {
+      "entity_id": "e15",
+      "name": "মহান মুক্তিযুদ্ধ",
+      "entity_type": "EVENT",
+      "page_id": "p016",
+      "chunk_id": "p016_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "মহান মুক্তিযুদ্ধ"
+    },
+    {
+      "entity_id": "e16",
+      "name": "মেহেরপুর জেলা",
+      "entity_type": "LOCATION",
+      "page_id": "p016",
+      "chunk_id": "p016_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "মেহেরপুর জেলার"
+    },
+    {
+      "entity_id": "e17",
+      "name": "বৈদ্যনাথতলার আম্রকানন",
+      "entity_type": "LOCATION",
+      "page_id": "p016",
+      "chunk_id": "p016_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "বৈদ্যনাথতলার আম্রকাননে"
+    }
+  ],
+  "relations": [
+    {
+      "relation_id": "r1",
+      "head_text": "অপারেশন সার্চলাইট",
+      "head_type": "EVENT",
+      "relation_type": "occurred_on",
+      "tail_text": "২৫শে মার্চ",
+      "tail_type": "DATE/PERIOD",
+      "page_id": "p016",
+      "chunk_id": "p016_c001",
+      "evidence_span": "২৫শে মার্চ পাকিস্তানি বাহিনী নিরন্তর বাঙালীর ওপর “অপারেশন সার্চলাইট' নামক পরিকল্পনার মাধ্যমে নৃশংস গণহত্যা শুরু করে।"
+    },
+    {
+      "relation_id": "r2",
+      "head_text": "মেজর জিয়াউর রহমান",
+      "head_type": "PERSON",
+      "relation_type": "participated_in",
+      "tail_text": "মহান মুক্তিযুদ্ধ",
+      "tail_type": "EVENT",
+      "page_id": "p016",
+      "chunk_id": "p016_c001",
+      "evidence_span": "২৬শে মার্চ তারিখে মেজর জিয়াউর রহমান চট্টগ্রামের কালুরঘাট বেতার কেন্দ্র থেকে বাংলাদেশের স্বাধীনতা ঘোষণা করেন।"
+    },
+    {
+      "relation_id": "r3",
+      "head_text": "বৈদ্যনাথতলার আম্রকানন",
+      "head_type": "LOCATION",
+      "relation_type": "located_in",
+      "tail_text": "মেহেরপুর জেলা",
+      "tail_type": "LOCATION",
+      "page_id": "p016",
+      "chunk_id": "p016_c001",
+      "evidence_span": "মেহেরপুর জেলার বৈদ্যনাথতলার আম্রকাননে শপথ গ্রহণের মাধ্যমে এ সরকারের কার্যক্রম শুরু হয়।"
+    }
+  ],
+  "events": [
+    {
+      "event_id": "ev1",
+      "event_type": "GENOCIDE",
+      "trigger_name": "অপারেশন সার্চলাইট",
+      "participants": [
+        {
+          "name": "টিক্কা খান",
+          "entity_type": "PERSON",
+          "role": "planner"
+        },
+        {
+          "name": "রাও ফরমান আলী",
+          "entity_type": "PERSON",
+          "role": "planner"
+        }
+      ],
+      "location": "পূর্ব পাকিস্তান",
+      "date": "২৫শে মার্চ",
+      "causes": [],
+      "consequences": [],
+      "page_id": "p016",
+      "chunk_id": "p016_c001",
+      "evidence_span": "২৫শে মার্চ পাকিস্তানি বাহিনী নিরন্তর বাঙালীর ওপর “অপারেশন সার্চলাইট' নামক পরিকল্পনার মাধ্যমে নৃশংস গণহত্যা শুরু করে।"
+    },
+    {
+      "event_id": "ev2",
+      "event_type": "DECLARATION",
+      "trigger_name": "স্বাধীনতা ঘোষণা",
+      "participants": [
+        {
+          "name": "মেজর জিয়াউর রহমান",
+          "entity_type": "PERSON",
+          "role": "declarer"
+        }
+      ],
+      "location": "চট্টগ্রামের কালুরঘাট বেতার কেন্দ্র",
+      "date": "২৬শে মার্চ",
+      "causes": [],
+      "consequences": [],
+      "page_id": "p016",
+      "chunk_id": "p016_c001",
+      "evidence_span": "২৬শে মার্চ তারিখে মেজর জিয়াউর রহমান চট্টগ্রামের কালুরঘাট বেতার কেন্দ্র থেকে বাংলাদেশের স্বাধীনতা ঘোষণা করেন।"
+    }
+  ],
+  "chunk_metadata": [
+    {
+      "attempts": 1,
+      "latency_sec": 9.773,
+      "status": "SUCCESS",
+      "ungrounded_count": 7,
+      "unsupported_item_rate": 0.3043
+    }
+  ],
+  "postprocessed_kg": {
+    "entities": [
+      {
+        "entity_id": "e1",
+        "name": "শেখ মুজিবুর রহমান",
+        "entity_type": "PERSON",
+        "page_id": "p016",
+        "chunk_id": "p016_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "শেখ মুজিবুর রহমান",
+        "aliases": [
+          "শেখ মুজিবুর রহমান"
+        ]
+      },
+      {
+        "entity_id": "e12",
+        "name": "মেজর জিয়াউর রহমান",
+        "entity_type": "PERSON",
+        "page_id": "p016",
+        "chunk_id": "p016_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "মেজর জিয়াউর রহমান",
+        "aliases": [
+          "মেজর জিয়াউর রহমান"
+        ]
+      },
+      {
+        "entity_id": "ই১",
+        "name": "রাও ফরমান আলী",
+        "entity_type": "PERSON",
+        "page_id": "p016",
+        "chunk_id": "p016_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "রাও ফরমান আলী",
+        "aliases": [
+          "রাও ফরমান আলী"
+        ]
+      },
+      {
+        "entity_id": "e4",
+        "name": "টিক্কা খান",
+        "entity_type": "PERSON",
+        "page_id": "p016",
+        "chunk_id": "p016_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "টিকা খান",
+        "aliases": [
+          "টিক্কা খান"
+        ]
+      },
+      {
+        "entity_id": "e10",
+        "name": "জাতীয় গণহত্যা দিবস",
+        "entity_type": "EVENT",
+        "page_id": "p016",
+        "chunk_id": "p016_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "জাতীয় গণহত্যা দিবস",
+        "aliases": [
+          "জাতীয় গণহত্যা দিবস"
+        ]
+      },
+      {
+        "entity_id": "e2",
+        "name": "অপারেশন সার্চলাইট",
+        "entity_type": "EVENT",
+        "page_id": "p016",
+        "chunk_id": "p016_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "অপারেশন সার্চলাইট",
+        "aliases": [
+          "অপারেশন সার্চলাইট"
+        ]
+      },
+      {
+        "entity_id": "e15",
+        "name": "মহান মুক্তিযুদ্ধ",
+        "entity_type": "EVENT",
+        "page_id": "p016",
+        "chunk_id": "p016_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "মহান মুক্তিযুদ্ধ",
+        "aliases": [
+          "মহান মুক্তিযুদ্ধ"
+        ]
+      },
+      {
+        "entity_id": "e9",
+        "name": "কালরাত্রি",
+        "entity_type": "EVENT",
+        "page_id": "p016",
+        "chunk_id": "p016_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "কালরাত্রি",
+        "aliases": [
+          "কালরাত্রি"
+        ]
+      },
+      {
+        "entity_id": "e3",
+        "name": "২৫শে মার্চ",
+        "entity_type": "DATE/PERIOD",
+        "page_id": "p016",
+        "chunk_id": "p016_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "২৫শে মার্চ",
+        "aliases": [
+          "২৫শে মার্চ"
+        ]
+      },
+      {
+        "entity_id": "e11",
+        "name": "২৬শে মার্চ",
+        "entity_type": "DATE/PERIOD",
+        "page_id": "p016",
+        "chunk_id": "p016_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "২৬শে মার্চ",
+        "aliases": [
+          "২৬শে মার্চ"
+        ]
+      },
+      {
+        "entity_id": "e14",
+        "name": "২৭শে মার্চ",
+        "entity_type": "DATE/PERIOD",
+        "page_id": "p016",
+        "chunk_id": "p016_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "২৭শে মার্চ",
+        "aliases": [
+          "২৭শে মার্চ"
+        ]
+      },
+      {
+        "entity_id": "e5",
+        "name": "১৭ই মার্চ",
+        "entity_type": "DATE/PERIOD",
+        "page_id": "p016",
+        "chunk_id": "p016_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "১৭ই মার্চ",
+        "aliases": [
+          "১৭ই মার্চ"
+        ]
+      },
+      {
+        "entity_id": "e17",
+        "name": "বৈদ্যনাথতলার আম্রকানন",
+        "entity_type": "LOCATION",
+        "page_id": "p016",
+        "chunk_id": "p016_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "বৈদ্যনাথতলার আম্রকাননে",
+        "aliases": [
+          "বৈদ্যনাথতলার আম্রকানন"
+        ]
+      },
+      {
+        "entity_id": "e6",
+        "name": "রাজারবাগ পুলিশ লাইনস",
+        "entity_type": "LOCATION",
+        "page_id": "p016",
+        "chunk_id": "p016_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "রাজারবাগ পুলিশ লাইনস",
+        "aliases": [
+          "রাজারবাগ পুলিশ লাইনস"
+        ]
+      },
+      {
+        "entity_id": "e16",
+        "name": "মেহেরপুর জেলা",
+        "entity_type": "LOCATION",
+        "page_id": "p016",
+        "chunk_id": "p016_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "মেহেরপুর জেলার",
+        "aliases": [
+          "মেহেরপুর জেলা"
+        ]
+      },
+      {
+        "entity_id": "e13",
+        "name": "চট্টগ্রামের কালুরঘাট বেতার কেন্দ্র",
+        "entity_type": "LOCATION",
+        "page_id": "p016",
+        "chunk_id": "p016_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "চট্টগ্রামের কালুরঘাট বেতার কেন্দ্র",
+        "aliases": [
+          "চট্টগ্রামের কালুরঘাট বেতার কেন্দ্র"
+        ]
+      },
+      {
+        "entity_id": "e7",
+        "name": "পিলখানা ইপিআর সদর দপ্তর",
+        "entity_type": "LOCATION",
+        "page_id": "p016",
+        "chunk_id": "p016_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "পিলখানা ইপিআর সদর দপ্তর",
+        "aliases": [
+          "পিলখানা ইপিআর সদর দপ্তর"
+        ]
+      },
+      {
+        "entity_id": "e8",
+        "name": "ঢাকা বিশ্ববিদ্যালয়",
+        "entity_type": "ORGANIZATION",
+        "page_id": "p016",
+        "chunk_id": "p016_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "ঢাকা বিশ্ববিদ্যালয়",
+        "aliases": [
+          "ঢাকা বিশ্ববিদ্যালয়"
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "relation_id": "r1",
+        "head_text": "অপারেশন সার্চলাইট",
+        "head_type": "EVENT",
+        "relation_type": "occurred_on",
+        "tail_text": "২৫শে মার্চ",
+        "tail_type": "DATE/PERIOD",
+        "page_id": "p016",
+        "chunk_id": "p016_c001",
+        "evidence_span": "২৫শে মার্চ পাকিস্তানি বাহিনী নিরন্তর বাঙালীর ওপর “অপারেশন সার্চলাইট' নামক পরিকল্পনার মাধ্যমে নৃশংস গণহত্যা শুরু করে।"
+      },
+      {
+        "relation_id": "r2",
+        "head_text": "মেজর জিয়াউর রহমান",
+        "head_type": "PERSON",
+        "relation_type": "participated_in",
+        "tail_text": "মহান মুক্তিযুদ্ধ",
+        "tail_type": "EVENT",
+        "page_id": "p016",
+        "chunk_id": "p016_c001",
+        "evidence_span": "২৬শে মার্চ তারিখে মেজর জিয়াউর রহমান চট্টগ্রামের কালুরঘাট বেতার কেন্দ্র থেকে বাংলাদেশের স্বাধীনতা ঘোষণা করেন।"
+      },
+      {
+        "relation_id": "r3",
+        "head_text": "বৈদ্যনাথতলার আম্রকানন",
+        "head_type": "LOCATION",
+        "relation_type": "located_in",
+        "tail_text": "মেহেরপুর জেলা",
+        "tail_type": "LOCATION",
+        "page_id": "p016",
+        "chunk_id": "p016_c001",
+        "evidence_span": "মেহেরপুর জেলার বৈদ্যনাথতলার আম্রকাননে শপথ গ্রহণের মাধ্যমে এ সরকারের কার্যক্রম শুরু হয়।"
+      }
+    ],
+    "events": [
+      {
+        "event_id": "ev1",
+        "event_type": "GENOCIDE",
+        "trigger_name": "অপারেশন সার্চলাইট",
+        "participants": [
+          {
+            "name": "টিক্কা খান",
+            "entity_type": "PERSON",
+            "role": "planner"
+          },
+          {
+            "name": "রাও ফরমান আলী",
+            "entity_type": "PERSON",
+            "role": "planner"
+          }
+        ],
+        "location": "পূর্ব পাকিস্তান",
+        "date": "২৫শে মার্চ",
+        "causes": [],
+        "consequences": [],
+        "page_id": "p016",
+        "chunk_id": "p016_c001",
+        "evidence_span": "২৫শে মার্চ পাকিস্তানি বাহিনী নিরন্তর বাঙালীর ওপর “অপারেশন সার্চলাইট' নামক পরিকল্পনার মাধ্যমে নৃশংস গণহত্যা শুরু করে।"
+      },
+      {
+        "event_id": "ev2",
+        "event_type": "DECLARATION",
+        "trigger_name": "স্বাধীনতা ঘোষণা",
+        "participants": [
+          {
+            "name": "মেজর জিয়াউর রহমান",
+            "entity_type": "PERSON",
+            "role": "declarer"
+          }
+        ],
+        "location": "চট্টগ্রামের কালুরঘাট বেতার কেন্দ্র",
+        "date": "২৬শে মার্চ",
+        "causes": [],
+        "consequences": [],
+        "page_id": "p016",
+        "chunk_id": "p016_c001",
+        "evidence_span": "২৬শে মার্চ তারিখে মেজর জিয়াউর রহমান চট্টগ্রামের কালুরঘাট বেতার কেন্দ্র থেকে বাংলাদেশের স্বাধীনতা ঘোষণা করেন।"
+      }
+    ]
+  }
+}

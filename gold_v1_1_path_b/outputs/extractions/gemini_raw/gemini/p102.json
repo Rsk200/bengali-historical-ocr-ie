@@ -1,0 +1,49 @@
+{
+  "page_id": "p102",
+  "source_name": "gemini_raw",
+  "model_name": "gemini",
+  "split": "test",
+  "chunk_count": 1,
+  "entities": [
+    {
+      "entity_id": "e1",
+      "name": "প্রাচীন গ্রিস",
+      "entity_type": "LOCATION",
+      "page_id": "p102",
+      "chunk_id": "p102_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "প্রাচীন গ্রিসের"
+    }
+  ],
+  "relations": [],
+  "events": [],
+  "chunk_metadata": [
+    {
+      "attempts": 1,
+      "latency_sec": 5.615,
+      "status": "SUCCESS",
+      "ungrounded_count": 0,
+      "unsupported_item_rate": 0.0
+    }
+  ],
+  "postprocessed_kg": {
+    "entities": [
+      {
+        "entity_id": "e1",
+        "name": "প্রাচীন গ্রিস",
+        "entity_type": "LOCATION",
+        "page_id": "p102",
+        "chunk_id": "p102_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "প্রাচীন গ্রিসের",
+        "aliases": [
+          "প্রাচীন গ্রিস"
+        ]
+      }
+    ],
+    "relations": [],
+    "events": []
+  }
+}

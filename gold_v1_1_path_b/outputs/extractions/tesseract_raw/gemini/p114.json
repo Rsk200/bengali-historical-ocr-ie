@@ -1,0 +1,172 @@
+{
+  "page_id": "p114",
+  "source_name": "tesseract_raw",
+  "model_name": "gemini",
+  "split": "test",
+  "chunk_count": 2,
+  "entities": [
+    {
+      "entity_id": "e1",
+      "name": "বাংলাদেশ",
+      "entity_type": "LOCATION",
+      "page_id": "p114",
+      "chunk_id": "p114_c002",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "বাংলাদেশ"
+    },
+    {
+      "entity_id": "e2",
+      "name": "জাতিসংঘ",
+      "entity_type": "ORGANIZATION",
+      "page_id": "p114",
+      "chunk_id": "p114_c002",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "জাতিসংঘের"
+    },
+    {
+      "entity_id": "e3",
+      "name": "১৯৭৪",
+      "entity_type": "DATE/PERIOD",
+      "page_id": "p114",
+      "chunk_id": "p114_c002",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "১৯৭৪"
+    },
+    {
+      "entity_id": "e4",
+      "name": "মাহমুদ",
+      "entity_type": "PERSON",
+      "page_id": "p114",
+      "chunk_id": "p114_c002",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "মাহমুদ"
+    },
+    {
+      "entity_id": "e5",
+      "name": "আফ্রিকা",
+      "entity_type": "LOCATION",
+      "page_id": "p114",
+      "chunk_id": "p114_c002",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "আফ্রিকার"
+    }
+  ],
+  "relations": [
+    {
+      "relation_id": "r1",
+      "head_text": "বাংলাদেশ",
+      "head_type": "ORGANIZATION",
+      "relation_type": "participated_in",
+      "tail_text": "জাতিসংঘ",
+      "tail_type": "EVENT",
+      "page_id": "p114",
+      "chunk_id": "p114_c002",
+      "evidence_span": "বাংলাদেশ কত সালে জাতিসংঘের সদস্যপদ লাভ করে?"
+    }
+  ],
+  "events": [],
+  "chunk_metadata": [
+    {
+      "attempts": 1,
+      "latency_sec": 5.224,
+      "status": "SUCCESS",
+      "ungrounded_count": 0,
+      "unsupported_item_rate": 0.0
+    },
+    {
+      "attempts": 1,
+      "latency_sec": 6.9,
+      "status": "SUCCESS",
+      "ungrounded_count": 0,
+      "unsupported_item_rate": 0.0
+    }
+  ],
+  "postprocessed_kg": {
+    "entities": [
+      {
+        "entity_id": "e1",
+        "name": "বাংলাদেশ",
+        "entity_type": "LOCATION",
+        "page_id": "p114",
+        "chunk_id": "p114_c002",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "বাংলাদেশ",
+        "aliases": [
+          "বাংলাদেশ"
+        ]
+      },
+      {
+        "entity_id": "e5",
+        "name": "আফ্রিকা",
+        "entity_type": "LOCATION",
+        "page_id": "p114",
+        "chunk_id": "p114_c002",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "আফ্রিকার",
+        "aliases": [
+          "আফ্রিকা"
+        ]
+      },
+      {
+        "entity_id": "e2",
+        "name": "জাতিসংঘ",
+        "entity_type": "ORGANIZATION",
+        "page_id": "p114",
+        "chunk_id": "p114_c002",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "জাতিসংঘের",
+        "aliases": [
+          "জাতিসংঘ"
+        ]
+      },
+      {
+        "entity_id": "e3",
+        "name": "১৯৭৪",
+        "entity_type": "DATE/PERIOD",
+        "page_id": "p114",
+        "chunk_id": "p114_c002",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "১৯৭৪",
+        "aliases": [
+          "১৯৭৪"
+        ]
+      },
+      {
+        "entity_id": "e4",
+        "name": "মাহমুদ",
+        "entity_type": "PERSON",
+        "page_id": "p114",
+        "chunk_id": "p114_c002",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "মাহমুদ",
+        "aliases": [
+          "মাহমুদ"
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "relation_id": "r1",
+        "head_text": "বাংলাদেশ",
+        "head_type": "ORGANIZATION",
+        "relation_type": "participated_in",
+        "tail_text": "জাতিসংঘ",
+        "tail_type": "EVENT",
+        "page_id": "p114",
+        "chunk_id": "p114_c002",
+        "evidence_span": "বাংলাদেশ কত সালে জাতিসংঘের সদস্যপদ লাভ করে?"
+      }
+    ],
+    "events": []
+  }
+}

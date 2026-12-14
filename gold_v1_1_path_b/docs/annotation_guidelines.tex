@@ -1,0 +1,179 @@
+\documentclass[10pt,a4paper]{article}
+
+\usepackage{fontspec}
+\setmainfont{Times New Roman}
+\setsansfont{Arial}
+\setmonofont[Scale=0.86]{Consolas}
+\newfontfamily\banglafont[Script=Bengali,Scale=0.94]{Nirmala UI}
+\newcommand{\bn}[1]{{\banglafont #1}}
+
+\usepackage[a4paper,top=20mm,bottom=20mm,left=18mm,right=18mm,headheight=14pt]{geometry}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{tabularx}
+\usepackage{xcolor}
+\usepackage{amsmath,amssymb}
+\usepackage{fancyhdr}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{float}
+\usepackage[font=small,labelfont=bf,labelsep=period,skip=5pt]{caption}
+\usepackage[colorlinks=true,linkcolor=navyblue,urlcolor=navyblue]{hyperref}
+
+\definecolor{navyblue}{RGB}{27,54,93}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\texttt{annotation\_guidelines\_v1.1}}
+\fancyhead[R]{\small Gold Standard Annotation Protocol (38 Core Prose Pages)}
+\fancyfoot[C]{\small\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\titleformat{\section}
+  {\large\bfseries\color{navyblue}}
+  {\thesection}{0.6em}{}
+  [\vspace{-0.55em}\textcolor{navyblue}{\rule{\textwidth}{0.45pt}}]
+\titlespacing*{\section}{0pt}{11pt}{5pt}
+
+\titleformat{\subsection}
+  {\normalsize\bfseries\color{navyblue}}
+  {\thesubsection}{0.6em}{}
+\titlespacing*{\subsection}{0pt}{8pt}{3.5pt}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt}
+\setlength{\emergencystretch}{1.5em}
+
+\begin{document}
+
+\noindent\rule{\textwidth}{0.9pt}
+\begin{center}
+  \vspace{3pt}
+  {\LARGE\bfseries\color{navyblue} Gold Standard Annotation Guidelines (v1.1)}\\[5pt]
+  {\large Formal Ontology, Edge-Case Resolution, and Blind Adjudication Protocol\\[-1pt]
+  for Bengali Historical and Civic Information Extraction}
+  \vspace{3pt}
+\end{center}
+\noindent\rule{\textwidth}{0.9pt}
+
+\vspace{5pt}
+\noindent
+\begin{tabular}{@{}p{3.9cm}p{12.9cm}@{}}
+  \textbf{Corpus Source} & 2026 NCTB Class 9--10 \emph{Bangladesh and Global Studies} (\bn{বাংলাদেশ ও বিশ্বপরিচয়}), 300 DPI \\[2pt]
+  \textbf{Evaluated Splits} & 38 Core Prose Pages: 11 Dev (\texttt{ch01}: \texttt{p001}--\texttt{p011}) + 27 Held-Out Test (\texttt{ch02}, \texttt{ch08}, \texttt{ch09}) \\[2pt]
+  \textbf{Excluded Pages} & 6 End-of-Chapter Exercise/MCQ Pages (\texttt{p012}, \texttt{p013}, \texttt{p025}, \texttt{p106}, \texttt{p115}, \texttt{p116}) \\[2pt]
+  \textbf{Protocol Reference} & Dual independent human passes + rule-based adjudication (\emph{cf.}\ Ali, Rabby et al., EMNLP 2023)
+\end{tabular}
+
+% ==============================================================================
+\section{Blind Human-First Provenance and Anti-Leakage Protocol}
+% ==============================================================================
+
+To guarantee unbiased evaluation of OCR error propagation (RQ1 and RQ2), Gold Standard construction strictly obeys four provenance invariants:
+\begin{enumerate}[leftmargin=18pt,itemsep=2pt,topsep=2pt]
+  \item \textbf{Direct Scan Grounding:} Every \texttt{gold\_text} string is transcribed word-for-word directly from the 300-DPI textbook page scan (\texttt{data/raw\_scans/\{split\}/\{page\_id\}.png}) and standardized to Unicode NFC with canonicalized nukta codepoints (\bn{য়}, \bn{ড়}, \bn{ঢ়}).
+  \item \textbf{Zero OCR or LLM Pre-Annotation:} Annotators never view, copy, or post-edit outputs from any evaluated OCR system (\texttt{gemini\_raw}, \texttt{tesseract\_raw}, \texttt{easyocr}, \texttt{surya}, \texttt{marker\_ocr}, \texttt{qwen\_vl}) or any LLM extraction pass. Label Studio task exports carry empty \texttt{predictions} arrays.
+  \item \textbf{Exact Character-Offset Slice Invariant:} Every entity annotation $(s, e, \text{name}, \text{type})$ must satisfy exact Python substring identity: $\texttt{gold\_text}[s:e] \equiv \texttt{name}$.
+  \item \textbf{Independent Dual-Annotator Preservation:} Independent records from \texttt{Annotator 1} and \texttt{Annotator 2} are archived separately prior to deterministic adjudication into the canonical Gold files.
+\end{enumerate}
+
+% ==============================================================================
+\section{Entity Ontology Specification (6 Canonical Categories)}
+% ==============================================================================
+
+Only explicit, referential proper or historically individuated spans are annotated. Pronouns (\bn{তিনি}, \bn{তারা}) and generic common nouns (\bn{মানুষ}, \bn{জনগণ}, \bn{নেতা}, \bn{দেশ}) are excluded.
+
+\begin{table}[H]
+\centering
+\caption{Canonical six-class entity ontology with inclusion criteria, positive textbook spans, and exclusions.}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabularx}{\textwidth}{@{}l X X X@{}}
+\toprule
+\textbf{Entity Type} & \textbf{Scope} & \textbf{Positive Textbook Examples} & \textbf{Exclusions / Negative Examples} \\
+\midrule
+\texttt{PERSON} & Named historical, political, military, or intellectual individuals. & \bn{শেরে বাংলা এ. কে. ফজলুল হক}, \bn{বঙ্গবন্ধু শেখ মুজিবুর রহমান}, \bn{মেজর জিয়াউর রহমান}, \bn{আব্রাহাম লিংকন}, \bn{উইনস্টন চার্চিল} & Unnamed bare titles (\bn{প্রধানমন্ত্রী}, \bn{রাষ্ট্রপতি}) or collectives (\bn{বাঙালি জাতি}). \\[4pt]
+\texttt{ORGANIZATION} & Political parties, legislatures, military forces, institutions, regimes, UN bodies. & \bn{আওয়ামী লীগ}, \bn{যুক্তফ্রন্ট}, \bn{পাকিস্তান গণপরিষদ}, \bn{মুক্তিবাহিনী}, \bn{ঢাকা বিশ্ববিদ্যালয়}, \bn{নির্বাচন কমিশন}, \bn{জাতিসংঘ}, \bn{মুজিবনগর সরকার} & Bare office titles (\bn{মুখ্যমন্ত্রী}, \bn{স্পিকার}) or purely territorial country mentions. \\[4pt]
+\texttt{LOCATION} & Sovereign states (territorial), provinces, cities, venues, memorial sites. & \bn{বাংলাদেশ}, \bn{ভারত}, \bn{পূর্ব পাকিস্তান}, \bn{রেসকোর্স ময়দানে}, \bn{কালুরঘাট বেতার কেন্দ্র}, \bn{রায়েরবাজার বধ্যভূমি}, \bn{তেহরানে} & Toponyms embedded inside an \texttt{ORGANIZATION} (\bn{ঢাকা} in \bn{ঢাকা বিশ্ববিদ্যালয়}). \\[4pt]
+\texttt{EVENT} & Named movements, wars, uprisings, operations, elections, commemorations. & \bn{ভাষা আন্দোলন}, \bn{মুক্তিযুদ্ধ}, \bn{অপারেশন সার্চলাইট}, \bn{১৯৭০ সালের সাধারণ নির্বাচন}, \bn{প্রথম বিশ্বযুদ্ধ}, \bn{শহিদ বুদ্ধিজীবী দিবস} & Generic verbs (\bn{বিতর্ক শুরু হয়}, \bn{প্রতিবাদ করে}) without an event noun phrase. \\[4pt]
+\texttt{DATE/PERIOD} & Explicit calendar dates, years, date ranges, and bounded historical eras. & \bn{১৯৪৭ সালের ১৪ই আগস্ট}, \bn{১৯৭১ সালের ৭ই মার্চ}, \bn{১৯১৪-১৯১৮}, \bn{১৯২০ সালের ১০ জানুয়ারি}, \bn{বিশ শতকে} & Unanchored relative temporal adverbs (\bn{শুরু থেকেই}, \bn{পরবর্তীকালে}). \\[4pt]
+\texttt{DOCUMENT/}\newline\texttt{TREATY/LAW} & Constitutions, charters, treaties, laws, manifestos, decrees, archival works. & \bn{৮ দফা চুক্তি}, \bn{২১ দফা কর্মসূচি}, \bn{৬ দফা}, \bn{সংবিধান}, \bn{১৪৪ ধারা}, \bn{স্বাধীনতার ঘোষণাপত্র}, \bn{নির্বাচনি আচরণবিধি} & Generic unindividuated words (\bn{আইন}, \bn{চুক্তি}, \bn{প্রস্তাব}). \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+% ==============================================================================
+\section{Directed Relation Ontology (10 Canonical Predicates)}
+% ==============================================================================
+
+Every directed triple $(h, r, t)$ must satisfy the strict domain/range type constraints enforced in \texttt{src/schema.py} and carry a verbatim \texttt{evidence\_span} from the same page:
+
+\begin{table}[H]
+\centering
+\caption{Directed relation predicates, domain/range constraints, and canonical textbook examples.}
+\footnotesize
+\setlength{\tabcolsep}{4.2pt}
+\begin{tabularx}{\textwidth}{@{}l l l X@{}}
+\toprule
+\textbf{Relation Predicate} & \textbf{Allowed Head Type} & \textbf{Allowed Tail Type} & \textbf{Textbook Grounded Example} \\
+\midrule
+\texttt{participated\_in} & \texttt{PERSON}, \texttt{ORG} & \texttt{EVENT} & (\bn{আওয়ামী লীগ}, \texttt{participated\_in}, \bn{১৯৭০ সালের সাধারণ নির্বাচন}) \\
+\texttt{led\_by} & \texttt{ORG}, \texttt{EVENT} & \texttt{PERSON} & (\bn{তমদ্দুন মজলিস}, \texttt{led\_by}, \bn{আবুল কাশেম}) \\
+\texttt{member\_of} & \texttt{PERSON} & \texttt{ORG} & (\bn{ধীরেন্দ্রনাথ দত্ত}, \texttt{member\_of}, \bn{পাকিস্তান গণপরিষদ}) \\
+\texttt{occurred\_at} & \texttt{EVENT} & \texttt{LOCATION} & (\bn{ঐতিহাসিক ভাষণ}, \texttt{occurred\_at}, \bn{রেসকোর্স ময়দানে}) \\
+\texttt{occurred\_on} & \texttt{EVENT}, \texttt{DOC} & \texttt{DATE/PERIOD} & (\bn{মুক্তিযুদ্ধ}, \texttt{occurred\_on}, \bn{১৯৭১ সালে}) \\
+\texttt{caused} & \texttt{EVENT}, \texttt{DOC} & \texttt{EVENT} & (\bn{১৪৪ ধারা}, \texttt{caused}, \bn{ভাষা আন্দোলন}) \\
+\texttt{resulted\_in} & \texttt{EVENT} & \texttt{EVENT}, \texttt{DOC}, \texttt{ORG} & (\bn{প্রথম বিশ্বযুদ্ধ}, \texttt{resulted\_in}, \bn{লীগ অব নেশনস}) \\
+\texttt{preceded} & \texttt{EVENT} & \texttt{EVENT} & (\bn{প্রথম বিশ্বযুদ্ধ}, \texttt{preceded}, \bn{দ্বিতীয় বিশ্বযুদ্ধ}) \\
+\texttt{signed\_issued} & \texttt{PERSON}, \texttt{ORG} & \texttt{DOC} & (\bn{খাজা নাজিমুদ্দীন}, \texttt{signed\_issued}, \bn{৮ দফা চুক্তি}) \\
+\texttt{located\_in} & \texttt{LOCATION}, \texttt{ORG} & \texttt{LOCATION} & (\bn{রেসকোর্স ময়দানে}, \texttt{located\_in}, \bn{ঢাকার}) \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+% ==============================================================================
+\section{Resolution of Complex Linguistic and Structural Edge Cases}
+% ==============================================================================
+
+\subsection{Ambiguous Cases (Geopolitical Metonymy, Bare Titles, Event vs.\ Document)}
+\begin{itemize}[leftmargin=18pt,itemsep=2pt,topsep=2pt]
+  \item \textbf{Geopolitical \texttt{LOCATION} vs.\ Regime \texttt{ORGANIZATION}:} Country and province names (\bn{পাকিস্তান}, \bn{ভারত}, \bn{পূর্ববাংলা}) default to \texttt{LOCATION} unless paired with an explicit institutional head noun (\bn{পাকিস্তান সরকার}, \bn{মুজিবনগর সরকার}, \bn{আইয়ুব সরকার} $\rightarrow$ \texttt{ORGANIZATION}).
+  \item \textbf{Prohibition of Bare Titles as Organizations:} Standalone titles (\bn{প্রধানমন্ত্রী}, \bn{রাষ্ট্রপতি}, \bn{মুখ্যমন্ত্রী}, \bn{মহাসচিব}) are rejected as \texttt{ORGANIZATION} nodes by Pydantic schema validation; they are included only when forming a contiguous title+name \texttt{PERSON} span (\bn{প্রেসিডেন্ট জেনারেল ইয়াহিয়া খান}) or explicit institutional body (\bn{নির্বাচন কমিশন}).
+  \item \textbf{\texttt{EVENT} vs.\ \texttt{DOCUMENT/TREATY/LAW}:} Collective socio-political processes (\bn{ভাষা আন্দোলন}, \bn{জাতীয় সংসদ নির্বাচন}) are \texttt{EVENT}, whereas codified texts, charters, decrees, and statutes (\bn{৬ দফা}, \bn{সংবিধান}, \bn{জাতিসংঘ সনদ}) are \texttt{DOCUMENT/TREATY/LAW}.
+\end{itemize}
+
+\subsection{Overlapping and Nested Entities (Flat Maximal-Span Rule)}
+To maintain disjoint character intervals, annotations follow a \textbf{Flat Maximal-Span Principle}:
+\begin{itemize}[leftmargin=18pt,itemsep=2pt,topsep=2pt]
+  \item \textbf{Honorifics + Proper Names:} Contiguous honorifics and military/academic titles merge into a single maximal \texttt{PERSON} span (e.g., \bn{শেরে বাংলা এ. কে. ফজলুল হক}, \bn{লেফটেন্যান্ট জেনারেল জগজিৎ সিং অরোরা}).
+  \item \textbf{Toponyms Embedded in Institutions:} Institutional spans whose prefix is a place name are tagged once at maximal scope under the syntactic head noun (e.g., \bn{ঢাকা বিশ্ববিদ্যালয়} $\rightarrow$ \texttt{ORGANIZATION}; \bn{মুজিবনগর সরকার} $\rightarrow$ \texttt{ORGANIZATION}), without nesting a separate \texttt{LOCATION} span inside the same characters.
+\end{itemize}
+
+\subsection{Bangla Inflectional Variations (Two-Stage Grounding-vs-Matching Protocol)}
+Because Bangla agglutinates case markers (\bn{-কে}, \bn{-র}, \bn{-এর}, \bn{-এ}, \bn{-তে}, \bn{-য়}, \bn{-দের}) directly onto noun stems:
+\begin{enumerate}[leftmargin=18pt,itemsep=2pt,topsep=2pt]
+  \item \textbf{Annotation Grounding:} Annotators ground full whitespace-bounded orthographic tokens (e.g., \bn{যুক্তফ্রন্টকে}, \bn{মুসলিম লীগের}, \bn{রেসকোর্স ময়দানে}) whenever internal vowel signs (\bn{ে}) cannot be split cleanly without corrupting Unicode clusters or clipping stem consonants, while excluding free postpositions (\bn{থেকে}, \bn{হতে}, \bn{কর্তৃক}).
+  \item \textbf{Evaluation Normalization:} During IAA and Tier 1 extraction scoring, \texttt{strip\_bangla\_suffixes\_for\_matching()} deterministically strips 22 ordered Bangla inflectional endings (requiring $\ge 2$ base consonants remaining), mapping \bn{আওয়ামী লীগকে} and \bn{আওয়ামী লীগ} to the identical canonical stem \bn{আওয়ামী লীগ}.
+\end{enumerate}
+
+\subsection{Event Triggers vs.\ Event Evidence Spans}
+Every \texttt{EventFrame} separates its \textbf{atomic anchor} from its \textbf{textual proof}:
+\begin{itemize}[leftmargin=18pt,itemsep=2pt,topsep=2pt]
+  \item \texttt{trigger\_name}: Concise verbatim event phrase ($2\text{--}6$ words, e.g., \bn{ঐতিহাসিক ভাষণ}, \bn{আত্মসমর্পণ দলিলে স্বাক্ষর}, \bn{জাতিসংঘ গঠন}) anchoring atomic alignment across annotators (`Event Atomic Slot F1`).
+  \item \texttt{evidence\_span}: The complete verbatim sentence (or contiguous two-sentence clause) from \texttt{gold\_text} containing the trigger and substantiating its \texttt{date}, \texttt{location}, \texttt{participants}, \texttt{causes}, and \texttt{consequences}.
+\end{itemize}
+
+% ==============================================================================
+\section{Deterministic Adjudication Rules (\texttt{A1}--\texttt{A4})}
+% ==============================================================================
+
+Disagreements between independent passes (\texttt{Annotator 1} vs.\ \texttt{Annotator 2}) are resolved via four explicit rules:
+\begin{enumerate}[leftmargin=18pt,itemsep=2pt,topsep=2pt]
+  \item \textbf{Rule A1 (Maximal Contiguous Date):} Prefer full year+day+month spans (\bn{১৯৪৭ সালের ১৪ই আগস্ট}) over partial day-month spans (\bn{১৪ই আগস্ট}) when contiguous.
+  \item \textbf{Rule A2 (Orthographic Token Integrity):} Prefer complete unclipped orthographic word tokens over mid-grapheme suffix cuts, relying on \texttt{strip\_bangla\_suffixes\_for\_matching()} for stem equivalence.
+  \item \textbf{Rule A3 (Head-Noun Governance):} Resolve overlapping nested entity conflicts via the syntactic head noun (\bn{মুজিবনগর সরকার} $\rightarrow$ \texttt{ORGANIZATION}; standalone \bn{মুজিবনগরে} $\rightarrow$ \texttt{LOCATION}).
+  \item \textbf{Rule A4 (Schema Domain/Range Enforcement):} Resolve relation predicate conflicts strictly via Table 2 domain/range constraints (e.g., \texttt{PERSON/ORG} $\to$ \texttt{DOC} requires \texttt{signed\_issued}, never \texttt{caused}).
+\end{enumerate}
+
+\end{document}

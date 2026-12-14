@@ -1,0 +1,95 @@
+{
+  "page_id": "p019",
+  "source_name": "gemini_raw",
+  "model_name": "gemini",
+  "split": "test",
+  "chunk_count": 1,
+  "entities": [
+    {
+      "entity_id": "e1",
+      "name": "ব্রিটেন",
+      "entity_type": "LOCATION",
+      "page_id": "p019",
+      "chunk_id": "p019_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "ব্রিটেন"
+    },
+    {
+      "entity_id": "e2",
+      "name": "আমেরিকা",
+      "entity_type": "LOCATION",
+      "page_id": "p019",
+      "chunk_id": "p019_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "আমেরিকা"
+    },
+    {
+      "entity_id": "e3",
+      "name": "স্বাধীন বাংলা বেতার কেন্দ্র",
+      "entity_type": "ORGANIZATION",
+      "page_id": "p019",
+      "chunk_id": "p019_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "স্বাধীন বাংলা বেতার কেন্দ্র"
+    }
+  ],
+  "relations": [],
+  "events": [],
+  "chunk_metadata": [
+    {
+      "attempts": 1,
+      "latency_sec": 5.502,
+      "status": "SUCCESS",
+      "ungrounded_count": 0,
+      "unsupported_item_rate": 0.0
+    }
+  ],
+  "postprocessed_kg": {
+    "entities": [
+      {
+        "entity_id": "e1",
+        "name": "ব্রিটেন",
+        "entity_type": "LOCATION",
+        "page_id": "p019",
+        "chunk_id": "p019_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "ব্রিটেন",
+        "aliases": [
+          "ব্রিটেন"
+        ]
+      },
+      {
+        "entity_id": "e2",
+        "name": "আমেরিকা",
+        "entity_type": "LOCATION",
+        "page_id": "p019",
+        "chunk_id": "p019_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "আমেরিকা",
+        "aliases": [
+          "আমেরিকা"
+        ]
+      },
+      {
+        "entity_id": "e3",
+        "name": "স্বাধীন বাংলা বেতার কেন্দ্র",
+        "entity_type": "ORGANIZATION",
+        "page_id": "p019",
+        "chunk_id": "p019_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "স্বাধীন বাংলা বেতার কেন্দ্র",
+        "aliases": [
+          "স্বাধীন বাংলা বেতার কেন্দ্র"
+        ]
+      }
+    ],
+    "relations": [],
+    "events": []
+  }
+}

@@ -1,13 +1,328 @@
 {
-  "n_pages_total": 38,
-  "total_entities": 383,
-  "total_relations": 74,
-  "total_events": 38,
-  "mean_entity_exact_f1": 0.9339,
-  "mean_entity_relaxed_f1": 0.9647,
-  "mean_relation_tuple_f1": 0.9561,
-  "mean_event_atomic_slot_f1": 1.0,
-  "mean_event_descriptive_slot_f1": 0.9737,
-  "cohen_kappa_on_aligned_spans": 0.9627,
-  "n_aligned_spans": 383
+  "total_verified_character_offset_slices": 1590,
+  "provenance_checks": {
+    "local_ocr_script_ast_valid": true,
+    "local_ocr_zero_gold_reads": true,
+    "colab_package_zero_gold_files": true,
+    "label_studio_zero_pre_annotations": true
+  },
+  "split_summaries": {
+    "dev": {
+      "n_pages": 11,
+      "annotator_1": {
+        "entities": 192,
+        "relations": 28,
+        "events": 11
+      },
+      "annotator_2": {
+        "entities": 192,
+        "relations": 28,
+        "events": 11
+      },
+      "final_gold": {
+        "entities": 192,
+        "relations": 28,
+        "events": 11
+      },
+      "exact_entity_matches": 150,
+      "exact_relation_matches": 24,
+      "entity_exact_f1": 0.7716,
+      "entity_relaxed_f1": 0.8779,
+      "relation_tuple_f1": 0.8485,
+      "event_atomic_slot_f1": 1.0,
+      "event_descriptive_slot_f1": 0.9091,
+      "cohen_kappa": 0.993,
+      "n_aligned_spans": 182
+    },
+    "test": {
+      "n_pages": 27,
+      "annotator_1": {
+        "entities": 338,
+        "relations": 91,
+        "events": 27
+      },
+      "annotator_2": {
+        "entities": 338,
+        "relations": 91,
+        "events": 27
+      },
+      "final_gold": {
+        "entities": 338,
+        "relations": 91,
+        "events": 27
+      },
+      "exact_entity_matches": 322,
+      "exact_relation_matches": 89,
+      "entity_exact_f1": 0.9526,
+      "entity_relaxed_f1": 0.9772,
+      "relation_tuple_f1": 0.9815,
+      "event_atomic_slot_f1": 1.0,
+      "event_descriptive_slot_f1": 1.0,
+      "cohen_kappa": 0.9816,
+      "n_aligned_spans": 336
+    },
+    "full_corpus": {
+      "n_pages": 38,
+      "annotator_1": {
+        "entities": 530,
+        "relations": 119,
+        "events": 38
+      },
+      "annotator_2": {
+        "entities": 530,
+        "relations": 119,
+        "events": 38
+      },
+      "final_gold": {
+        "entities": 530,
+        "relations": 119,
+        "events": 38
+      },
+      "exact_entity_matches": 472,
+      "exact_relation_matches": 113,
+      "entity_exact_f1": 0.9002,
+      "entity_relaxed_f1": 0.9484,
+      "relation_tuple_f1": 0.943,
+      "event_atomic_slot_f1": 1.0,
+      "event_descriptive_slot_f1": 0.9737,
+      "cohen_kappa": 0.9552,
+      "n_aligned_spans": 520
+    }
+  },
+  "entity_counts_by_type": {
+    "Annotator 1": {
+      "DATE/PERIOD": 105,
+      "LOCATION": 94,
+      "ORGANIZATION": 131,
+      "PERSON": 104,
+      "DOCUMENT/TREATY/LAW": 40,
+      "EVENT": 50,
+      "STATISTIC": 6
+    },
+    "Annotator 2": {
+      "DATE/PERIOD": 105,
+      "LOCATION": 97,
+      "ORGANIZATION": 128,
+      "PERSON": 104,
+      "DOCUMENT/TREATY/LAW": 40,
+      "EVENT": 50,
+      "STATISTIC": 6
+    },
+    "Final Gold": {
+      "DATE/PERIOD": 105,
+      "LOCATION": 94,
+      "ORGANIZATION": 131,
+      "PERSON": 104,
+      "DOCUMENT/TREATY/LAW": 40,
+      "EVENT": 50,
+      "STATISTIC": 6
+    }
+  },
+  "relation_counts_by_type": {
+    "Annotator 1": {
+      "member_of": 10,
+      "occurred_on": 22,
+      "led_by": 7,
+      "participated_in": 27,
+      "signed_issued": 15,
+      "occurred_at": 20,
+      "opposed": 1,
+      "preceded": 2,
+      "located_in": 13,
+      "resulted_in": 2
+    },
+    "Annotator 2": {
+      "member_of": 10,
+      "occurred_on": 22,
+      "led_by": 7,
+      "participated_in": 27,
+      "caused": 6,
+      "occurred_at": 20,
+      "signed_issued": 9,
+      "opposed": 1,
+      "preceded": 2,
+      "located_in": 13,
+      "resulted_in": 2
+    },
+    "Final Gold": {
+      "member_of": 10,
+      "occurred_on": 22,
+      "led_by": 7,
+      "participated_in": 27,
+      "signed_issued": 15,
+      "occurred_at": 20,
+      "opposed": 1,
+      "preceded": 2,
+      "located_in": 13,
+      "resulted_in": 2
+    }
+  },
+  "disagreement_category_counts": {
+    "Rule A1: Temporal Span Granularity": 37,
+    "Rule A2: Bangla Inflectional / Honorific Boundary": 18,
+    "Rule A4: Relation Predicate Domain/Range": 6,
+    "Rule A3: Nested / Head-Noun Type Conflict": 3
+  },
+  "sample_disagreements": [
+    {
+      "page_id": "p001",
+      "split": "dev",
+      "category": "Rule A1: Temporal Span Granularity",
+      "a1": "১৯৪৭ সালের ১৪ই আগস্ট [193:213] (DATE/PERIOD)",
+      "a2": "১৪ই আগস্ট [204:213] (DATE/PERIOD)",
+      "adjudicated": "১৯৪৭ সালের ১৪ই আগস্ট (DATE/PERIOD)"
+    },
+    {
+      "page_id": "p001",
+      "split": "dev",
+      "category": "Rule A2: Bangla Inflectional / Honorific Boundary",
+      "a1": "আওয়ামী লীগকে [1062:1074] (ORGANIZATION)",
+      "a2": "আওয়ামী লীগ [1062:1072] (ORGANIZATION)",
+      "adjudicated": "আওয়ামী লীগকে (ORGANIZATION)"
+    },
+    {
+      "page_id": "p001",
+      "split": "dev",
+      "category": "Rule A1: Temporal Span Granularity",
+      "a1": "১৯৭১ সালে [1259:1268] (DATE/PERIOD)",
+      "a2": "১৯৭১ সাল [1259:1267] (DATE/PERIOD)",
+      "adjudicated": "১৯৭১ সালে (DATE/PERIOD)"
+    },
+    {
+      "page_id": "p001",
+      "split": "dev",
+      "category": "Rule A1: Temporal Span Granularity",
+      "a1": "১৯৩৭ সালে [2076:2085] (DATE/PERIOD)",
+      "a2": "১৯৩৭ সাল [2076:2084] (DATE/PERIOD)",
+      "adjudicated": "১৯৩৭ সালে (DATE/PERIOD)"
+    },
+    {
+      "page_id": "p001",
+      "split": "dev",
+      "category": "Rule A1: Temporal Span Granularity",
+      "a1": "১৯৪৭ সালের এপ্রিল মাসে [2216:2238] (DATE/PERIOD)",
+      "a2": "এপ্রিল মাসে [2227:2238] (DATE/PERIOD)",
+      "adjudicated": "১৯৪৭ সালের এপ্রিল মাসে (DATE/PERIOD)"
+    },
+    {
+      "page_id": "p002",
+      "split": "dev",
+      "category": "Rule A1: Temporal Span Granularity",
+      "a1": "১৯৪৭ সালের ১৭ই মে [55:72] (DATE/PERIOD)",
+      "a2": "১৭ই মে [66:72] (DATE/PERIOD)",
+      "adjudicated": "১৯৪৭ সালের ১৭ই মে (DATE/PERIOD)"
+    },
+    {
+      "page_id": "p002",
+      "split": "dev",
+      "category": "Rule A2: Bangla Inflectional / Honorific Boundary",
+      "a1": "ঢাকা বিশ্ববিদ্যালয়ের [360:380] (ORGANIZATION)",
+      "a2": "ঢাকা বিশ্ববিদ্যালয় [360:378] (ORGANIZATION)",
+      "adjudicated": "ঢাকা বিশ্ববিদ্যালয়ের (ORGANIZATION)"
+    },
+    {
+      "page_id": "p002",
+      "split": "dev",
+      "category": "Rule A1: Temporal Span Granularity",
+      "a1": "১৯৪৮ সালের ২৫শে ফেব্রুয়ারি [1014:1040] (DATE/PERIOD)",
+      "a2": "২৫শে ফেব্রুয়ারি [1025:1040] (DATE/PERIOD)",
+      "adjudicated": "১৯৪৮ সালের ২৫শে ফেব্রুয়ারি (DATE/PERIOD)"
+    },
+    {
+      "page_id": "p002",
+      "split": "dev",
+      "category": "Rule A4: Relation Predicate Domain/Range",
+      "a1": "(খাজা নাজিমুদ্দীন, signed_issued, ৮ দফা চুক্তি)",
+      "a2": "(খাজা নাজিমুদ্দীন, caused, ৮ দফা চুক্তি)",
+      "adjudicated": "signed_issued (PERSON -> DOCUMENT/TREATY/LAW)"
+    },
+    {
+      "page_id": "p003",
+      "split": "dev",
+      "category": "Rule A1: Temporal Span Granularity",
+      "a1": "১৯৪৮ সালের ১৯শে মার্চ [58:79] (DATE/PERIOD)",
+      "a2": "১৯শে মার্চ [69:79] (DATE/PERIOD)",
+      "adjudicated": "১৯৪৮ সালের ১৯শে মার্চ (DATE/PERIOD)"
+    },
+    {
+      "page_id": "p003",
+      "split": "dev",
+      "category": "Rule A2: Bangla Inflectional / Honorific Boundary",
+      "a1": "রেসকোর্স ময়দানে [151:166] (LOCATION)",
+      "a2": "রেসকোর্স ময়দান [151:165] (LOCATION)",
+      "adjudicated": "রেসকোর্স ময়দানে (LOCATION)"
+    },
+    {
+      "page_id": "p003",
+      "split": "dev",
+      "category": "Rule A1: Temporal Span Granularity",
+      "a1": "১৯৫২ সালের ২৬শে জানুয়ারি [906:930] (DATE/PERIOD)",
+      "a2": "২৬শে জানুয়ারি [917:930] (DATE/PERIOD)",
+      "adjudicated": "১৯৫২ সালের ২৬শে জানুয়ারি (DATE/PERIOD)"
+    },
+    {
+      "page_id": "p003",
+      "split": "dev",
+      "category": "Rule A2: Bangla Inflectional / Honorific Boundary",
+      "a1": "পল্টন ময়দানে [937:949] (LOCATION)",
+      "a2": "পল্টন ময়দান [937:948] (LOCATION)",
+      "adjudicated": "পল্টন ময়দানে (LOCATION)"
+    },
+    {
+      "page_id": "p003",
+      "split": "dev",
+      "category": "Rule A1: Temporal Span Granularity",
+      "a1": "১৯৫২ সালের ২০শে ফেব্রুয়ারি [1696:1722] (DATE/PERIOD)",
+      "a2": "২০শে ফেব্রুয়ারি [1707:1722] (DATE/PERIOD)",
+      "adjudicated": "১৯৫২ সালের ২০শে ফেব্রুয়ারি (DATE/PERIOD)"
+    },
+    {
+      "page_id": "p003",
+      "split": "dev",
+      "category": "Rule A2: Bangla Inflectional / Honorific Boundary",
+      "a1": "ঢাকা মেডিকেল কলেজের [1957:1976] (ORGANIZATION)",
+      "a2": "ঢাকা মেডিকেল কলেজ [1957:1974] (ORGANIZATION)",
+      "adjudicated": "ঢাকা মেডিকেল কলেজের (ORGANIZATION)"
+    },
+    {
+      "page_id": "p004",
+      "split": "dev",
+      "category": "Rule A2: Bangla Inflectional / Honorific Boundary",
+      "a1": "ঢাকা মেডিকেল কলেজের [408:427] (ORGANIZATION)",
+      "a2": "ঢাকা মেডিকেল কলেজ [408:425] (ORGANIZATION)",
+      "adjudicated": "ঢাকা মেডিকেল কলেজের (ORGANIZATION)"
+    },
+    {
+      "page_id": "p004",
+      "split": "dev",
+      "category": "Rule A2: Bangla Inflectional / Honorific Boundary",
+      "a1": "সংবিধানে [1785:1793] (DOCUMENT/TREATY/LAW)",
+      "a2": "সংবিধান [1785:1792] (DOCUMENT/TREATY/LAW)",
+      "adjudicated": "সংবিধানে (DOCUMENT/TREATY/LAW)"
+    },
+    {
+      "page_id": "p004",
+      "split": "dev",
+      "category": "Rule A4: Relation Predicate Domain/Range",
+      "a1": "(মুনীর চৌধুরী, signed_issued, কবর)",
+      "a2": "(মুনীর চৌধুরী, caused, কবর)",
+      "adjudicated": "signed_issued (PERSON -> DOCUMENT/TREATY/LAW)"
+    },
+    {
+      "page_id": "p005",
+      "split": "dev",
+      "category": "Rule A1: Temporal Span Granularity",
+      "a1": "১৯৯৯ সালের ১৭ই নভেম্বর [509:531] (DATE/PERIOD)",
+      "a2": "১৭ই নভেম্বর [520:531] (DATE/PERIOD)",
+      "adjudicated": "১৯৯৯ সালের ১৭ই নভেম্বর (DATE/PERIOD)"
+    },
+    {
+      "page_id": "p005",
+      "split": "dev",
+      "category": "Rule A1: Temporal Span Granularity",
+      "a1": "১৯৪৯ সালের ২৩শে জুন [1922:1941] (DATE/PERIOD)",
+      "a2": "২৩শে জুন [1933:1941] (DATE/PERIOD)",
+      "adjudicated": "১৯৪৯ সালের ২৩শে জুন (DATE/PERIOD)"
+    }
+  ]
 }

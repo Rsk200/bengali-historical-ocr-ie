@@ -1,0 +1,241 @@
+{
+  "page_id": "p099",
+  "source_name": "tesseract_raw",
+  "model_name": "gemini",
+  "split": "test",
+  "chunk_count": 2,
+  "entities": [
+    {
+      "entity_id": "e1",
+      "name": "গ্রিস",
+      "entity_type": "LOCATION",
+      "page_id": "p099",
+      "chunk_id": "p099_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "প্রাচীন গ্রিসের এথেনে"
+    },
+    {
+      "entity_id": "e2",
+      "name": "এথেন",
+      "entity_type": "LOCATION",
+      "page_id": "p099",
+      "chunk_id": "p099_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "প্রাচীন গ্রিসের এথেনে"
+    },
+    {
+      "entity_id": "e3",
+      "name": "ইউরোপ",
+      "entity_type": "LOCATION",
+      "page_id": "p099",
+      "chunk_id": "p099_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "ইউরোপে গণতন্ত্রের পুনর্জন্ম ঘটে"
+    },
+    {
+      "entity_id": "e4",
+      "name": "ইংল্যান্ড",
+      "entity_type": "LOCATION",
+      "page_id": "p099",
+      "chunk_id": "p099_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "ইল্ল্যান্ডকে চিহ্নিত করা হয়"
+    },
+    {
+      "entity_id": "e5",
+      "name": "সুইজারল্যান্ড",
+      "entity_type": "LOCATION",
+      "page_id": "p099",
+      "chunk_id": "p099_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "সুইজারল্যান্ডের কয়েকটি অঞ্চলে"
+    },
+    {
+      "entity_id": "e6",
+      "name": "খ্রিস্টীয় সপ্তদশ ও অক্টাদশ শতাব্দী",
+      "entity_type": "DATE/PERIOD",
+      "page_id": "p099",
+      "chunk_id": "p099_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "খ্রিস্টীয় সপ্তদশ ও অক্টাদশ শতাব্দীতে ইউরোপে গণতন্ত্রের পুনর্জন্ম ঘটে"
+    },
+    {
+      "entity_id": "e7",
+      "name": "উনিশ ও বিশ শতক",
+      "entity_type": "DATE/PERIOD",
+      "page_id": "p099",
+      "chunk_id": "p099_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "উনিশ ও বিশ শতকে পৃথিবীর বিভিন্ন দেশে গণতান্ত্রিক ব্যবস্থার প্রচলন দেখা যায়"
+    },
+    {
+      "entity_id": "e8",
+      "name": "অষ্টাদশ শতক",
+      "entity_type": "DATE/PERIOD",
+      "page_id": "p099",
+      "chunk_id": "p099_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "অষ্টাদশ শতকের গণতান্ত্রিক ভাবধারার উৎসমূল"
+    }
+  ],
+  "relations": [
+    {
+      "relation_id": "r1",
+      "head_text": "এথেন",
+      "head_type": "LOCATION",
+      "relation_type": "located_in",
+      "tail_text": "গ্রিস",
+      "tail_type": "LOCATION",
+      "page_id": "p099",
+      "chunk_id": "p099_c001",
+      "evidence_span": "প্রাচীন গ্রিসের এথেনে"
+    }
+  ],
+  "events": [],
+  "chunk_metadata": [
+    {
+      "attempts": 1,
+      "latency_sec": 6.409,
+      "status": "SUCCESS",
+      "ungrounded_count": 5,
+      "unsupported_item_rate": 0.5556
+    },
+    {
+      "attempts": 1,
+      "latency_sec": 5.163,
+      "status": "SUCCESS",
+      "ungrounded_count": 0,
+      "unsupported_item_rate": 0.0
+    }
+  ],
+  "postprocessed_kg": {
+    "entities": [
+      {
+        "entity_id": "e5",
+        "name": "সুইজারল্যান্ড",
+        "entity_type": "LOCATION",
+        "page_id": "p099",
+        "chunk_id": "p099_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "সুইজারল্যান্ডের কয়েকটি অঞ্চলে",
+        "aliases": [
+          "সুইজারল্যান্ড"
+        ]
+      },
+      {
+        "entity_id": "e4",
+        "name": "ইংল্যান্ড",
+        "entity_type": "LOCATION",
+        "page_id": "p099",
+        "chunk_id": "p099_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "ইল্ল্যান্ডকে চিহ্নিত করা হয়",
+        "aliases": [
+          "ইংল্যান্ড"
+        ]
+      },
+      {
+        "entity_id": "e1",
+        "name": "গ্রিস",
+        "entity_type": "LOCATION",
+        "page_id": "p099",
+        "chunk_id": "p099_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "প্রাচীন গ্রিসের এথেনে",
+        "aliases": [
+          "গ্রিস"
+        ]
+      },
+      {
+        "entity_id": "e3",
+        "name": "ইউরোপ",
+        "entity_type": "LOCATION",
+        "page_id": "p099",
+        "chunk_id": "p099_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "ইউরোপে গণতন্ত্রের পুনর্জন্ম ঘটে",
+        "aliases": [
+          "ইউরোপ"
+        ]
+      },
+      {
+        "entity_id": "e2",
+        "name": "এথেন",
+        "entity_type": "LOCATION",
+        "page_id": "p099",
+        "chunk_id": "p099_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "প্রাচীন গ্রিসের এথেনে",
+        "aliases": [
+          "এথেন"
+        ]
+      },
+      {
+        "entity_id": "e6",
+        "name": "খ্রিস্টীয় সপ্তদশ ও অক্টাদশ শতাব্দী",
+        "entity_type": "DATE/PERIOD",
+        "page_id": "p099",
+        "chunk_id": "p099_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "খ্রিস্টীয় সপ্তদশ ও অক্টাদশ শতাব্দীতে ইউরোপে গণতন্ত্রের পুনর্জন্ম ঘটে",
+        "aliases": [
+          "খ্রিস্টীয় সপ্তদশ ও অক্টাদশ শতাব্দী"
+        ]
+      },
+      {
+        "entity_id": "e7",
+        "name": "উনিশ ও বিশ শতক",
+        "entity_type": "DATE/PERIOD",
+        "page_id": "p099",
+        "chunk_id": "p099_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "উনিশ ও বিশ শতকে পৃথিবীর বিভিন্ন দেশে গণতান্ত্রিক ব্যবস্থার প্রচলন দেখা যায়",
+        "aliases": [
+          "উনিশ ও বিশ শতক"
+        ]
+      },
+      {
+        "entity_id": "e8",
+        "name": "অষ্টাদশ শতক",
+        "entity_type": "DATE/PERIOD",
+        "page_id": "p099",
+        "chunk_id": "p099_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "অষ্টাদশ শতকের গণতান্ত্রিক ভাবধারার উৎসমূল",
+        "aliases": [
+          "অষ্টাদশ শতক"
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "relation_id": "r1",
+        "head_text": "এথেন",
+        "head_type": "LOCATION",
+        "relation_type": "located_in",
+        "tail_text": "গ্রিস",
+        "tail_type": "LOCATION",
+        "page_id": "p099",
+        "chunk_id": "p099_c001",
+        "evidence_span": "প্রাচীন গ্রিসের এথেনে"
+      }
+    ],
+    "events": []
+  }
+}

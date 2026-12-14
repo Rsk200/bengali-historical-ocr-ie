@@ -1,0 +1,226 @@
+[
+  {
+    "source_alias": "ইয়াহিয়া খান",
+    "canonical_name": "জেনারেল ইয়াহিয়া খান",
+    "entity_type": "PERSON",
+    "reason": "Alias containment under PERSON type",
+    "page_id": "p014"
+  },
+  {
+    "source_alias": "আওয়ামী লীগ",
+    "canonical_name": "আওয়ামী লীগ",
+    "entity_type": "ORGANIZATION",
+    "reason": "Stem match after suffix stripping",
+    "page_id": "p014"
+  },
+  {
+    "source_alias": "মুজিবনগর সরকার",
+    "canonical_name": "মুজিবনগর সরকার",
+    "entity_type": "ORGANIZATION",
+    "reason": "Stem match after suffix stripping",
+    "page_id": "p017"
+  },
+  {
+    "source_alias": "গণঅভ্যুত্থান",
+    "canonical_name": "গণঅভ্যুত্থান",
+    "entity_type": "EVENT",
+    "reason": "Stem match after suffix stripping",
+    "page_id": "p021"
+  },
+  {
+    "source_alias": "মুক্তিযুদ্ধ",
+    "canonical_name": "মুক্তিযুদ্ধ",
+    "entity_type": "EVENT",
+    "reason": "Stem match after suffix stripping",
+    "page_id": "p021"
+  },
+  {
+    "source_alias": "এরশাদ",
+    "canonical_name": "হোসেন মোহাম্মদ এরশাদ",
+    "entity_type": "PERSON",
+    "reason": "Alias containment under PERSON type",
+    "page_id": "p022"
+  },
+  {
+    "source_alias": "শেখ হাসিনা",
+    "canonical_name": "শেখ হাসিনা",
+    "entity_type": "PERSON",
+    "reason": "Stem match after suffix stripping",
+    "page_id": "p023"
+  },
+  {
+    "source_alias": "২০২৪",
+    "canonical_name": "২০২৪",
+    "entity_type": "DATE/PERIOD",
+    "reason": "Stem match after suffix stripping",
+    "page_id": "p023"
+  },
+  {
+    "source_alias": "বাংলাদেশ",
+    "canonical_name": "বাংলাদেশ",
+    "entity_type": "LOCATION",
+    "reason": "Stem match after suffix stripping",
+    "page_id": "p103"
+  },
+  {
+    "source_alias": "নির্বাচন কমিশন",
+    "canonical_name": "নির্বাচন কমিশন",
+    "entity_type": "ORGANIZATION",
+    "reason": "Stem match after suffix stripping",
+    "page_id": "p103"
+  },
+  {
+    "source_alias": "জাতিসংঘ",
+    "canonical_name": "জাতিসংঘ",
+    "entity_type": "ORGANIZATION",
+    "reason": "Stem match after suffix stripping",
+    "page_id": "p108"
+  },
+  {
+    "source_alias": "বাংলাদেশ",
+    "canonical_name": "বাংলাদেশ",
+    "entity_type": "LOCATION",
+    "reason": "Stem match after suffix stripping",
+    "page_id": "p108"
+  },
+  {
+    "source_alias": "বাংলাদেশ",
+    "canonical_name": "বাংলাদেশ",
+    "entity_type": "LOCATION",
+    "reason": "Stem match after suffix stripping",
+    "page_id": "p109"
+  },
+  {
+    "source_alias": "জাতিসংঘ",
+    "canonical_name": "জাতিসংঘ",
+    "entity_type": "ORGANIZATION",
+    "reason": "Stem match after suffix stripping",
+    "page_id": "p110"
+  },
+  {
+    "source_alias": "জাতিসংঘ",
+    "canonical_name": "জাতিসংঘ",
+    "entity_type": "ORGANIZATION",
+    "reason": "Stem match after suffix stripping",
+    "page_id": "p111"
+  },
+  {
+    "source_alias": "বাংলাদেশ",
+    "canonical_name": "বাংলাদেশ",
+    "entity_type": "LOCATION",
+    "reason": "Stem match after suffix stripping",
+    "page_id": "p111"
+  },
+  {
+    "source_alias": "ইয়াহিয়া খান",
+    "canonical_name": "জেনারেল ইয়াহিয়া খান",
+    "entity_type": "PERSON",
+    "reason": "Alias containment under PERSON type",
+    "page_id": "p014"
+  },
+  {
+    "source_alias": "আওয়ামী লীগ",
+    "canonical_name": "আওয়ামী লীগ",
+    "entity_type": "ORGANIZATION",
+    "reason": "Stem match after suffix stripping",
+    "page_id": "p014"
+  },
+  {
+    "source_alias": "মুজিবনগর সরকার",
+    "canonical_name": "মুজিবনগর সরকার",
+    "entity_type": "ORGANIZATION",
+    "reason": "Stem match after suffix stripping",
+    "page_id": "p017"
+  },
+  {
+    "source_alias": "গণঅভ্যুত্থান",
+    "canonical_name": "গণঅভ্যুত্থান",
+    "entity_type": "EVENT",
+    "reason": "Stem match after suffix stripping",
+    "page_id": "p021"
+  },
+  {
+    "source_alias": "মুক্তিযুদ্ধ",
+    "canonical_name": "মুক্তিযুদ্ধ",
+    "entity_type": "EVENT",
+    "reason": "Stem match after suffix stripping",
+    "page_id": "p021"
+  },
+  {
+    "source_alias": "এরশাদ",
+    "canonical_name": "হোসেন মোহাম্মদ এরশাদ",
+    "entity_type": "PERSON",
+    "reason": "Alias containment under PERSON type",
+    "page_id": "p022"
+  },
+  {
+    "source_alias": "শেখ হাসিনা",
+    "canonical_name": "শেখ হাসিনা",
+    "entity_type": "PERSON",
+    "reason": "Stem match after suffix stripping",
+    "page_id": "p023"
+  },
+  {
+    "source_alias": "২০২৪",
+    "canonical_name": "২০২৪",
+    "entity_type": "DATE/PERIOD",
+    "reason": "Stem match after suffix stripping",
+    "page_id": "p023"
+  },
+  {
+    "source_alias": "বাংলাদেশ",
+    "canonical_name": "বাংলাদেশ",
+    "entity_type": "LOCATION",
+    "reason": "Stem match after suffix stripping",
+    "page_id": "p103"
+  },
+  {
+    "source_alias": "নির্বাচন কমিশন",
+    "canonical_name": "নির্বাচন কমিশন",
+    "entity_type": "ORGANIZATION",
+    "reason": "Stem match after suffix stripping",
+    "page_id": "p103"
+  },
+  {
+    "source_alias": "জাতিসংঘ",
+    "canonical_name": "জাতিসংঘ",
+    "entity_type": "ORGANIZATION",
+    "reason": "Stem match after suffix stripping",
+    "page_id": "p108"
+  },
+  {
+    "source_alias": "বাংলাদেশ",
+    "canonical_name": "বাংলাদেশ",
+    "entity_type": "LOCATION",
+    "reason": "Stem match after suffix stripping",
+    "page_id": "p108"
+  },
+  {
+    "source_alias": "বাংলাদেশ",
+    "canonical_name": "বাংলাদেশ",
+    "entity_type": "LOCATION",
+    "reason": "Stem match after suffix stripping",
+    "page_id": "p109"
+  },
+  {
+    "source_alias": "জাতিসংঘ",
+    "canonical_name": "জাতিসংঘ",
+    "entity_type": "ORGANIZATION",
+    "reason": "Stem match after suffix stripping",
+    "page_id": "p110"
+  },
+  {
+    "source_alias": "জাতিসংঘ",
+    "canonical_name": "জাতিসংঘ",
+    "entity_type": "ORGANIZATION",
+    "reason": "Stem match after suffix stripping",
+    "page_id": "p111"
+  },
+  {
+    "source_alias": "বাংলাদেশ",
+    "canonical_name": "বাংলাদেশ",
+    "entity_type": "LOCATION",
+    "reason": "Stem match after suffix stripping",
+    "page_id": "p111"
+  }
+]

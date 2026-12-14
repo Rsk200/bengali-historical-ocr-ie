@@ -1,0 +1,492 @@
+{
+  "page_id": "p107",
+  "source_name": "gemini_raw",
+  "model_name": "gemini",
+  "split": "test",
+  "chunk_count": 1,
+  "entities": [
+    {
+      "entity_id": "e1",
+      "name": "জাতিসংঘ",
+      "entity_type": "ORGANIZATION",
+      "page_id": "p107",
+      "chunk_id": "p107_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "বিশ্বশান্তি প্রতিষ্ঠায় জাতিসংঘ গঠন করে।"
+    },
+    {
+      "entity_id": "e2",
+      "name": "প্রথম বিশ্বযুদ্ধ",
+      "entity_type": "EVENT",
+      "page_id": "p107",
+      "chunk_id": "p107_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "প্রথম বিশ্বযুদ্ধ (১৯১৪-১৯১৮)"
+    },
+    {
+      "entity_id": "e3",
+      "name": "১৯১৪-১৯১৮",
+      "entity_type": "DATE/PERIOD",
+      "page_id": "p107",
+      "chunk_id": "p107_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "১৯১৪-১৯১৮"
+    },
+    {
+      "entity_id": "e4",
+      "name": "দ্বিতীয় বিশ্বযুদ্ধ",
+      "entity_type": "EVENT",
+      "page_id": "p107",
+      "chunk_id": "p107_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "দ্বিতীয় বিশ্বযুদ্ধ (১৯৩৯-১৯৪৫)"
+    },
+    {
+      "entity_id": "e5",
+      "name": "১৯৩৯-১৯৪৫",
+      "entity_type": "DATE/PERIOD",
+      "page_id": "p107",
+      "chunk_id": "p107_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "১৯৩৯-১৯৪৫"
+    },
+    {
+      "entity_id": "e6",
+      "name": "লীগ অব নেশনস",
+      "entity_type": "ORGANIZATION",
+      "page_id": "p107",
+      "chunk_id": "p107_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "'লীগ অব নেশনস' সৃষ্টি হয়েছিল।"
+    },
+    {
+      "entity_id": "e7",
+      "name": "১৯২০ সালের ১০ জানুয়ারি",
+      "entity_type": "DATE/PERIOD",
+      "page_id": "p107",
+      "chunk_id": "p107_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "১৯২০ সালের ১০ জানুয়ারি"
+    },
+    {
+      "entity_id": "e8",
+      "name": "রুজভেল্ট",
+      "entity_type": "PERSON",
+      "page_id": "p107",
+      "chunk_id": "p107_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "মার্কিন প্রেসিডেন্ট রুজভেল্ট"
+    },
+    {
+      "entity_id": "e9",
+      "name": "উইনস্টন চার্চিল",
+      "entity_type": "PERSON",
+      "page_id": "p107",
+      "chunk_id": "p107_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "ব্রিটিশ প্রধানমন্ত্রী উইনস্টন চার্চিল"
+    },
+    {
+      "entity_id": "e10",
+      "name": "তেহরান",
+      "entity_type": "LOCATION",
+      "page_id": "p107",
+      "chunk_id": "p107_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "তেহরানে"
+    },
+    {
+      "entity_id": "e11",
+      "name": "মস্কো",
+      "entity_type": "LOCATION",
+      "page_id": "p107",
+      "chunk_id": "p107_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "মস্কোতে"
+    },
+    {
+      "entity_id": "e12",
+      "name": "১৯৪৩",
+      "entity_type": "DATE/PERIOD",
+      "page_id": "p107",
+      "chunk_id": "p107_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "১৯৪৩ সালে"
+    }
+  ],
+  "relations": [
+    {
+      "relation_id": "r1",
+      "head_text": "প্রথম বিশ্বযুদ্ধ",
+      "head_type": "EVENT",
+      "relation_type": "occurred_on",
+      "tail_text": "১৯১৪-১৯১৮",
+      "tail_type": "DATE/PERIOD",
+      "page_id": "p107",
+      "chunk_id": "p107_c001",
+      "evidence_span": "প্রথম বিশ্বযুদ্ধ (১৯১৪-১৯১৮)"
+    },
+    {
+      "relation_id": "r2",
+      "head_text": "দ্বিতীয় বিশ্বযুদ্ধ",
+      "head_type": "EVENT",
+      "relation_type": "occurred_on",
+      "tail_text": "১৯৩৯-১৯৪৫",
+      "tail_type": "DATE/PERIOD",
+      "page_id": "p107",
+      "chunk_id": "p107_c001",
+      "evidence_span": "দ্বিতীয় বিশ্বযুদ্ধ (১৯৩৯-১৯৪৫)"
+    },
+    {
+      "relation_id": "r3",
+      "head_text": "লীগ অব নেশনস",
+      "head_type": "DOCUMENT/TREATY/LAW",
+      "relation_type": "occurred_on",
+      "tail_text": "১৯২০ সালের ১০ জানুয়ারি",
+      "tail_type": "DATE/PERIOD",
+      "page_id": "p107",
+      "chunk_id": "p107_c001",
+      "evidence_span": "১৯২০ সালের ১০ জানুয়ারি বিশ্বে শান্তি প্রতিষ্ঠার লক্ষ্যে 'লীগ অব নেশনস' সৃষ্টি হয়েছিল।"
+    }
+  ],
+  "events": [
+    {
+      "event_id": "ev1",
+      "event_type": "WAR",
+      "trigger_name": "প্রথম বিশ্বযুদ্ধ",
+      "participants": [],
+      "location": "",
+      "date": "১৯১৪-১৯১৮",
+      "causes": [],
+      "consequences": [],
+      "page_id": "p107",
+      "chunk_id": "p107_c001",
+      "evidence_span": "বিশ শতকে প্রথম বিশ্বযুদ্ধ (১৯১৪-১৯১৮) সংঘটিত হয়।"
+    },
+    {
+      "event_id": "ev2",
+      "event_type": "WAR",
+      "trigger_name": "দ্বিতীয় বিশ্বযুদ্ধ",
+      "participants": [],
+      "location": "",
+      "date": "১৯৩৯-১৯৪৫",
+      "causes": [],
+      "consequences": [],
+      "page_id": "p107",
+      "chunk_id": "p107_c001",
+      "evidence_span": "দ্বিতীয় বিশ্বযুদ্ধ (১৯৩৯-১৯৪৫) সংঘটিত হয়।"
+    },
+    {
+      "event_id": "ev3",
+      "event_type": "CONFERENCE",
+      "trigger_name": "সম্মেলন",
+      "participants": [
+        {
+          "name": "ব্রিটেন",
+          "entity_type": "ORGANIZATION",
+          "role": "Participant"
+        },
+        {
+          "name": "মার্কিন যুক্তরাষ্ট্র",
+          "entity_type": "ORGANIZATION",
+          "role": "Participant"
+        },
+        {
+          "name": "রাশিয়া",
+          "entity_type": "ORGANIZATION",
+          "role": "Participant"
+        },
+        {
+          "name": "ফ্রান্স",
+          "entity_type": "ORGANIZATION",
+          "role": "Participant"
+        }
+      ],
+      "location": "তেহরান ও মস্কো",
+      "date": "১৯৪৩",
+      "causes": [],
+      "consequences": [],
+      "page_id": "p107",
+      "chunk_id": "p107_c001",
+      "evidence_span": "১৯৪৩ সালে তেহরানে ও মস্কোতে সমসাময়িক বিশ্বের ৪টি প্রধান শক্তির একটি সম্মেলন অনুষ্ঠিত হয়।"
+    }
+  ],
+  "chunk_metadata": [
+    {
+      "attempts": 1,
+      "latency_sec": 8.036,
+      "status": "SUCCESS",
+      "ungrounded_count": 1,
+      "unsupported_item_rate": 0.0556
+    }
+  ],
+  "postprocessed_kg": {
+    "entities": [
+      {
+        "entity_id": "e6",
+        "name": "লীগ অব নেশনস",
+        "entity_type": "ORGANIZATION",
+        "page_id": "p107",
+        "chunk_id": "p107_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "'লীগ অব নেশনস' সৃষ্টি হয়েছিল।",
+        "aliases": [
+          "লীগ অব নেশনস"
+        ]
+      },
+      {
+        "entity_id": "e1",
+        "name": "জাতিসংঘ",
+        "entity_type": "ORGANIZATION",
+        "page_id": "p107",
+        "chunk_id": "p107_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "বিশ্বশান্তি প্রতিষ্ঠায় জাতিসংঘ গঠন করে।",
+        "aliases": [
+          "জাতিসংঘ"
+        ]
+      },
+      {
+        "entity_id": "e4",
+        "name": "দ্বিতীয় বিশ্বযুদ্ধ",
+        "entity_type": "EVENT",
+        "page_id": "p107",
+        "chunk_id": "p107_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "দ্বিতীয় বিশ্বযুদ্ধ (১৯৩৯-১৯৪৫)",
+        "aliases": [
+          "দ্বিতীয় বিশ্বযুদ্ধ"
+        ]
+      },
+      {
+        "entity_id": "e2",
+        "name": "প্রথম বিশ্বযুদ্ধ",
+        "entity_type": "EVENT",
+        "page_id": "p107",
+        "chunk_id": "p107_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "প্রথম বিশ্বযুদ্ধ (১৯১৪-১৯১৮)",
+        "aliases": [
+          "প্রথম বিশ্বযুদ্ধ"
+        ]
+      },
+      {
+        "entity_id": "e7",
+        "name": "১৯২০ সালের ১০ জানুয়ারি",
+        "entity_type": "DATE/PERIOD",
+        "page_id": "p107",
+        "chunk_id": "p107_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "১৯২০ সালের ১০ জানুয়ারি",
+        "aliases": [
+          "১৯২০ সালের ১০ জানুয়ারি"
+        ]
+      },
+      {
+        "entity_id": "e3",
+        "name": "১৯১৪-১৯১৮",
+        "entity_type": "DATE/PERIOD",
+        "page_id": "p107",
+        "chunk_id": "p107_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "১৯১৪-১৯১৮",
+        "aliases": [
+          "১৯১৪-১৯১৮"
+        ]
+      },
+      {
+        "entity_id": "e5",
+        "name": "১৯৩৯-১৯৪৫",
+        "entity_type": "DATE/PERIOD",
+        "page_id": "p107",
+        "chunk_id": "p107_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "১৯৩৯-১৯৪৫",
+        "aliases": [
+          "১৯৩৯-১৯৪৫"
+        ]
+      },
+      {
+        "entity_id": "e12",
+        "name": "১৯৪৩",
+        "entity_type": "DATE/PERIOD",
+        "page_id": "p107",
+        "chunk_id": "p107_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "১৯৪৩ সালে",
+        "aliases": [
+          "১৯৪৩"
+        ]
+      },
+      {
+        "entity_id": "e9",
+        "name": "উইনস্টন চার্চিল",
+        "entity_type": "PERSON",
+        "page_id": "p107",
+        "chunk_id": "p107_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "ব্রিটিশ প্রধানমন্ত্রী উইনস্টন চার্চিল",
+        "aliases": [
+          "উইনস্টন চার্চিল"
+        ]
+      },
+      {
+        "entity_id": "e8",
+        "name": "রুজভেল্ট",
+        "entity_type": "PERSON",
+        "page_id": "p107",
+        "chunk_id": "p107_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "মার্কিন প্রেসিডেন্ট রুজভেল্ট",
+        "aliases": [
+          "রুজভেল্ট"
+        ]
+      },
+      {
+        "entity_id": "e10",
+        "name": "তেহরান",
+        "entity_type": "LOCATION",
+        "page_id": "p107",
+        "chunk_id": "p107_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "তেহরানে",
+        "aliases": [
+          "তেহরান"
+        ]
+      },
+      {
+        "entity_id": "e11",
+        "name": "মস্কো",
+        "entity_type": "LOCATION",
+        "page_id": "p107",
+        "chunk_id": "p107_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "মস্কোতে",
+        "aliases": [
+          "মস্কো"
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "relation_id": "r1",
+        "head_text": "প্রথম বিশ্বযুদ্ধ",
+        "head_type": "EVENT",
+        "relation_type": "occurred_on",
+        "tail_text": "১৯১৪-১৯১৮",
+        "tail_type": "DATE/PERIOD",
+        "page_id": "p107",
+        "chunk_id": "p107_c001",
+        "evidence_span": "প্রথম বিশ্বযুদ্ধ (১৯১৪-১৯১৮)"
+      },
+      {
+        "relation_id": "r2",
+        "head_text": "দ্বিতীয় বিশ্বযুদ্ধ",
+        "head_type": "EVENT",
+        "relation_type": "occurred_on",
+        "tail_text": "১৯৩৯-১৯৪৫",
+        "tail_type": "DATE/PERIOD",
+        "page_id": "p107",
+        "chunk_id": "p107_c001",
+        "evidence_span": "দ্বিতীয় বিশ্বযুদ্ধ (১৯৩৯-১৯৪৫)"
+      },
+      {
+        "relation_id": "r3",
+        "head_text": "লীগ অব নেশনস",
+        "head_type": "DOCUMENT/TREATY/LAW",
+        "relation_type": "occurred_on",
+        "tail_text": "১৯২০ সালের ১০ জানুয়ারি",
+        "tail_type": "DATE/PERIOD",
+        "page_id": "p107",
+        "chunk_id": "p107_c001",
+        "evidence_span": "১৯২০ সালের ১০ জানুয়ারি বিশ্বে শান্তি প্রতিষ্ঠার লক্ষ্যে 'লীগ অব নেশনস' সৃষ্টি হয়েছিল।"
+      }
+    ],
+    "events": [
+      {
+        "event_id": "ev1",
+        "event_type": "WAR",
+        "trigger_name": "প্রথম বিশ্বযুদ্ধ",
+        "participants": [],
+        "location": "",
+        "date": "১৯১৪-১৯১৮",
+        "causes": [],
+        "consequences": [],
+        "page_id": "p107",
+        "chunk_id": "p107_c001",
+        "evidence_span": "বিশ শতকে প্রথম বিশ্বযুদ্ধ (১৯১৪-১৯১৮) সংঘটিত হয়।"
+      },
+      {
+        "event_id": "ev2",
+        "event_type": "WAR",
+        "trigger_name": "দ্বিতীয় বিশ্বযুদ্ধ",
+        "participants": [],
+        "location": "",
+        "date": "১৯৩৯-১৯৪৫",
+        "causes": [],
+        "consequences": [],
+        "page_id": "p107",
+        "chunk_id": "p107_c001",
+        "evidence_span": "দ্বিতীয় বিশ্বযুদ্ধ (১৯৩৯-১৯৪৫) সংঘটিত হয়।"
+      },
+      {
+        "event_id": "ev3",
+        "event_type": "CONFERENCE",
+        "trigger_name": "সম্মেলন",
+        "participants": [
+          {
+            "name": "ব্রিটেন",
+            "entity_type": "ORGANIZATION",
+            "role": "Participant"
+          },
+          {
+            "name": "মার্কিন যুক্তরাষ্ট্র",
+            "entity_type": "ORGANIZATION",
+            "role": "Participant"
+          },
+          {
+            "name": "রাশিয়া",
+            "entity_type": "ORGANIZATION",
+            "role": "Participant"
+          },
+          {
+            "name": "ফ্রান্স",
+            "entity_type": "ORGANIZATION",
+            "role": "Participant"
+          }
+        ],
+        "location": "তেহরান ও মস্কো",
+        "date": "১৯৪৩",
+        "causes": [],
+        "consequences": [],
+        "page_id": "p107",
+        "chunk_id": "p107_c001",
+        "evidence_span": "১৯৪৩ সালে তেহরানে ও মস্কোতে সমসাময়িক বিশ্বের ৪টি প্রধান শক্তির একটি সম্মেলন অনুষ্ঠিত হয়।"
+      }
+    ]
+  }
+}

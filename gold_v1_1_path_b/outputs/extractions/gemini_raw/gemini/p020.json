@@ -1,0 +1,875 @@
+{
+  "page_id": "p020",
+  "source_name": "gemini_raw",
+  "model_name": "gemini",
+  "split": "test",
+  "chunk_count": 2,
+  "entities": [
+    {
+      "entity_id": "e1",
+      "name": "ভারত",
+      "entity_type": "LOCATION",
+      "page_id": "p020",
+      "chunk_id": "p020_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "ভারত"
+    },
+    {
+      "entity_id": "e2",
+      "name": "বাংলাদেশ",
+      "entity_type": "LOCATION",
+      "page_id": "p020",
+      "chunk_id": "p020_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "বাংলাদেশ"
+    },
+    {
+      "entity_id": "e3",
+      "name": "১৯৭১ সাল",
+      "entity_type": "DATE/PERIOD",
+      "page_id": "p020",
+      "chunk_id": "p020_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "১৯৭১"
+    },
+    {
+      "entity_id": "e4",
+      "name": "২৫শে মার্চের কালরাত্রি",
+      "entity_type": "EVENT",
+      "page_id": "p020",
+      "chunk_id": "p020_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "২৫শে মার্চের কালরাত্রি"
+    },
+    {
+      "entity_id": "e5",
+      "name": "৬ ডিসেম্বর",
+      "entity_type": "DATE/PERIOD",
+      "page_id": "p020",
+      "chunk_id": "p020_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "৬ ডিসেম্বর"
+    },
+    {
+      "entity_id": "e6",
+      "name": "জেনারেল এ কে নিয়াজী",
+      "entity_type": "PERSON",
+      "page_id": "p020",
+      "chunk_id": "p020_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "জেনারেল এ কে নিয়াজী"
+    },
+    {
+      "entity_id": "e7",
+      "name": "মুক্তি বাহিনী",
+      "entity_type": "ORGANIZATION",
+      "page_id": "p020",
+      "chunk_id": "p020_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "মুক্তি বাহিনী"
+    },
+    {
+      "entity_id": "e8",
+      "name": "ভারতীয় বাহিনী",
+      "entity_type": "ORGANIZATION",
+      "page_id": "p020",
+      "chunk_id": "p020_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "ভারতীয় বাহিনী"
+    },
+    {
+      "entity_id": "e9",
+      "name": "যৌথ কমান্ড",
+      "entity_type": "ORGANIZATION",
+      "page_id": "p020",
+      "chunk_id": "p020_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "যৌথ কমান্ড"
+    },
+    {
+      "entity_id": "e10",
+      "name": "পাকিস্তানি বাহিনী",
+      "entity_type": "ORGANIZATION",
+      "page_id": "p020",
+      "chunk_id": "p020_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "পাকিস্তানি বাহিনী"
+    },
+    {
+      "entity_id": "e1",
+      "name": "সোভিয়েত ইউনিয়ন",
+      "entity_type": "ORGANIZATION",
+      "page_id": "p020",
+      "chunk_id": "p020_c002",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "সোভিয়েত ইউনিয়ন"
+    },
+    {
+      "entity_id": "e2",
+      "name": "রাশিয়া",
+      "entity_type": "LOCATION",
+      "page_id": "p020",
+      "chunk_id": "p020_c002",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "রাশিয়া"
+    },
+    {
+      "entity_id": "e3",
+      "name": "জেনারেল ইয়াহিয়া খান",
+      "entity_type": "PERSON",
+      "page_id": "p020",
+      "chunk_id": "p020_c002",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "জেনারেল ইয়াহিয়া খান"
+    },
+    {
+      "entity_id": "e4",
+      "name": "যুক্তরাষ্ট্র",
+      "entity_type": "ORGANIZATION",
+      "page_id": "p020",
+      "chunk_id": "p020_c002",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "মার্কিন যুক্তরাষ্ট্র"
+    },
+    {
+      "entity_id": "e5",
+      "name": "জাতিসংঘ",
+      "entity_type": "ORGANIZATION",
+      "page_id": "p020",
+      "chunk_id": "p020_c002",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "জাতিসংঘে"
+    },
+    {
+      "entity_id": "e6",
+      "name": "কিউবা",
+      "entity_type": "LOCATION",
+      "page_id": "p020",
+      "chunk_id": "p020_c002",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "কিউবা"
+    },
+    {
+      "entity_id": "e7",
+      "name": "যুগোস্লাভিয়া",
+      "entity_type": "LOCATION",
+      "page_id": "p020",
+      "chunk_id": "p020_c002",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "যুগোস্লাভিয়া"
+    },
+    {
+      "entity_id": "e8",
+      "name": "পোল্যান্ড",
+      "entity_type": "LOCATION",
+      "page_id": "p020",
+      "chunk_id": "p020_c002",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "পোল্যান্ড"
+    },
+    {
+      "entity_id": "e9",
+      "name": "হাঙ্গেরি",
+      "entity_type": "LOCATION",
+      "page_id": "p020",
+      "chunk_id": "p020_c002",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "হাঙ্গেরি"
+    },
+    {
+      "entity_id": "e10",
+      "name": "বুলগেরিয়া",
+      "entity_type": "LOCATION",
+      "page_id": "p020",
+      "chunk_id": "p020_c002",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "বুলগেরিয়া"
+    },
+    {
+      "entity_id": "e11",
+      "name": "চেকোস্লোভাকিয়া",
+      "entity_type": "LOCATION",
+      "page_id": "p020",
+      "chunk_id": "p020_c002",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "চেকোস্লোভাকিয়া"
+    },
+    {
+      "entity_id": "e12",
+      "name": "পূর্ব জার্মানি",
+      "entity_type": "LOCATION",
+      "page_id": "p020",
+      "chunk_id": "p020_c002",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "পূর্ব জার্মানি"
+    },
+    {
+      "entity_id": "e13",
+      "name": "১৯৭০ সালের নির্বাচন",
+      "entity_type": "EVENT",
+      "page_id": "p020",
+      "chunk_id": "p020_c002",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "১৯৭০ সালের নির্বাচন"
+    },
+    {
+      "entity_id": "e14",
+      "name": "১৯৭১ সালের মুক্তিযুদ্ধ",
+      "entity_type": "EVENT",
+      "page_id": "p020",
+      "chunk_id": "p020_c002",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "১৯৭১ সালের মুক্তিযুদ্ধের"
+    },
+    {
+      "entity_id": "e15",
+      "name": "১৯৭০",
+      "entity_type": "DATE/PERIOD",
+      "page_id": "p020",
+      "chunk_id": "p020_c002",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "১৯৭০"
+    },
+    {
+      "entity_id": "e16",
+      "name": "১৯৭১",
+      "entity_type": "DATE/PERIOD",
+      "page_id": "p020",
+      "chunk_id": "p020_c002",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "১৯৭১"
+    }
+  ],
+  "relations": [
+    {
+      "relation_id": "r1",
+      "head_text": "ভারত",
+      "head_type": "DOCUMENT/TREATY/LAW",
+      "relation_type": "occurred_on",
+      "tail_text": "১৯৭১ সাল",
+      "tail_type": "DATE/PERIOD",
+      "page_id": "p020",
+      "chunk_id": "p020_c001",
+      "evidence_span": "১৯৭১ সালের ২৫ শে মার্চের কালরাত্রির বীভৎস হত্যাকাণ্ড ও পরবর্তী নয় মাস ধরে পাকিস্তানি দখলদার বাহিনী যে নারকীয় গণহত্যা, লুণ্ঠন ও ধ্বংসযজ্ঞ চালায়, ভারত তা বিশ্ববাসীর নিকট সার্থকভাবে তুলে ধরে।"
+    },
+    {
+      "relation_id": "r2",
+      "head_text": "জেনারেল এ কে নিয়াজী",
+      "head_type": "PERSON",
+      "relation_type": "participated_in",
+      "tail_text": "পাকিস্তানি বাহিনীর নিঃশর্ত আত্মসমর্পণ",
+      "tail_type": "EVENT",
+      "page_id": "p020",
+      "chunk_id": "p020_c001",
+      "evidence_span": "৯৩ হাজার পাকিস্তানি সেনাসদসহ জেনারেল এ কে নিয়াজী নিঃশর্তে যৌথ কমান্ডের নিকট আত্মসমর্পণ করতে বাধ্য হন।"
+    },
+    {
+      "relation_id": "r1",
+      "head_text": "১৯৭০ সালের নির্বাচন",
+      "head_type": "EVENT",
+      "relation_type": "occurred_on",
+      "tail_text": "১৯৭০",
+      "tail_type": "DATE/PERIOD",
+      "page_id": "p020",
+      "chunk_id": "p020_c002",
+      "evidence_span": "১৯৭০ সালের নির্বাচনের"
+    },
+    {
+      "relation_id": "r2",
+      "head_text": "১৯৭১ সালের মুক্তিযুদ্ধ",
+      "head_type": "EVENT",
+      "relation_type": "occurred_on",
+      "tail_text": "১৯৭১",
+      "tail_type": "DATE/PERIOD",
+      "page_id": "p020",
+      "chunk_id": "p020_c002",
+      "evidence_span": "১৯৭১ সালের মুক্তিযুদ্ধের"
+    }
+  ],
+  "events": [
+    {
+      "event_id": "ev1",
+      "event_type": "DIPLOMATIC RECOGNITION",
+      "trigger_name": "স্বীকৃতি প্রদান",
+      "participants": [
+        {
+          "name": "ভারত",
+          "entity_type": "ORGANIZATION",
+          "role": "Recognizer"
+        },
+        {
+          "name": "বাংলাদেশ",
+          "entity_type": "ORGANIZATION",
+          "role": "Recognized"
+        }
+      ],
+      "location": "",
+      "date": "৬ ডিসেম্বর",
+      "causes": [],
+      "consequences": [],
+      "page_id": "p020",
+      "chunk_id": "p020_c001",
+      "evidence_span": "ভারত ৬ ডিসেম্বর আনুষ্ঠানিকভাবে বাংলাদেশকে স্বীকৃতি প্রদান করে।"
+    },
+    {
+      "event_id": "ev2",
+      "event_type": "SURRENDER",
+      "trigger_name": "আত্মসমর্পণ",
+      "participants": [
+        {
+          "name": "জেনারেল এ কে নিয়াজী",
+          "entity_type": "PERSON",
+          "role": "Surrendering Party"
+        },
+        {
+          "name": "যৌথ কমান্ড",
+          "entity_type": "ORGANIZATION",
+          "role": "Receiving Party"
+        }
+      ],
+      "location": "",
+      "date": "",
+      "causes": [
+        "যৌথ বাহিনীর প্রচণ্ড আক্রমণ"
+      ],
+      "consequences": [],
+      "page_id": "p020",
+      "chunk_id": "p020_c001",
+      "evidence_span": "যৌথ বাহিনীর প্রচণ্ড আক্রমণের ফলে ৯৩ হাজার পাকিস্তানি সেনাসদসহ জেনারেল এ কে নিয়াজী নিঃশর্তে যৌথ কমান্ডের নিকট আত্মসমর্পণ করতে বাধ্য হন।"
+    },
+    {
+      "event_id": "ev1",
+      "event_type": "ELECTION",
+      "trigger_name": "নির্বাচন",
+      "participants": [],
+      "location": "",
+      "date": "১৯৭০",
+      "causes": [],
+      "consequences": [],
+      "page_id": "p020",
+      "chunk_id": "p020_c002",
+      "evidence_span": "১৯৭০ সালের নির্বাচনের"
+    },
+    {
+      "event_id": "ev2",
+      "event_type": "WAR",
+      "trigger_name": "মুক্তিযুদ্ধ",
+      "participants": [],
+      "location": "",
+      "date": "১৯৭১",
+      "causes": [],
+      "consequences": [],
+      "page_id": "p020",
+      "chunk_id": "p020_c002",
+      "evidence_span": "১৯৭১ সালের মুক্তিযুদ্ধের"
+    }
+  ],
+  "chunk_metadata": [
+    {
+      "attempts": 1,
+      "latency_sec": 7.246,
+      "status": "SUCCESS",
+      "ungrounded_count": 1,
+      "unsupported_item_rate": 0.0714
+    },
+    {
+      "attempts": 1,
+      "latency_sec": 7.048,
+      "status": "SUCCESS",
+      "ungrounded_count": 0,
+      "unsupported_item_rate": 0.0
+    }
+  ],
+  "postprocessed_kg": {
+    "entities": [
+      {
+        "entity_id": "e11",
+        "name": "চেকোস্লোভাকিয়া",
+        "entity_type": "LOCATION",
+        "page_id": "p020",
+        "chunk_id": "p020_c002",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "চেকোস্লোভাকিয়া",
+        "aliases": [
+          "চেকোস্লোভাকিয়া"
+        ]
+      },
+      {
+        "entity_id": "e12",
+        "name": "পূর্ব জার্মানি",
+        "entity_type": "LOCATION",
+        "page_id": "p020",
+        "chunk_id": "p020_c002",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "পূর্ব জার্মানি",
+        "aliases": [
+          "পূর্ব জার্মানি"
+        ]
+      },
+      {
+        "entity_id": "e7",
+        "name": "যুগোস্লাভিয়া",
+        "entity_type": "LOCATION",
+        "page_id": "p020",
+        "chunk_id": "p020_c002",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "যুগোস্লাভিয়া",
+        "aliases": [
+          "যুগোস্লাভিয়া"
+        ]
+      },
+      {
+        "entity_id": "e8",
+        "name": "পোল্যান্ড",
+        "entity_type": "LOCATION",
+        "page_id": "p020",
+        "chunk_id": "p020_c002",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "পোল্যান্ড",
+        "aliases": [
+          "পোল্যান্ড"
+        ]
+      },
+      {
+        "entity_id": "e10",
+        "name": "বুলগেরিয়া",
+        "entity_type": "LOCATION",
+        "page_id": "p020",
+        "chunk_id": "p020_c002",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "বুলগেরিয়া",
+        "aliases": [
+          "বুলগেরিয়া"
+        ]
+      },
+      {
+        "entity_id": "e2",
+        "name": "বাংলাদেশ",
+        "entity_type": "LOCATION",
+        "page_id": "p020",
+        "chunk_id": "p020_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "বাংলাদেশ",
+        "aliases": [
+          "বাংলাদেশ"
+        ]
+      },
+      {
+        "entity_id": "e9",
+        "name": "হাঙ্গেরি",
+        "entity_type": "LOCATION",
+        "page_id": "p020",
+        "chunk_id": "p020_c002",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "হাঙ্গেরি",
+        "aliases": [
+          "হাঙ্গেরি"
+        ]
+      },
+      {
+        "entity_id": "e2",
+        "name": "রাশিয়া",
+        "entity_type": "LOCATION",
+        "page_id": "p020",
+        "chunk_id": "p020_c002",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "রাশিয়া",
+        "aliases": [
+          "রাশিয়া"
+        ]
+      },
+      {
+        "entity_id": "e6",
+        "name": "কিউবা",
+        "entity_type": "LOCATION",
+        "page_id": "p020",
+        "chunk_id": "p020_c002",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "কিউবা",
+        "aliases": [
+          "কিউবা"
+        ]
+      },
+      {
+        "entity_id": "e1",
+        "name": "ভারত",
+        "entity_type": "LOCATION",
+        "page_id": "p020",
+        "chunk_id": "p020_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "ভারত",
+        "aliases": [
+          "ভারত"
+        ]
+      },
+      {
+        "entity_id": "e3",
+        "name": "১৯৭১ সাল",
+        "entity_type": "DATE/PERIOD",
+        "page_id": "p020",
+        "chunk_id": "p020_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "১৯৭১",
+        "aliases": [
+          "১৯৭১ সাল"
+        ]
+      },
+      {
+        "entity_id": "e15",
+        "name": "১৯৭০",
+        "entity_type": "DATE/PERIOD",
+        "page_id": "p020",
+        "chunk_id": "p020_c002",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "১৯৭০",
+        "aliases": [
+          "১৯৭০"
+        ]
+      },
+      {
+        "entity_id": "e16",
+        "name": "১৯৭১",
+        "entity_type": "DATE/PERIOD",
+        "page_id": "p020",
+        "chunk_id": "p020_c002",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "১৯৭১",
+        "aliases": [
+          "১৯৭১"
+        ]
+      },
+      {
+        "entity_id": "e5",
+        "name": "৬ ডিসেম্বর",
+        "entity_type": "DATE/PERIOD",
+        "page_id": "p020",
+        "chunk_id": "p020_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "৬ ডিসেম্বর",
+        "aliases": [
+          "৬ ডিসেম্বর"
+        ]
+      },
+      {
+        "entity_id": "e4",
+        "name": "২৫শে মার্চের কালরাত্রি",
+        "entity_type": "EVENT",
+        "page_id": "p020",
+        "chunk_id": "p020_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "২৫শে মার্চের কালরাত্রি",
+        "aliases": [
+          "২৫শে মার্চের কালরাত্রি"
+        ]
+      },
+      {
+        "entity_id": "e14",
+        "name": "১৯৭১ সালের মুক্তিযুদ্ধ",
+        "entity_type": "EVENT",
+        "page_id": "p020",
+        "chunk_id": "p020_c002",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "১৯৭১ সালের মুক্তিযুদ্ধের",
+        "aliases": [
+          "১৯৭১ সালের মুক্তিযুদ্ধ"
+        ]
+      },
+      {
+        "entity_id": "e13",
+        "name": "১৯৭০ সালের নির্বাচন",
+        "entity_type": "EVENT",
+        "page_id": "p020",
+        "chunk_id": "p020_c002",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "১৯৭০ সালের নির্বাচন",
+        "aliases": [
+          "১৯৭০ সালের নির্বাচন"
+        ]
+      },
+      {
+        "entity_id": "e6",
+        "name": "জেনারেল এ কে নিয়াজী",
+        "entity_type": "PERSON",
+        "page_id": "p020",
+        "chunk_id": "p020_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "জেনারেল এ কে নিয়াজী",
+        "aliases": [
+          "জেনারেল এ কে নিয়াজী"
+        ]
+      },
+      {
+        "entity_id": "e3",
+        "name": "জেনারেল ইয়াহিয়া খান",
+        "entity_type": "PERSON",
+        "page_id": "p020",
+        "chunk_id": "p020_c002",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "জেনারেল ইয়াহিয়া খান",
+        "aliases": [
+          "জেনারেল ইয়াহিয়া খান"
+        ]
+      },
+      {
+        "entity_id": "e10",
+        "name": "পাকিস্তানি বাহিনী",
+        "entity_type": "ORGANIZATION",
+        "page_id": "p020",
+        "chunk_id": "p020_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "পাকিস্তানি বাহিনী",
+        "aliases": [
+          "পাকিস্তানি বাহিনী"
+        ]
+      },
+      {
+        "entity_id": "e1",
+        "name": "সোভিয়েত ইউনিয়ন",
+        "entity_type": "ORGANIZATION",
+        "page_id": "p020",
+        "chunk_id": "p020_c002",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "সোভিয়েত ইউনিয়ন",
+        "aliases": [
+          "সোভিয়েত ইউনিয়ন"
+        ]
+      },
+      {
+        "entity_id": "e7",
+        "name": "মুক্তি বাহিনী",
+        "entity_type": "ORGANIZATION",
+        "page_id": "p020",
+        "chunk_id": "p020_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "মুক্তি বাহিনী",
+        "aliases": [
+          "মুক্তি বাহিনী"
+        ]
+      },
+      {
+        "entity_id": "e8",
+        "name": "ভারতীয় বাহিনী",
+        "entity_type": "ORGANIZATION",
+        "page_id": "p020",
+        "chunk_id": "p020_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "ভারতীয় বাহিনী",
+        "aliases": [
+          "ভারতীয় বাহিনী"
+        ]
+      },
+      {
+        "entity_id": "e9",
+        "name": "যৌথ কমান্ড",
+        "entity_type": "ORGANIZATION",
+        "page_id": "p020",
+        "chunk_id": "p020_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "যৌথ কমান্ড",
+        "aliases": [
+          "যৌথ কমান্ড"
+        ]
+      },
+      {
+        "entity_id": "e5",
+        "name": "জাতিসংঘ",
+        "entity_type": "ORGANIZATION",
+        "page_id": "p020",
+        "chunk_id": "p020_c002",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "জাতিসংঘে",
+        "aliases": [
+          "জাতিসংঘ"
+        ]
+      },
+      {
+        "entity_id": "e4",
+        "name": "যুক্তরাষ্ট্র",
+        "entity_type": "ORGANIZATION",
+        "page_id": "p020",
+        "chunk_id": "p020_c002",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "মার্কিন যুক্তরাষ্ট্র",
+        "aliases": [
+          "যুক্তরাষ্ট্র"
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "relation_id": "r1",
+        "head_text": "ভারত",
+        "head_type": "DOCUMENT/TREATY/LAW",
+        "relation_type": "occurred_on",
+        "tail_text": "১৯৭১ সাল",
+        "tail_type": "DATE/PERIOD",
+        "page_id": "p020",
+        "chunk_id": "p020_c001",
+        "evidence_span": "১৯৭১ সালের ২৫ শে মার্চের কালরাত্রির বীভৎস হত্যাকাণ্ড ও পরবর্তী নয় মাস ধরে পাকিস্তানি দখলদার বাহিনী যে নারকীয় গণহত্যা, লুণ্ঠন ও ধ্বংসযজ্ঞ চালায়, ভারত তা বিশ্ববাসীর নিকট সার্থকভাবে তুলে ধরে।"
+      },
+      {
+        "relation_id": "r2",
+        "head_text": "জেনারেল এ কে নিয়াজী",
+        "head_type": "PERSON",
+        "relation_type": "participated_in",
+        "tail_text": "পাকিস্তানি বাহিনীর নিঃশর্ত আত্মসমর্পণ",
+        "tail_type": "EVENT",
+        "page_id": "p020",
+        "chunk_id": "p020_c001",
+        "evidence_span": "৯৩ হাজার পাকিস্তানি সেনাসদসহ জেনারেল এ কে নিয়াজী নিঃশর্তে যৌথ কমান্ডের নিকট আত্মসমর্পণ করতে বাধ্য হন।"
+      },
+      {
+        "relation_id": "r1",
+        "head_text": "১৯৭০ সালের নির্বাচন",
+        "head_type": "EVENT",
+        "relation_type": "occurred_on",
+        "tail_text": "১৯৭০",
+        "tail_type": "DATE/PERIOD",
+        "page_id": "p020",
+        "chunk_id": "p020_c002",
+        "evidence_span": "১৯৭০ সালের নির্বাচনের"
+      },
+      {
+        "relation_id": "r2",
+        "head_text": "১৯৭১ সালের মুক্তিযুদ্ধ",
+        "head_type": "EVENT",
+        "relation_type": "occurred_on",
+        "tail_text": "১৯৭১",
+        "tail_type": "DATE/PERIOD",
+        "page_id": "p020",
+        "chunk_id": "p020_c002",
+        "evidence_span": "১৯৭১ সালের মুক্তিযুদ্ধের"
+      }
+    ],
+    "events": [
+      {
+        "event_id": "ev1",
+        "event_type": "DIPLOMATIC RECOGNITION",
+        "trigger_name": "স্বীকৃতি প্রদান",
+        "participants": [
+          {
+            "name": "ভারত",
+            "entity_type": "ORGANIZATION",
+            "role": "Recognizer"
+          },
+          {
+            "name": "বাংলাদেশ",
+            "entity_type": "ORGANIZATION",
+            "role": "Recognized"
+          }
+        ],
+        "location": "",
+        "date": "৬ ডিসেম্বর",
+        "causes": [],
+        "consequences": [],
+        "page_id": "p020",
+        "chunk_id": "p020_c001",
+        "evidence_span": "ভারত ৬ ডিসেম্বর আনুষ্ঠানিকভাবে বাংলাদেশকে স্বীকৃতি প্রদান করে।"
+      },
+      {
+        "event_id": "ev2",
+        "event_type": "SURRENDER",
+        "trigger_name": "আত্মসমর্পণ",
+        "participants": [
+          {
+            "name": "জেনারেল এ কে নিয়াজী",
+            "entity_type": "PERSON",
+            "role": "Surrendering Party"
+          },
+          {
+            "name": "যৌথ কমান্ড",
+            "entity_type": "ORGANIZATION",
+            "role": "Receiving Party"
+          }
+        ],
+        "location": "",
+        "date": "",
+        "causes": [
+          "যৌথ বাহিনীর প্রচণ্ড আক্রমণ"
+        ],
+        "consequences": [],
+        "page_id": "p020",
+        "chunk_id": "p020_c001",
+        "evidence_span": "যৌথ বাহিনীর প্রচণ্ড আক্রমণের ফলে ৯৩ হাজার পাকিস্তানি সেনাসদসহ জেনারেল এ কে নিয়াজী নিঃশর্তে যৌথ কমান্ডের নিকট আত্মসমর্পণ করতে বাধ্য হন।"
+      },
+      {
+        "event_id": "ev1",
+        "event_type": "ELECTION",
+        "trigger_name": "নির্বাচন",
+        "participants": [],
+        "location": "",
+        "date": "১৯৭০",
+        "causes": [],
+        "consequences": [],
+        "page_id": "p020",
+        "chunk_id": "p020_c002",
+        "evidence_span": "১৯৭০ সালের নির্বাচনের"
+      },
+      {
+        "event_id": "ev2",
+        "event_type": "WAR",
+        "trigger_name": "মুক্তিযুদ্ধ",
+        "participants": [],
+        "location": "",
+        "date": "১৯৭১",
+        "causes": [],
+        "consequences": [],
+        "page_id": "p020",
+        "chunk_id": "p020_c002",
+        "evidence_span": "১৯৭১ সালের মুক্তিযুদ্ধের"
+      }
+    ]
+  }
+}

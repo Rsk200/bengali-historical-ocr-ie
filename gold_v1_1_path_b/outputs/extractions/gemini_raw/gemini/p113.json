@@ -1,0 +1,96 @@
+{
+  "page_id": "p113",
+  "source_name": "gemini_raw",
+  "model_name": "gemini",
+  "split": "test",
+  "chunk_count": 1,
+  "entities": [
+    {
+      "entity_id": "e1",
+      "name": "বাংলাদেশ",
+      "entity_type": "LOCATION",
+      "page_id": "p113",
+      "chunk_id": "p113_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "বাংলাদেশ"
+    },
+    {
+      "entity_id": "e2",
+      "name": "জাতিসংঘ",
+      "entity_type": "ORGANIZATION",
+      "page_id": "p113",
+      "chunk_id": "p113_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "জাতিসংঘ"
+    }
+  ],
+  "relations": [
+    {
+      "relation_id": "r1",
+      "head_text": "বাংলাদেশ",
+      "head_type": "LOCATION",
+      "relation_type": "located_in",
+      "tail_text": "জাতিসংঘ",
+      "tail_type": "LOCATION",
+      "page_id": "p113",
+      "chunk_id": "p113_c001",
+      "evidence_span": "জাতিসংঘ ও বাংলাদেশ"
+    }
+  ],
+  "events": [],
+  "chunk_metadata": [
+    {
+      "attempts": 1,
+      "latency_sec": 6.133,
+      "status": "SUCCESS",
+      "ungrounded_count": 0,
+      "unsupported_item_rate": 0.0
+    }
+  ],
+  "postprocessed_kg": {
+    "entities": [
+      {
+        "entity_id": "e1",
+        "name": "বাংলাদেশ",
+        "entity_type": "LOCATION",
+        "page_id": "p113",
+        "chunk_id": "p113_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "বাংলাদেশ",
+        "aliases": [
+          "বাংলাদেশ"
+        ]
+      },
+      {
+        "entity_id": "e2",
+        "name": "জাতিসংঘ",
+        "entity_type": "ORGANIZATION",
+        "page_id": "p113",
+        "chunk_id": "p113_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "জাতিসংঘ",
+        "aliases": [
+          "জাতিসংঘ"
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "relation_id": "r1",
+        "head_text": "বাংলাদেশ",
+        "head_type": "LOCATION",
+        "relation_type": "located_in",
+        "tail_text": "জাতিসংঘ",
+        "tail_type": "LOCATION",
+        "page_id": "p113",
+        "chunk_id": "p113_c001",
+        "evidence_span": "জাতিসংঘ ও বাংলাদেশ"
+      }
+    ],
+    "events": []
+  }
+}

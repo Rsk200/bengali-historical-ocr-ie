@@ -19,8 +19,9 @@ __pycache__/
 # Logs
 logs/
 
-# Raw large PDFs and 300 DPI scan images
+# Raw large PDFs, archives, and 300 DPI scan images
 *.pdf
+*.zip
 data/raw_scans/
 data/preprocessed_scans/
 

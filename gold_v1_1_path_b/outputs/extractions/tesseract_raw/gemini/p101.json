@@ -1,0 +1,49 @@
+{
+  "page_id": "p101",
+  "source_name": "tesseract_raw",
+  "model_name": "gemini",
+  "split": "test",
+  "chunk_count": 1,
+  "entities": [
+    {
+      "entity_id": "e1",
+      "name": "অধ্যাপক ফাইনার",
+      "entity_type": "PERSON",
+      "page_id": "p101",
+      "chunk_id": "p101_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "অধ্যাপক ফাইনার"
+    }
+  ],
+  "relations": [],
+  "events": [],
+  "chunk_metadata": [
+    {
+      "attempts": 1,
+      "latency_sec": 5.165,
+      "status": "SUCCESS",
+      "ungrounded_count": 0,
+      "unsupported_item_rate": 0.0
+    }
+  ],
+  "postprocessed_kg": {
+    "entities": [
+      {
+        "entity_id": "e1",
+        "name": "অধ্যাপক ফাইনার",
+        "entity_type": "PERSON",
+        "page_id": "p101",
+        "chunk_id": "p101_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "অধ্যাপক ফাইনার",
+        "aliases": [
+          "অধ্যাপক ফাইনার"
+        ]
+      }
+    ],
+    "relations": [],
+    "events": []
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "page_id": "p100",
+  "source_name": "tesseract_raw",
+  "model_name": "gemini",
+  "split": "test",
+  "chunk_count": 2,
+  "entities": [
+    {
+      "entity_id": "e1",
+      "name": "প্লেটো",
+      "entity_type": "PERSON",
+      "page_id": "p100",
+      "chunk_id": "p100_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "প্লেটো"
+    },
+    {
+      "entity_id": "e2",
+      "name": "্যারিস্টটল",
+      "entity_type": "PERSON",
+      "page_id": "p100",
+      "chunk_id": "p100_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "্যারিস্টটল"
+    },
+    {
+      "entity_id": "e3",
+      "name": "গেটেল",
+      "entity_type": "PERSON",
+      "page_id": "p100",
+      "chunk_id": "p100_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "গেটেল"
+    },
+    {
+      "entity_id": "e4",
+      "name": "এডমন্ড বার্ক",
+      "entity_type": "PERSON",
+      "page_id": "p100",
+      "chunk_id": "p100_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "এডমন্ড বার্ক"
+    },
+    {
+      "entity_id": "e1",
+      "name": "ম্যাকাইভার",
+      "entity_type": "PERSON",
+      "page_id": "p100",
+      "chunk_id": "p100_c002",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "রাষ্ট্রবিজ্ঞান ম্যাকাইভার রাজনৈতিক দল সম্পর্কে বলেছেন"
+    },
+    {
+      "entity_id": "e2",
+      "name": "২০২৬",
+      "entity_type": "DATE/PERIOD",
+      "page_id": "p100",
+      "chunk_id": "p100_c002",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "২০২৬"
+    }
+  ],
+  "relations": [],
+  "events": [],
+  "chunk_metadata": [
+    {
+      "attempts": 1,
+      "latency_sec": 6.153,
+      "status": "SUCCESS",
+      "ungrounded_count": 0,
+      "unsupported_item_rate": 0.0
+    },
+    {
+      "attempts": 1,
+      "latency_sec": 5.264,
+      "status": "SUCCESS",
+      "ungrounded_count": 0,
+      "unsupported_item_rate": 0.0
+    }
+  ],
+  "postprocessed_kg": {
+    "entities": [
+      {
+        "entity_id": "e4",
+        "name": "এডমন্ড বার্ক",
+        "entity_type": "PERSON",
+        "page_id": "p100",
+        "chunk_id": "p100_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "এডমন্ড বার্ক",
+        "aliases": [
+          "এডমন্ড বার্ক"
+        ]
+      },
+      {
+        "entity_id": "e2",
+        "name": "্যারিস্টটল",
+        "entity_type": "PERSON",
+        "page_id": "p100",
+        "chunk_id": "p100_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "্যারিস্টটল",
+        "aliases": [
+          "্যারিস্টটল"
+        ]
+      },
+      {
+        "entity_id": "e1",
+        "name": "প্লেটো",
+        "entity_type": "PERSON",
+        "page_id": "p100",
+        "chunk_id": "p100_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "প্লেটো",
+        "aliases": [
+          "প্লেটো"
+        ]
+      },
+      {
+        "entity_id": "e3",
+        "name": "গেটেল",
+        "entity_type": "PERSON",
+        "page_id": "p100",
+        "chunk_id": "p100_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "গেটেল",
+        "aliases": [
+          "গেটেল"
+        ]
+      },
+      {
+        "entity_id": "e1",
+        "name": "ম্যাকাইভার",
+        "entity_type": "PERSON",
+        "page_id": "p100",
+        "chunk_id": "p100_c002",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "রাষ্ট্রবিজ্ঞান ম্যাকাইভার রাজনৈতিক দল সম্পর্কে বলেছেন",
+        "aliases": [
+          "ম্যাকাইভার"
+        ]
+      },
+      {
+        "entity_id": "e2",
+        "name": "২০২৬",
+        "entity_type": "DATE/PERIOD",
+        "page_id": "p100",
+        "chunk_id": "p100_c002",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "২০২৬",
+        "aliases": [
+          "২০২৬"
+        ]
+      }
+    ],
+    "relations": [],
+    "events": []
+  }
+}

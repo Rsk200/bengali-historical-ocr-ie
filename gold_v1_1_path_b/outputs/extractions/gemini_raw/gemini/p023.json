@@ -1,0 +1,970 @@
+{
+  "page_id": "p023",
+  "source_name": "gemini_raw",
+  "model_name": "gemini",
+  "split": "test",
+  "chunk_count": 2,
+  "entities": [
+    {
+      "entity_id": "e1",
+      "name": "বাংলাদেশ আওয়ামী লীগ",
+      "entity_type": "ORGANIZATION",
+      "page_id": "p023",
+      "chunk_id": "p023_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "বাংলাদেশ আওয়ামী লীগ"
+    },
+    {
+      "entity_id": "e2",
+      "name": "শেখ হাসিনা",
+      "entity_type": "PERSON",
+      "page_id": "p023",
+      "chunk_id": "p023_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "শেখ হাসিনা"
+    },
+    {
+      "entity_id": "e3",
+      "name": "২০০৮",
+      "entity_type": "DATE/PERIOD",
+      "page_id": "p023",
+      "chunk_id": "p023_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "২০০৮"
+    },
+    {
+      "entity_id": "e4",
+      "name": "২০০৯",
+      "entity_type": "DATE/PERIOD",
+      "page_id": "p023",
+      "chunk_id": "p023_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "২০০৯"
+    },
+    {
+      "entity_id": "e5",
+      "name": "২০১১",
+      "entity_type": "DATE/PERIOD",
+      "page_id": "p023",
+      "chunk_id": "p023_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "২০১১"
+    },
+    {
+      "entity_id": "e6",
+      "name": "২০১৪",
+      "entity_type": "DATE/PERIOD",
+      "page_id": "p023",
+      "chunk_id": "p023_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "২০১৪"
+    },
+    {
+      "entity_id": "e7",
+      "name": "২০১৮",
+      "entity_type": "DATE/PERIOD",
+      "page_id": "p023",
+      "chunk_id": "p023_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "২০১৮"
+    },
+    {
+      "entity_id": "e8",
+      "name": "২০২৪",
+      "entity_type": "DATE/PERIOD",
+      "page_id": "p023",
+      "chunk_id": "p023_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "২০২৪"
+    },
+    {
+      "entity_id": "e9",
+      "name": "২০২১",
+      "entity_type": "DATE/PERIOD",
+      "page_id": "p023",
+      "chunk_id": "p023_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "২০২১"
+    },
+    {
+      "entity_id": "e10",
+      "name": "জুন ২০২৪",
+      "entity_type": "DATE/PERIOD",
+      "page_id": "p023",
+      "chunk_id": "p023_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "জুন ২০২৪"
+    },
+    {
+      "entity_id": "e11",
+      "name": "ছাত্রলীগ",
+      "entity_type": "ORGANIZATION",
+      "page_id": "p023",
+      "chunk_id": "p023_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "ছাত্রলীগ"
+    },
+    {
+      "entity_id": "e12",
+      "name": "যুবলীগ",
+      "entity_type": "ORGANIZATION",
+      "page_id": "p023",
+      "chunk_id": "p023_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "যুবলীগ"
+    },
+    {
+      "entity_id": "e13",
+      "name": "স্বেচ্ছাসেবক লীগ",
+      "entity_type": "ORGANIZATION",
+      "page_id": "p023",
+      "chunk_id": "p023_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "স্বেচ্ছাসেবক লীগ"
+    },
+    {
+      "entity_id": "e14",
+      "name": "ঢাকা বিশ্ববিদ্যালয়",
+      "entity_type": "ORGANIZATION",
+      "page_id": "p023",
+      "chunk_id": "p023_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "ঢাকা বিশ্ববিদ্যালয়"
+    },
+    {
+      "entity_id": "e15",
+      "name": "১৫ জুলাই",
+      "entity_type": "DATE/PERIOD",
+      "page_id": "p023",
+      "chunk_id": "p023_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "১৫ জুলাই"
+    },
+    {
+      "entity_id": "e16",
+      "name": "১৬ জুলাই",
+      "entity_type": "DATE/PERIOD",
+      "page_id": "p023",
+      "chunk_id": "p023_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "১৬ জুলাই"
+    },
+    {
+      "entity_id": "e17",
+      "name": "রংপুর",
+      "entity_type": "LOCATION",
+      "page_id": "p023",
+      "chunk_id": "p023_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "রংপুর"
+    },
+    {
+      "entity_id": "e18",
+      "name": "বেগম রোকেয়া বিশ্ববিদ্যালয়",
+      "entity_type": "ORGANIZATION",
+      "page_id": "p023",
+      "chunk_id": "p023_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "বেগম রোকেয়া বিশ্ববিদ্যালয়"
+    },
+    {
+      "entity_id": "e19",
+      "name": "আবু সাঈদ",
+      "entity_type": "PERSON",
+      "page_id": "p023",
+      "chunk_id": "p023_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "আবু সাঈদ"
+    },
+    {
+      "entity_id": "e20",
+      "name": "চট্টগ্রাম",
+      "entity_type": "LOCATION",
+      "page_id": "p023",
+      "chunk_id": "p023_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "চট্টগ্রাম"
+    },
+    {
+      "entity_id": "e21",
+      "name": "মো: ওয়াসিম আকরাম",
+      "entity_type": "PERSON",
+      "page_id": "p023",
+      "chunk_id": "p023_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "মো: ওয়াসিম আকরাম"
+    },
+    {
+      "entity_id": "e22",
+      "name": "মো: ফয়সাল আহমেদ শান্ত",
+      "entity_type": "PERSON",
+      "page_id": "p023",
+      "chunk_id": "p023_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "মো: ফয়সাল আহমেদ শান্ত"
+    },
+    {
+      "entity_id": "e23",
+      "name": "৫ আগস্ট",
+      "entity_type": "DATE/PERIOD",
+      "page_id": "p023",
+      "chunk_id": "p023_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "৫ আগস্ট"
+    },
+    {
+      "entity_id": "e24",
+      "name": "ভারত",
+      "entity_type": "LOCATION",
+      "page_id": "p023",
+      "chunk_id": "p023_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "ভারত"
+    },
+    {
+      "entity_id": "e1",
+      "name": "জাতিসংঘ",
+      "entity_type": "ORGANIZATION",
+      "page_id": "p023",
+      "chunk_id": "p023_c002",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "জাতিসংঘ গঠিত একটি তদন্ত দলের রিপোর্ট মতে"
+    },
+    {
+      "entity_id": "e2",
+      "name": "২০২৫",
+      "entity_type": "DATE/PERIOD",
+      "page_id": "p023",
+      "chunk_id": "p023_c002",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "২০২৫ সালে"
+    },
+    {
+      "entity_id": "e3",
+      "name": "Office of the High Commissioner for Human Rights (OHCHR)",
+      "entity_type": "ORGANIZATION",
+      "page_id": "p023",
+      "chunk_id": "p023_c002",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "Office of the High Commissioner for Human Rights (OHCHR)"
+    },
+    {
+      "entity_id": "e4",
+      "name": "শেখ হাসিনা",
+      "entity_type": "PERSON",
+      "page_id": "p023",
+      "chunk_id": "p023_c002",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "শেখ হাসিনাসহ"
+    },
+    {
+      "entity_id": "e5",
+      "name": "বিবিসি",
+      "entity_type": "ORGANIZATION",
+      "page_id": "p023",
+      "chunk_id": "p023_c002",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "বিবিসি"
+    },
+    {
+      "entity_id": "e6",
+      "name": "আল-জাজিরা",
+      "entity_type": "ORGANIZATION",
+      "page_id": "p023",
+      "chunk_id": "p023_c002",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "আল-জাজিরা"
+    },
+    {
+      "entity_id": "e7",
+      "name": "২০২৪",
+      "entity_type": "DATE/PERIOD",
+      "page_id": "p023",
+      "chunk_id": "p023_c002",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "২০২৪ সালের"
+    }
+  ],
+  "relations": [
+    {
+      "relation_id": "r1",
+      "head_text": "বাংলাদেশ আওয়ামী লীগ",
+      "head_type": "ORGANIZATION",
+      "relation_type": "led_by",
+      "tail_text": "শেখ হাসিনা",
+      "tail_type": "PERSON",
+      "page_id": "p023",
+      "chunk_id": "p023_c001",
+      "evidence_span": "বাংলাদেশ আওয়ামী লীগ শেখ হাসিনার নেতৃত্বে"
+    },
+    {
+      "relation_id": "r2",
+      "head_text": "বেগম রোকেয়া বিশ্ববিদ্যালয়",
+      "head_type": "ORGANIZATION",
+      "relation_type": "located_in",
+      "tail_text": "রংপুর",
+      "tail_type": "LOCATION",
+      "page_id": "p023",
+      "chunk_id": "p023_c001",
+      "evidence_span": "রংপুরের বেগম রোকেয়া বিশ্ববিদ্যালয়"
+    },
+    {
+      "relation_id": "r1",
+      "head_text": "Office of the High Commissioner for Human Rights (OHCHR)",
+      "head_type": "DOCUMENT/TREATY/LAW",
+      "relation_type": "occurred_on",
+      "tail_text": "২০২৫",
+      "tail_type": "DATE/PERIOD",
+      "page_id": "p023",
+      "chunk_id": "p023_c002",
+      "evidence_span": "২০২৫ সালে জাতিসংঘের Office of the High Commissioner for Human Rights (OHCHR) এক প্রতিবেদনে"
+    }
+  ],
+  "events": [
+    {
+      "event_id": "ev1",
+      "event_type": "GOVERNMENT FORMATION",
+      "trigger_name": "সরকার গঠন",
+      "participants": [
+        {
+          "name": "বাংলাদেশ আওয়ামী লীগ",
+          "entity_type": "ORGANIZATION",
+          "role": "Ruling Party"
+        },
+        {
+          "name": "শেখ হাসিনা",
+          "entity_type": "PERSON",
+          "role": "Leader"
+        }
+      ],
+      "location": "",
+      "date": "২০০৯",
+      "causes": [],
+      "consequences": [],
+      "page_id": "p023",
+      "chunk_id": "p023_c001",
+      "evidence_span": "বাংলাদেশ আওয়ামী লীগ শেখ হাসিনার নেতৃত্বে ২০০৯ সালে সরকার গঠন করে।"
+    },
+    {
+      "event_id": "ev2",
+      "event_type": "STUDENT MOVEMENT",
+      "trigger_name": "আন্দোলন",
+      "participants": [
+        {
+          "name": "শিক্ষার্থীরা",
+          "entity_type": "PERSON",
+          "role": "Protester"
+        }
+      ],
+      "location": "",
+      "date": "জুন ২০২৪",
+      "causes": [
+        "সরকারি চাকরিতে কোটা প্রথা"
+      ],
+      "consequences": [],
+      "page_id": "p023",
+      "chunk_id": "p023_c001",
+      "evidence_span": "সরকারি চাকরিতে কোটা প্রথাকে কেন্দ্র করে শিক্ষার্থীরা জুন ২০২৪ থেকে শান্তিপূর্ণ আন্দোলন গড়ে তোলে।"
+    },
+    {
+      "event_id": "ev3",
+      "event_type": "ATTACK",
+      "trigger_name": "হামলা",
+      "participants": [
+        {
+          "name": "ছাত্রলীগ",
+          "entity_type": "ORGANIZATION",
+          "role": "Attacker"
+        },
+        {
+          "name": "ঢাকা বিশ্ববিদ্যালয়",
+          "entity_type": "ORGANIZATION",
+          "role": "Victim institution"
+        }
+      ],
+      "location": "ঢাকা বিশ্ববিদ্যালয়",
+      "date": "১৫ জুলাই",
+      "causes": [],
+      "consequences": [],
+      "page_id": "p023",
+      "chunk_id": "p023_c001",
+      "evidence_span": "১৫ জুলাই ঢাকা বিশ্ববিদ্যালয়ের শিক্ষার্থীদের ওপর ছাত্রলীগ নির্মম হামলা চালালে আন্দোলন নতুন মাত্রা লাভ করে।"
+    },
+    {
+      "event_id": "ev4",
+      "event_type": "GOVERNMENT FALL",
+      "trigger_name": "পতন",
+      "participants": [
+        {
+          "name": "শেখ হাসিনা",
+          "entity_type": "PERSON",
+          "role": "Ruler"
+        }
+      ],
+      "location": "ভারত",
+      "date": "৫ আগস্ট",
+      "causes": [
+        "ছাত্রজনতার আন্দোলন"
+      ],
+      "consequences": [],
+      "page_id": "p023",
+      "chunk_id": "p023_c001",
+      "evidence_span": "অবশেষে ৫ আগস্ট সরকারের পতন ঘটে এবং ফ্যাসিস্ট শেখ হাসিনা ভারতে পালিয়ে যান।"
+    }
+  ],
+  "chunk_metadata": [
+    {
+      "attempts": 1,
+      "latency_sec": 9.142,
+      "status": "SUCCESS",
+      "ungrounded_count": 0,
+      "unsupported_item_rate": 0.0
+    },
+    {
+      "attempts": 1,
+      "latency_sec": 5.776,
+      "status": "SUCCESS",
+      "ungrounded_count": 0,
+      "unsupported_item_rate": 0.0
+    }
+  ],
+  "postprocessed_kg": {
+    "entities": [
+      {
+        "entity_id": "e18",
+        "name": "বেগম রোকেয়া বিশ্ববিদ্যালয়",
+        "entity_type": "ORGANIZATION",
+        "page_id": "p023",
+        "chunk_id": "p023_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "বেগম রোকেয়া বিশ্ববিদ্যালয়",
+        "aliases": [
+          "বেগম রোকেয়া বিশ্ববিদ্যালয়"
+        ]
+      },
+      {
+        "entity_id": "e1",
+        "name": "বাংলাদেশ আওয়ামী লীগ",
+        "entity_type": "ORGANIZATION",
+        "page_id": "p023",
+        "chunk_id": "p023_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "বাংলাদেশ আওয়ামী লীগ",
+        "aliases": [
+          "বাংলাদেশ আওয়ামী লীগ"
+        ]
+      },
+      {
+        "entity_id": "e14",
+        "name": "ঢাকা বিশ্ববিদ্যালয়",
+        "entity_type": "ORGANIZATION",
+        "page_id": "p023",
+        "chunk_id": "p023_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "ঢাকা বিশ্ববিদ্যালয়",
+        "aliases": [
+          "ঢাকা বিশ্ববিদ্যালয়"
+        ]
+      },
+      {
+        "entity_id": "e13",
+        "name": "স্বেচ্ছাসেবক লীগ",
+        "entity_type": "ORGANIZATION",
+        "page_id": "p023",
+        "chunk_id": "p023_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "স্বেচ্ছাসেবক লীগ",
+        "aliases": [
+          "স্বেচ্ছাসেবক লীগ"
+        ]
+      },
+      {
+        "entity_id": "e6",
+        "name": "আল-জাজিরা",
+        "entity_type": "ORGANIZATION",
+        "page_id": "p023",
+        "chunk_id": "p023_c002",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "আল-জাজিরা",
+        "aliases": [
+          "আল-জাজিরা"
+        ]
+      },
+      {
+        "entity_id": "e11",
+        "name": "ছাত্রলীগ",
+        "entity_type": "ORGANIZATION",
+        "page_id": "p023",
+        "chunk_id": "p023_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "ছাত্রলীগ",
+        "aliases": [
+          "ছাত্রলীগ"
+        ]
+      },
+      {
+        "entity_id": "e1",
+        "name": "জাতিসংঘ",
+        "entity_type": "ORGANIZATION",
+        "page_id": "p023",
+        "chunk_id": "p023_c002",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "জাতিসংঘ গঠিত একটি তদন্ত দলের রিপোর্ট মতে",
+        "aliases": [
+          "জাতিসংঘ"
+        ]
+      },
+      {
+        "entity_id": "e12",
+        "name": "যুবলীগ",
+        "entity_type": "ORGANIZATION",
+        "page_id": "p023",
+        "chunk_id": "p023_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "যুবলীগ",
+        "aliases": [
+          "যুবলীগ"
+        ]
+      },
+      {
+        "entity_id": "e5",
+        "name": "বিবিসি",
+        "entity_type": "ORGANIZATION",
+        "page_id": "p023",
+        "chunk_id": "p023_c002",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "বিবিসি",
+        "aliases": [
+          "বিবিসি"
+        ]
+      },
+      {
+        "entity_id": "e3",
+        "name": "Office of the High Commissioner for Human Rights (OHCHR)",
+        "entity_type": "ORGANIZATION",
+        "page_id": "p023",
+        "chunk_id": "p023_c002",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "Office of the High Commissioner for Human Rights (OHCHR)",
+        "aliases": [
+          "Office of the High Commissioner for Human Rights (OHCHR)"
+        ]
+      },
+      {
+        "entity_id": "e22",
+        "name": "মো: ফয়সাল আহমেদ শান্ত",
+        "entity_type": "PERSON",
+        "page_id": "p023",
+        "chunk_id": "p023_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "মো: ফয়সাল আহমেদ শান্ত",
+        "aliases": [
+          "মো: ফয়সাল আহমেদ শান্ত"
+        ]
+      },
+      {
+        "entity_id": "e21",
+        "name": "মো: ওয়াসিম আকরাম",
+        "entity_type": "PERSON",
+        "page_id": "p023",
+        "chunk_id": "p023_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "মো: ওয়াসিম আকরাম",
+        "aliases": [
+          "মো: ওয়াসিম আকরাম"
+        ]
+      },
+      {
+        "entity_id": "e2",
+        "name": "শেখ হাসিনা",
+        "entity_type": "PERSON",
+        "page_id": "p023",
+        "chunk_id": "p023_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "শেখ হাসিনা",
+        "aliases": [
+          "শেখ হাসিনা"
+        ]
+      },
+      {
+        "entity_id": "e19",
+        "name": "আবু সাঈদ",
+        "entity_type": "PERSON",
+        "page_id": "p023",
+        "chunk_id": "p023_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "আবু সাঈদ",
+        "aliases": [
+          "আবু সাঈদ"
+        ]
+      },
+      {
+        "entity_id": "e10",
+        "name": "জুন ২০২৪",
+        "entity_type": "DATE/PERIOD",
+        "page_id": "p023",
+        "chunk_id": "p023_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "জুন ২০২৪",
+        "aliases": [
+          "জুন ২০২৪"
+        ]
+      },
+      {
+        "entity_id": "e15",
+        "name": "১৫ জুলাই",
+        "entity_type": "DATE/PERIOD",
+        "page_id": "p023",
+        "chunk_id": "p023_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "১৫ জুলাই",
+        "aliases": [
+          "১৫ জুলাই"
+        ]
+      },
+      {
+        "entity_id": "e16",
+        "name": "১৬ জুলাই",
+        "entity_type": "DATE/PERIOD",
+        "page_id": "p023",
+        "chunk_id": "p023_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "১৬ জুলাই",
+        "aliases": [
+          "১৬ জুলাই"
+        ]
+      },
+      {
+        "entity_id": "e23",
+        "name": "৫ আগস্ট",
+        "entity_type": "DATE/PERIOD",
+        "page_id": "p023",
+        "chunk_id": "p023_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "৫ আগস্ট",
+        "aliases": [
+          "৫ আগস্ট"
+        ]
+      },
+      {
+        "entity_id": "e3",
+        "name": "২০০৮",
+        "entity_type": "DATE/PERIOD",
+        "page_id": "p023",
+        "chunk_id": "p023_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "২০০৮",
+        "aliases": [
+          "২০০৮"
+        ]
+      },
+      {
+        "entity_id": "e4",
+        "name": "২০০৯",
+        "entity_type": "DATE/PERIOD",
+        "page_id": "p023",
+        "chunk_id": "p023_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "২০০৯",
+        "aliases": [
+          "২০০৯"
+        ]
+      },
+      {
+        "entity_id": "e5",
+        "name": "২০১১",
+        "entity_type": "DATE/PERIOD",
+        "page_id": "p023",
+        "chunk_id": "p023_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "২০১১",
+        "aliases": [
+          "২০১১"
+        ]
+      },
+      {
+        "entity_id": "e6",
+        "name": "২০১৪",
+        "entity_type": "DATE/PERIOD",
+        "page_id": "p023",
+        "chunk_id": "p023_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "২০১৪",
+        "aliases": [
+          "২০১৪"
+        ]
+      },
+      {
+        "entity_id": "e7",
+        "name": "২০১৮",
+        "entity_type": "DATE/PERIOD",
+        "page_id": "p023",
+        "chunk_id": "p023_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "২০১৮",
+        "aliases": [
+          "২০১৮"
+        ]
+      },
+      {
+        "entity_id": "e8",
+        "name": "২০২৪",
+        "entity_type": "DATE/PERIOD",
+        "page_id": "p023",
+        "chunk_id": "p023_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "২০২৪",
+        "aliases": [
+          "২০২৪"
+        ]
+      },
+      {
+        "entity_id": "e9",
+        "name": "২০২১",
+        "entity_type": "DATE/PERIOD",
+        "page_id": "p023",
+        "chunk_id": "p023_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "২০২১",
+        "aliases": [
+          "২০২১"
+        ]
+      },
+      {
+        "entity_id": "e2",
+        "name": "২০২৫",
+        "entity_type": "DATE/PERIOD",
+        "page_id": "p023",
+        "chunk_id": "p023_c002",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "২০২৫ সালে",
+        "aliases": [
+          "২০২৫"
+        ]
+      },
+      {
+        "entity_id": "e20",
+        "name": "চট্টগ্রাম",
+        "entity_type": "LOCATION",
+        "page_id": "p023",
+        "chunk_id": "p023_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "চট্টগ্রাম",
+        "aliases": [
+          "চট্টগ্রাম"
+        ]
+      },
+      {
+        "entity_id": "e24",
+        "name": "ভারত",
+        "entity_type": "LOCATION",
+        "page_id": "p023",
+        "chunk_id": "p023_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "ভারত",
+        "aliases": [
+          "ভারত"
+        ]
+      },
+      {
+        "entity_id": "e17",
+        "name": "রংপুর",
+        "entity_type": "LOCATION",
+        "page_id": "p023",
+        "chunk_id": "p023_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "রংপুর",
+        "aliases": [
+          "রংপুর"
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "relation_id": "r1",
+        "head_text": "বাংলাদেশ আওয়ামী লীগ",
+        "head_type": "ORGANIZATION",
+        "relation_type": "led_by",
+        "tail_text": "শেখ হাসিনা",
+        "tail_type": "PERSON",
+        "page_id": "p023",
+        "chunk_id": "p023_c001",
+        "evidence_span": "বাংলাদেশ আওয়ামী লীগ শেখ হাসিনার নেতৃত্বে"
+      },
+      {
+        "relation_id": "r2",
+        "head_text": "বেগম রোকেয়া বিশ্ববিদ্যালয়",
+        "head_type": "ORGANIZATION",
+        "relation_type": "located_in",
+        "tail_text": "রংপুর",
+        "tail_type": "LOCATION",
+        "page_id": "p023",
+        "chunk_id": "p023_c001",
+        "evidence_span": "রংপুরের বেগম রোকেয়া বিশ্ববিদ্যালয়"
+      },
+      {
+        "relation_id": "r1",
+        "head_text": "Office of the High Commissioner for Human Rights (OHCHR)",
+        "head_type": "DOCUMENT/TREATY/LAW",
+        "relation_type": "occurred_on",
+        "tail_text": "২০২৫",
+        "tail_type": "DATE/PERIOD",
+        "page_id": "p023",
+        "chunk_id": "p023_c002",
+        "evidence_span": "২০২৫ সালে জাতিসংঘের Office of the High Commissioner for Human Rights (OHCHR) এক প্রতিবেদনে"
+      }
+    ],
+    "events": [
+      {
+        "event_id": "ev1",
+        "event_type": "GOVERNMENT FORMATION",
+        "trigger_name": "সরকার গঠন",
+        "participants": [
+          {
+            "name": "বাংলাদেশ আওয়ামী লীগ",
+            "entity_type": "ORGANIZATION",
+            "role": "Ruling Party"
+          },
+          {
+            "name": "শেখ হাসিনা",
+            "entity_type": "PERSON",
+            "role": "Leader"
+          }
+        ],
+        "location": "",
+        "date": "২০০৯",
+        "causes": [],
+        "consequences": [],
+        "page_id": "p023",
+        "chunk_id": "p023_c001",
+        "evidence_span": "বাংলাদেশ আওয়ামী লীগ শেখ হাসিনার নেতৃত্বে ২০০৯ সালে সরকার গঠন করে।"
+      },
+      {
+        "event_id": "ev2",
+        "event_type": "STUDENT MOVEMENT",
+        "trigger_name": "আন্দোলন",
+        "participants": [
+          {
+            "name": "শিক্ষার্থীরা",
+            "entity_type": "PERSON",
+            "role": "Protester"
+          }
+        ],
+        "location": "",
+        "date": "জুন ২০২৪",
+        "causes": [
+          "সরকারি চাকরিতে কোটা প্রথা"
+        ],
+        "consequences": [],
+        "page_id": "p023",
+        "chunk_id": "p023_c001",
+        "evidence_span": "সরকারি চাকরিতে কোটা প্রথাকে কেন্দ্র করে শিক্ষার্থীরা জুন ২০২৪ থেকে শান্তিপূর্ণ আন্দোলন গড়ে তোলে।"
+      },
+      {
+        "event_id": "ev3",
+        "event_type": "ATTACK",
+        "trigger_name": "হামলা",
+        "participants": [
+          {
+            "name": "ছাত্রলীগ",
+            "entity_type": "ORGANIZATION",
+            "role": "Attacker"
+          },
+          {
+            "name": "ঢাকা বিশ্ববিদ্যালয়",
+            "entity_type": "ORGANIZATION",
+            "role": "Victim institution"
+          }
+        ],
+        "location": "ঢাকা বিশ্ববিদ্যালয়",
+        "date": "১৫ জুলাই",
+        "causes": [],
+        "consequences": [],
+        "page_id": "p023",
+        "chunk_id": "p023_c001",
+        "evidence_span": "১৫ জুলাই ঢাকা বিশ্ববিদ্যালয়ের শিক্ষার্থীদের ওপর ছাত্রলীগ নির্মম হামলা চালালে আন্দোলন নতুন মাত্রা লাভ করে।"
+      },
+      {
+        "event_id": "ev4",
+        "event_type": "GOVERNMENT FALL",
+        "trigger_name": "পতন",
+        "participants": [
+          {
+            "name": "শেখ হাসিনা",
+            "entity_type": "PERSON",
+            "role": "Ruler"
+          }
+        ],
+        "location": "ভারত",
+        "date": "৫ আগস্ট",
+        "causes": [
+          "ছাত্রজনতার আন্দোলন"
+        ],
+        "consequences": [],
+        "page_id": "p023",
+        "chunk_id": "p023_c001",
+        "evidence_span": "অবশেষে ৫ আগস্ট সরকারের পতন ঘটে এবং ফ্যাসিস্ট শেখ হাসিনা ভারতে পালিয়ে যান।"
+      }
+    ]
+  }
+}

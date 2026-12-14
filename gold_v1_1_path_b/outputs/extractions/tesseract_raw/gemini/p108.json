@@ -1,0 +1,436 @@
+{
+  "page_id": "p108",
+  "source_name": "tesseract_raw",
+  "model_name": "gemini",
+  "split": "test",
+  "chunk_count": 2,
+  "entities": [
+    {
+      "entity_id": "e1",
+      "name": "জাতিসংঘ",
+      "entity_type": "ORGANIZATION",
+      "page_id": "p108",
+      "chunk_id": "p108_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "১৯৪৫ সালের ২৪শে অক্টোবর আনুষ্ঠানিকভাবে জাতিসংঘ আত্মপ্রকাশ করে।"
+    },
+    {
+      "entity_id": "e2",
+      "name": "১৯৪৫ সালের ২৪শে অক্টোবর",
+      "entity_type": "DATE/PERIOD",
+      "page_id": "p108",
+      "chunk_id": "p108_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "১৯৪৫ সালের ২৪শে অক্টোবর"
+    },
+    {
+      "entity_id": "e3",
+      "name": "নেদারল্যান্ডসের হেগ শহর",
+      "entity_type": "LOCATION",
+      "page_id": "p108",
+      "chunk_id": "p108_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "নেদারল্যান্ডসের হেগ শহরে এর কার্যালয় অবদ্থিত।"
+    },
+    {
+      "entity_id": "e4",
+      "name": "আমেরিকার নিউইয়র্ক শহর",
+      "entity_type": "LOCATION",
+      "page_id": "p108",
+      "chunk_id": "p108_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "আমেরিকার নিউইয়র্ক শহরে জাতিসংঘের সদর দপ্তর অবস্থিত।"
+    },
+    {
+      "entity_id": "e5",
+      "name": "বাংলাদেশ",
+      "entity_type": "ORGANIZATION",
+      "page_id": "p108",
+      "chunk_id": "p108_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "বাংলাদেশ ১৯৭৪ সালের ১৭ সেপ্টেম্বর জাতিসংঘের ১৩৬তম সদস্য হিসেবে অন্তর্ভূত্ত হয়।"
+    },
+    {
+      "entity_id": "e6",
+      "name": "১৯৭৪ সালের ১৭ সেপ্টেম্বর",
+      "entity_type": "DATE/PERIOD",
+      "page_id": "p108",
+      "chunk_id": "p108_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "১৯৭৪ সালের ১৭ সেপ্টেম্বর"
+    },
+    {
+      "entity_id": "e7",
+      "name": "দক্ষিণ সুদান",
+      "entity_type": "ORGANIZATION",
+      "page_id": "p108",
+      "chunk_id": "p108_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "দক্ষিণ সুদান জাতিসংঘের ১৯৩তম সদস্যরাষ্ট্র।"
+    },
+    {
+      "entity_id": "e1",
+      "name": "জাতিসংঘ",
+      "entity_type": "ORGANIZATION",
+      "page_id": "p108",
+      "chunk_id": "p108_c002",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "জাতিসংঘ"
+    },
+    {
+      "entity_id": "e2",
+      "name": "বাংলাদেশ",
+      "entity_type": "LOCATION",
+      "page_id": "p108",
+      "chunk_id": "p108_c002",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "বাংলাদেশ"
+    },
+    {
+      "entity_id": "e3",
+      "name": "১৩৬তম সদস্য",
+      "entity_type": "DATE/PERIOD",
+      "page_id": "p108",
+      "chunk_id": "p108_c002",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "১৩৬তম"
+    },
+    {
+      "entity_id": "e4",
+      "name": "২০২৬",
+      "entity_type": "DATE/PERIOD",
+      "page_id": "p108",
+      "chunk_id": "p108_c002",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "২০২৬"
+    }
+  ],
+  "relations": [
+    {
+      "relation_id": "r1",
+      "head_text": "জাতিসংঘ",
+      "head_type": "DOCUMENT/TREATY/LAW",
+      "relation_type": "occurred_on",
+      "tail_text": "১৯৪৫ সালের ২৪শে অক্টোবর",
+      "tail_type": "DATE/PERIOD",
+      "page_id": "p108",
+      "chunk_id": "p108_c001",
+      "evidence_span": "১৯৪৫ সালের ২৪শে অক্টোবর আনুষ্ঠানিকভাবে জাতিসংঘ আত্মপ্রকাশ করে।"
+    },
+    {
+      "relation_id": "r2",
+      "head_text": "আন্তর্জাতিক বিচারালয়",
+      "head_type": "ORGANIZATION",
+      "relation_type": "located_in",
+      "tail_text": "নেদারল্যান্ডসের হেগ শহর",
+      "tail_type": "LOCATION",
+      "page_id": "p108",
+      "chunk_id": "p108_c001",
+      "evidence_span": "নেদারল্যান্ডসের হেগ শহরে এর কার্যালয় অবদ্থিত।"
+    },
+    {
+      "relation_id": "r3",
+      "head_text": "জাতিসংঘ",
+      "head_type": "ORGANIZATION",
+      "relation_type": "located_in",
+      "tail_text": "আমেরিকার নিউইয়র্ক শহর",
+      "tail_type": "LOCATION",
+      "page_id": "p108",
+      "chunk_id": "p108_c001",
+      "evidence_span": "আমেরিকার নিউইয়র্ক শহরে জাতিসংঘের সদর দপ্তর অবস্থিত।"
+    },
+    {
+      "relation_id": "r4",
+      "head_text": "বাংলাদেশ",
+      "head_type": "PERSON",
+      "relation_type": "member_of",
+      "tail_text": "জাতিসংঘ",
+      "tail_type": "ORGANIZATION",
+      "page_id": "p108",
+      "chunk_id": "p108_c001",
+      "evidence_span": "বাংলাদেশ ১৯৭৪ সালের ১৭ সেপ্টেম্বর জাতিসংঘের ১৩৬তম সদস্য হিসেবে অন্তর্ভূত্ত হয়।"
+    },
+    {
+      "relation_id": "r5",
+      "head_text": "দক্ষিণ সুদান",
+      "head_type": "PERSON",
+      "relation_type": "member_of",
+      "tail_text": "জাতিসংঘ",
+      "tail_type": "ORGANIZATION",
+      "page_id": "p108",
+      "chunk_id": "p108_c001",
+      "evidence_span": "দক্ষিণ সুদান জাতিসংঘের ১৯৩তম সদস্যরাষ্ট্র।"
+    },
+    {
+      "relation_id": "r1",
+      "head_text": "বাংলাদেশ",
+      "head_type": "PERSON",
+      "relation_type": "member_of",
+      "tail_text": "জাতিসংঘ",
+      "tail_type": "ORGANIZATION",
+      "page_id": "p108",
+      "chunk_id": "p108_c002",
+      "evidence_span": "জাতিসংঘের ১৩৬তম সদস্য বাংলাদেশ"
+    }
+  ],
+  "events": [
+    {
+      "event_id": "ev1",
+      "event_type": "FOUNDING",
+      "trigger_name": "আত্মপ্রকাশ",
+      "participants": [
+        {
+          "name": "জাতিসংঘ",
+          "entity_type": "ORGANIZATION",
+          "role": "Subject"
+        }
+      ],
+      "location": "",
+      "date": "১৯৪৫ সালের ২৪শে অক্টোবর",
+      "causes": [],
+      "consequences": [],
+      "page_id": "p108",
+      "chunk_id": "p108_c001",
+      "evidence_span": "১৯৪৫ সালের ২৪শে অক্টোবর আনুষ্ঠানিকভাবে জাতিসংঘ আত্মপ্রকাশ করে।"
+    }
+  ],
+  "chunk_metadata": [
+    {
+      "attempts": 1,
+      "latency_sec": 12.458,
+      "status": "SUCCESS",
+      "ungrounded_count": 6,
+      "unsupported_item_rate": 0.4615
+    },
+    {
+      "attempts": 1,
+      "latency_sec": 5.224,
+      "status": "SUCCESS",
+      "ungrounded_count": 0,
+      "unsupported_item_rate": 0.0
+    }
+  ],
+  "postprocessed_kg": {
+    "entities": [
+      {
+        "entity_id": "e7",
+        "name": "দক্ষিণ সুদান",
+        "entity_type": "ORGANIZATION",
+        "page_id": "p108",
+        "chunk_id": "p108_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "দক্ষিণ সুদান জাতিসংঘের ১৯৩তম সদস্যরাষ্ট্র।",
+        "aliases": [
+          "দক্ষিণ সুদান"
+        ]
+      },
+      {
+        "entity_id": "e5",
+        "name": "বাংলাদেশ",
+        "entity_type": "ORGANIZATION",
+        "page_id": "p108",
+        "chunk_id": "p108_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "বাংলাদেশ ১৯৭৪ সালের ১৭ সেপ্টেম্বর জাতিসংঘের ১৩৬তম সদস্য হিসেবে অন্তর্ভূত্ত হয়।",
+        "aliases": [
+          "বাংলাদেশ"
+        ]
+      },
+      {
+        "entity_id": "e1",
+        "name": "জাতিসংঘ",
+        "entity_type": "ORGANIZATION",
+        "page_id": "p108",
+        "chunk_id": "p108_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "১৯৪৫ সালের ২৪শে অক্টোবর আনুষ্ঠানিকভাবে জাতিসংঘ আত্মপ্রকাশ করে।",
+        "aliases": [
+          "জাতিসংঘ"
+        ]
+      },
+      {
+        "entity_id": "e3",
+        "name": "১৩৬তম সদস্য",
+        "entity_type": "DATE/PERIOD",
+        "page_id": "p108",
+        "chunk_id": "p108_c002",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "১৩৬তম",
+        "aliases": [
+          "১৩৬তম সদস্য"
+        ]
+      },
+      {
+        "entity_id": "e4",
+        "name": "২০২৬",
+        "entity_type": "DATE/PERIOD",
+        "page_id": "p108",
+        "chunk_id": "p108_c002",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "২০২৬",
+        "aliases": [
+          "২০২৬"
+        ]
+      },
+      {
+        "entity_id": "e6",
+        "name": "১৯৭৪ সালের ১৭ সেপ্টেম্বর",
+        "entity_type": "DATE/PERIOD",
+        "page_id": "p108",
+        "chunk_id": "p108_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "১৯৭৪ সালের ১৭ সেপ্টেম্বর",
+        "aliases": [
+          "১৯৭৪ সালের ১৭ সেপ্টেম্বর"
+        ]
+      },
+      {
+        "entity_id": "e2",
+        "name": "১৯৪৫ সালের ২৪শে অক্টোবর",
+        "entity_type": "DATE/PERIOD",
+        "page_id": "p108",
+        "chunk_id": "p108_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "১৯৪৫ সালের ২৪শে অক্টোবর",
+        "aliases": [
+          "১৯৪৫ সালের ২৪শে অক্টোবর"
+        ]
+      },
+      {
+        "entity_id": "e2",
+        "name": "বাংলাদেশ",
+        "entity_type": "LOCATION",
+        "page_id": "p108",
+        "chunk_id": "p108_c002",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "বাংলাদেশ",
+        "aliases": [
+          "বাংলাদেশ"
+        ]
+      },
+      {
+        "entity_id": "e3",
+        "name": "নেদারল্যান্ডসের হেগ শহর",
+        "entity_type": "LOCATION",
+        "page_id": "p108",
+        "chunk_id": "p108_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "নেদারল্যান্ডসের হেগ শহরে এর কার্যালয় অবদ্থিত।",
+        "aliases": [
+          "নেদারল্যান্ডসের হেগ শহর"
+        ]
+      },
+      {
+        "entity_id": "e4",
+        "name": "আমেরিকার নিউইয়র্ক শহর",
+        "entity_type": "LOCATION",
+        "page_id": "p108",
+        "chunk_id": "p108_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "আমেরিকার নিউইয়র্ক শহরে জাতিসংঘের সদর দপ্তর অবস্থিত।",
+        "aliases": [
+          "আমেরিকার নিউইয়র্ক শহর"
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "relation_id": "r1",
+        "head_text": "জাতিসংঘ",
+        "head_type": "DOCUMENT/TREATY/LAW",
+        "relation_type": "occurred_on",
+        "tail_text": "১৯৪৫ সালের ২৪শে অক্টোবর",
+        "tail_type": "DATE/PERIOD",
+        "page_id": "p108",
+        "chunk_id": "p108_c001",
+        "evidence_span": "১৯৪৫ সালের ২৪শে অক্টোবর আনুষ্ঠানিকভাবে জাতিসংঘ আত্মপ্রকাশ করে।"
+      },
+      {
+        "relation_id": "r2",
+        "head_text": "আন্তর্জাতিক বিচারালয়",
+        "head_type": "ORGANIZATION",
+        "relation_type": "located_in",
+        "tail_text": "নেদারল্যান্ডসের হেগ শহর",
+        "tail_type": "LOCATION",
+        "page_id": "p108",
+        "chunk_id": "p108_c001",
+        "evidence_span": "নেদারল্যান্ডসের হেগ শহরে এর কার্যালয় অবদ্থিত।"
+      },
+      {
+        "relation_id": "r3",
+        "head_text": "জাতিসংঘ",
+        "head_type": "ORGANIZATION",
+        "relation_type": "located_in",
+        "tail_text": "আমেরিকার নিউইয়র্ক শহর",
+        "tail_type": "LOCATION",
+        "page_id": "p108",
+        "chunk_id": "p108_c001",
+        "evidence_span": "আমেরিকার নিউইয়র্ক শহরে জাতিসংঘের সদর দপ্তর অবস্থিত।"
+      },
+      {
+        "relation_id": "r4",
+        "head_text": "বাংলাদেশ",
+        "head_type": "PERSON",
+        "relation_type": "member_of",
+        "tail_text": "জাতিসংঘ",
+        "tail_type": "ORGANIZATION",
+        "page_id": "p108",
+        "chunk_id": "p108_c001",
+        "evidence_span": "বাংলাদেশ ১৯৭৪ সালের ১৭ সেপ্টেম্বর জাতিসংঘের ১৩৬তম সদস্য হিসেবে অন্তর্ভূত্ত হয়।"
+      },
+      {
+        "relation_id": "r5",
+        "head_text": "দক্ষিণ সুদান",
+        "head_type": "PERSON",
+        "relation_type": "member_of",
+        "tail_text": "জাতিসংঘ",
+        "tail_type": "ORGANIZATION",
+        "page_id": "p108",
+        "chunk_id": "p108_c001",
+        "evidence_span": "দক্ষিণ সুদান জাতিসংঘের ১৯৩তম সদস্যরাষ্ট্র।"
+      }
+    ],
+    "events": [
+      {
+        "event_id": "ev1",
+        "event_type": "FOUNDING",
+        "trigger_name": "আত্মপ্রকাশ",
+        "participants": [
+          {
+            "name": "জাতিসংঘ",
+            "entity_type": "ORGANIZATION",
+            "role": "Subject"
+          }
+        ],
+        "location": "",
+        "date": "১৯৪৫ সালের ২৪শে অক্টোবর",
+        "causes": [],
+        "consequences": [],
+        "page_id": "p108",
+        "chunk_id": "p108_c001",
+        "evidence_span": "১৯৪৫ সালের ২৪শে অক্টোবর আনুষ্ঠানিকভাবে জাতিসংঘ আত্মপ্রকাশ করে।"
+      }
+    ]
+  }
+}

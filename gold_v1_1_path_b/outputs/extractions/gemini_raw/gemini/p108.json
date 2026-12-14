@@ -1,0 +1,872 @@
+{
+  "page_id": "p108",
+  "source_name": "gemini_raw",
+  "model_name": "gemini",
+  "split": "test",
+  "chunk_count": 2,
+  "entities": [
+    {
+      "entity_id": "e1",
+      "name": "জাতিসংঘ",
+      "entity_type": "ORGANIZATION",
+      "page_id": "p108",
+      "chunk_id": "p108_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "জাতিসংঘ"
+    },
+    {
+      "entity_id": "e2",
+      "name": "১৯৪৫ সালের ২৪শে অক্টোবর",
+      "entity_type": "DATE/PERIOD",
+      "page_id": "p108",
+      "chunk_id": "p108_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "১৯৪৫ সালের ২৪শে অক্টোবর"
+    },
+    {
+      "entity_id": "e3",
+      "name": "সাধারণ পরিষদ",
+      "entity_type": "ORGANIZATION",
+      "page_id": "p108",
+      "chunk_id": "p108_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "সাধারণ পরিষদ"
+    },
+    {
+      "entity_id": "e4",
+      "name": "নিরাপত্তা পরিষদ",
+      "entity_type": "ORGANIZATION",
+      "page_id": "p108",
+      "chunk_id": "p108_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "নিরাপত্তা পরিষদ"
+    },
+    {
+      "entity_id": "e5",
+      "name": "অর্থনৈতিক ও সামাজিক পরিষদ",
+      "entity_type": "ORGANIZATION",
+      "page_id": "p108",
+      "chunk_id": "p108_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "অর্থনৈতিক ও সামাজিক পরিষদ"
+    },
+    {
+      "entity_id": "e6",
+      "name": "অছি পরিষদ",
+      "entity_type": "ORGANIZATION",
+      "page_id": "p108",
+      "chunk_id": "p108_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "অছি পরিষদ"
+    },
+    {
+      "entity_id": "e7",
+      "name": "আন্তর্জাতিক বিচারালয়",
+      "entity_type": "ORGANIZATION",
+      "page_id": "p108",
+      "chunk_id": "p108_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "আন্তর্জাতিক বিচারালয়"
+    },
+    {
+      "entity_id": "e8",
+      "name": "সেক্রেটারিয়েট",
+      "entity_type": "ORGANIZATION",
+      "page_id": "p108",
+      "chunk_id": "p108_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "সেক্রেটারিয়েট"
+    },
+    {
+      "entity_id": "e9",
+      "name": "মার্কিন যুক্তরাষ্ট্র",
+      "entity_type": "LOCATION",
+      "page_id": "p108",
+      "chunk_id": "p108_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "মার্কিন যুক্তরাষ্ট্র"
+    },
+    {
+      "entity_id": "e10",
+      "name": "গ্রেট ব্রিটেন",
+      "entity_type": "LOCATION",
+      "page_id": "p108",
+      "chunk_id": "p108_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "গ্রেট ব্রিটেন"
+    },
+    {
+      "entity_id": "e11",
+      "name": "ফ্রান্স",
+      "entity_type": "LOCATION",
+      "page_id": "p108",
+      "chunk_id": "p108_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "ফ্রান্স"
+    },
+    {
+      "entity_id": "e12",
+      "name": "রাশিয়া",
+      "entity_type": "LOCATION",
+      "page_id": "p108",
+      "chunk_id": "p108_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "রাশিয়া"
+    },
+    {
+      "entity_id": "e13",
+      "name": "চীন",
+      "entity_type": "LOCATION",
+      "page_id": "p108",
+      "chunk_id": "p108_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "চীন"
+    },
+    {
+      "entity_id": "e14",
+      "name": "১৯৯৪ সাল",
+      "entity_type": "DATE/PERIOD",
+      "page_id": "p108",
+      "chunk_id": "p108_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "১৯৯৪ সাল"
+    },
+    {
+      "entity_id": "e15",
+      "name": "নেদারল্যান্ডস",
+      "entity_type": "LOCATION",
+      "page_id": "p108",
+      "chunk_id": "p108_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "নেদারল্যান্ডস"
+    },
+    {
+      "entity_id": "e16",
+      "name": "হেগ",
+      "entity_type": "LOCATION",
+      "page_id": "p108",
+      "chunk_id": "p108_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "হেগ"
+    },
+    {
+      "entity_id": "e17",
+      "name": "আমেরিকা",
+      "entity_type": "LOCATION",
+      "page_id": "p108",
+      "chunk_id": "p108_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "আমেরিকা"
+    },
+    {
+      "entity_id": "e18",
+      "name": "নিউইয়র্ক",
+      "entity_type": "LOCATION",
+      "page_id": "p108",
+      "chunk_id": "p108_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "নিউইয়র্ক"
+    },
+    {
+      "entity_id": "e19",
+      "name": "জাতিসংঘ চার্টার বা সনদ",
+      "entity_type": "DOCUMENT/TREATY/LAW",
+      "page_id": "p108",
+      "chunk_id": "p108_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "জাতিসংঘ চার্টার বা সনদ"
+    },
+    {
+      "entity_id": "e20",
+      "name": "বাংলাদেশ",
+      "entity_type": "LOCATION",
+      "page_id": "p108",
+      "chunk_id": "p108_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "বাংলাদেশ"
+    },
+    {
+      "entity_id": "e21",
+      "name": "১৯৭৪ সালের ১৭ সেপ্টেম্বর",
+      "entity_type": "DATE/PERIOD",
+      "page_id": "p108",
+      "chunk_id": "p108_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "১৯৭৪ সালের ১৭ সেপ্টেম্বর"
+    },
+    {
+      "entity_id": "e22",
+      "name": "দক্ষিণ সুদান",
+      "entity_type": "LOCATION",
+      "page_id": "p108",
+      "chunk_id": "p108_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "দক্ষিণ সুদান"
+    },
+    {
+      "entity_id": "e23",
+      "name": "জাতিসংঘের আত্মপ্রকাশ",
+      "entity_type": "EVENT",
+      "page_id": "p108",
+      "chunk_id": "p108_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "আনুষ্ঠানিকভাবে জাতিসংঘ আত্মপ্রকাশ করে"
+    },
+    {
+      "entity_id": "e24",
+      "name": "জাতিসংঘে বাংলাদেশের অন্তর্ভুক্তি",
+      "entity_type": "EVENT",
+      "page_id": "p108",
+      "chunk_id": "p108_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "বাংলাদেশ ১৯৭৪ সালের ১৭ সেপ্টেম্বর জাতিসংঘের ১৩৬তম সদস্য হিসেবে অন্তর্ভুক্ত হয়"
+    },
+    {
+      "entity_id": "e1",
+      "name": "বাংলাদেশ",
+      "entity_type": "LOCATION",
+      "page_id": "p108",
+      "chunk_id": "p108_c002",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "বাংলাদেশ"
+    },
+    {
+      "entity_id": "e2",
+      "name": "জাতিসংঘ",
+      "entity_type": "ORGANIZATION",
+      "page_id": "p108",
+      "chunk_id": "p108_c002",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "জাতিসংঘ"
+    },
+    {
+      "entity_id": "e3",
+      "name": "২০২৭",
+      "entity_type": "DATE/PERIOD",
+      "page_id": "p108",
+      "chunk_id": "p108_c002",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "২০২৭"
+    }
+  ],
+  "relations": [
+    {
+      "relation_id": "r1",
+      "head_text": "জাতিসংঘের আত্মপ্রকাশ",
+      "head_type": "EVENT",
+      "relation_type": "occurred_on",
+      "tail_text": "১৯৪৫ সালের ২৪শে অক্টোবর",
+      "tail_type": "DATE/PERIOD",
+      "page_id": "p108",
+      "chunk_id": "p108_c001",
+      "evidence_span": "১৯৪৫ সালের ২৪শে অক্টোবর আনুষ্ঠানিকভাবে জাতিসংঘ আত্মপ্রকাশ করে।"
+    },
+    {
+      "relation_id": "r2",
+      "head_text": "হেগ",
+      "head_type": "LOCATION",
+      "relation_type": "located_in",
+      "tail_text": "নেদারল্যান্ডস",
+      "tail_type": "LOCATION",
+      "page_id": "p108",
+      "chunk_id": "p108_c001",
+      "evidence_span": "নেদারল্যান্ডসের হেগ শহরে"
+    },
+    {
+      "relation_id": "r3",
+      "head_text": "আন্তর্জাতিক বিচারালয়",
+      "head_type": "ORGANIZATION",
+      "relation_type": "located_in",
+      "tail_text": "হেগ",
+      "tail_type": "LOCATION",
+      "page_id": "p108",
+      "chunk_id": "p108_c001",
+      "evidence_span": "আন্তর্জাতিক বিচারালয়ের কাজ নেদারল্যান্ডসের হেগ শহরে এর কার্যালয় অবস্থিত"
+    },
+    {
+      "relation_id": "r4",
+      "head_text": "নিউইয়র্ক",
+      "head_type": "LOCATION",
+      "relation_type": "located_in",
+      "tail_text": "আমেরিকা",
+      "tail_type": "LOCATION",
+      "page_id": "p108",
+      "chunk_id": "p108_c001",
+      "evidence_span": "আমেরিকার নিউইয়র্ক শহরে"
+    },
+    {
+      "relation_id": "r5",
+      "head_text": "জাতিসংঘ",
+      "head_type": "ORGANIZATION",
+      "relation_type": "located_in",
+      "tail_text": "নিউইয়র্ক",
+      "tail_type": "LOCATION",
+      "page_id": "p108",
+      "chunk_id": "p108_c001",
+      "evidence_span": "আমেরিকার নিউইয়র্ক শহরে জাতিসংঘের সদর দপ্তর অবস্থিত"
+    },
+    {
+      "relation_id": "r6",
+      "head_text": "জাতিসংঘে বাংলাদেশের অন্তর্ভুক্তি",
+      "head_type": "EVENT",
+      "relation_type": "occurred_on",
+      "tail_text": "১৯৭৪ সালের ১৭ সেপ্টেম্বর",
+      "tail_type": "DATE/PERIOD",
+      "page_id": "p108",
+      "chunk_id": "p108_c001",
+      "evidence_span": "বাংলাদেশ ১৯৭৪ সালের ১৭ সেপ্টেম্বর জাতিসংঘের ১৩৬তম সদস্য হিসেবে অন্তর্ভুক্ত হয়।"
+    },
+    {
+      "relation_id": "r1",
+      "head_text": "বাংলাদেশ",
+      "head_type": "PERSON",
+      "relation_type": "member_of",
+      "tail_text": "জাতিসংঘ",
+      "tail_type": "ORGANIZATION",
+      "page_id": "p108",
+      "chunk_id": "p108_c002",
+      "evidence_span": "জাতিসংঘের ১৩৬তম সদস্য বাংলাদেশ"
+    }
+  ],
+  "events": [
+    {
+      "event_id": "ev1",
+      "event_type": "ESTABLISHMENT",
+      "trigger_name": "আত্মপ্রকাশ",
+      "participants": [
+        {
+          "name": "জাতিসংঘ",
+          "entity_type": "ORGANIZATION",
+          "role": "participant"
+        }
+      ],
+      "location": null,
+      "date": "১৯৪৫ সালের ২৪শে অক্টোবর",
+      "causes": [],
+      "consequences": [],
+      "page_id": "p108",
+      "chunk_id": "p108_c001",
+      "evidence_span": "১৯৪৫ সালের ২৪শে অক্টোবর আনুষ্ঠানিকভাবে জাতিসংঘ আত্মপ্রকাশ করে।"
+    },
+    {
+      "event_id": "ev2",
+      "event_type": "MEMBERSHIP",
+      "trigger_name": "অন্তর্ভুক্ত হয়",
+      "participants": [
+        {
+          "name": "বাংলাদেশ",
+          "entity_type": "ORGANIZATION",
+          "role": "participant"
+        },
+        {
+          "name": "জাতিসংঘ",
+          "entity_type": "ORGANIZATION",
+          "role": "participant"
+        }
+      ],
+      "location": null,
+      "date": "১৯৭৪ সালের ১৭ সেপ্টেম্বর",
+      "causes": [],
+      "consequences": [],
+      "page_id": "p108",
+      "chunk_id": "p108_c001",
+      "evidence_span": "বাংলাদেশ ১৯৭৪ সালের ১৭ সেপ্টেম্বর জাতিসংঘের ১৩৬তম সদস্য হিসেবে অন্তর্ভুক্ত হয়।"
+    }
+  ],
+  "chunk_metadata": [
+    {
+      "attempts": 1,
+      "latency_sec": 50.425,
+      "status": "SUCCESS",
+      "ungrounded_count": 0,
+      "unsupported_item_rate": 0.0
+    },
+    {
+      "attempts": 1,
+      "latency_sec": 5.527,
+      "status": "SUCCESS",
+      "ungrounded_count": 0,
+      "unsupported_item_rate": 0.0
+    }
+  ],
+  "postprocessed_kg": {
+    "entities": [
+      {
+        "entity_id": "e5",
+        "name": "অর্থনৈতিক ও সামাজিক পরিষদ",
+        "entity_type": "ORGANIZATION",
+        "page_id": "p108",
+        "chunk_id": "p108_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "অর্থনৈতিক ও সামাজিক পরিষদ",
+        "aliases": [
+          "অর্থনৈতিক ও সামাজিক পরিষদ"
+        ]
+      },
+      {
+        "entity_id": "e7",
+        "name": "আন্তর্জাতিক বিচারালয়",
+        "entity_type": "ORGANIZATION",
+        "page_id": "p108",
+        "chunk_id": "p108_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "আন্তর্জাতিক বিচারালয়",
+        "aliases": [
+          "আন্তর্জাতিক বিচারালয়"
+        ]
+      },
+      {
+        "entity_id": "e4",
+        "name": "নিরাপত্তা পরিষদ",
+        "entity_type": "ORGANIZATION",
+        "page_id": "p108",
+        "chunk_id": "p108_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "নিরাপত্তা পরিষদ",
+        "aliases": [
+          "নিরাপত্তা পরিষদ"
+        ]
+      },
+      {
+        "entity_id": "e8",
+        "name": "সেক্রেটারিয়েট",
+        "entity_type": "ORGANIZATION",
+        "page_id": "p108",
+        "chunk_id": "p108_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "সেক্রেটারিয়েট",
+        "aliases": [
+          "সেক্রেটারিয়েট"
+        ]
+      },
+      {
+        "entity_id": "e3",
+        "name": "সাধারণ পরিষদ",
+        "entity_type": "ORGANIZATION",
+        "page_id": "p108",
+        "chunk_id": "p108_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "সাধারণ পরিষদ",
+        "aliases": [
+          "সাধারণ পরিষদ"
+        ]
+      },
+      {
+        "entity_id": "e6",
+        "name": "অছি পরিষদ",
+        "entity_type": "ORGANIZATION",
+        "page_id": "p108",
+        "chunk_id": "p108_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "অছি পরিষদ",
+        "aliases": [
+          "অছি পরিষদ"
+        ]
+      },
+      {
+        "entity_id": "e1",
+        "name": "জাতিসংঘ",
+        "entity_type": "ORGANIZATION",
+        "page_id": "p108",
+        "chunk_id": "p108_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "জাতিসংঘ",
+        "aliases": [
+          "জাতিসংঘ"
+        ]
+      },
+      {
+        "entity_id": "e14",
+        "name": "১৯৯৪ সাল",
+        "entity_type": "DATE/PERIOD",
+        "page_id": "p108",
+        "chunk_id": "p108_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "১৯৯৪ সাল",
+        "aliases": [
+          "১৯৯৪ সাল"
+        ]
+      },
+      {
+        "entity_id": "e3",
+        "name": "২০২৭",
+        "entity_type": "DATE/PERIOD",
+        "page_id": "p108",
+        "chunk_id": "p108_c002",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "২০২৭",
+        "aliases": [
+          "২০২৭"
+        ]
+      },
+      {
+        "entity_id": "e21",
+        "name": "১৯৭৪ সালের ১৭ সেপ্টেম্বর",
+        "entity_type": "DATE/PERIOD",
+        "page_id": "p108",
+        "chunk_id": "p108_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "১৯৭৪ সালের ১৭ সেপ্টেম্বর",
+        "aliases": [
+          "১৯৭৪ সালের ১৭ সেপ্টেম্বর"
+        ]
+      },
+      {
+        "entity_id": "e2",
+        "name": "১৯৪৫ সালের ২৪শে অক্টোবর",
+        "entity_type": "DATE/PERIOD",
+        "page_id": "p108",
+        "chunk_id": "p108_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "১৯৪৫ সালের ২৪শে অক্টোবর",
+        "aliases": [
+          "১৯৪৫ সালের ২৪শে অক্টোবর"
+        ]
+      },
+      {
+        "entity_id": "e10",
+        "name": "গ্রেট ব্রিটেন",
+        "entity_type": "LOCATION",
+        "page_id": "p108",
+        "chunk_id": "p108_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "গ্রেট ব্রিটেন",
+        "aliases": [
+          "গ্রেট ব্রিটেন"
+        ]
+      },
+      {
+        "entity_id": "e15",
+        "name": "নেদারল্যান্ডস",
+        "entity_type": "LOCATION",
+        "page_id": "p108",
+        "chunk_id": "p108_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "নেদারল্যান্ডস",
+        "aliases": [
+          "নেদারল্যান্ডস"
+        ]
+      },
+      {
+        "entity_id": "e22",
+        "name": "দক্ষিণ সুদান",
+        "entity_type": "LOCATION",
+        "page_id": "p108",
+        "chunk_id": "p108_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "দক্ষিণ সুদান",
+        "aliases": [
+          "দক্ষিণ সুদান"
+        ]
+      },
+      {
+        "entity_id": "e18",
+        "name": "নিউইয়র্ক",
+        "entity_type": "LOCATION",
+        "page_id": "p108",
+        "chunk_id": "p108_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "নিউইয়র্ক",
+        "aliases": [
+          "নিউইয়র্ক"
+        ]
+      },
+      {
+        "entity_id": "e20",
+        "name": "বাংলাদেশ",
+        "entity_type": "LOCATION",
+        "page_id": "p108",
+        "chunk_id": "p108_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "বাংলাদেশ",
+        "aliases": [
+          "বাংলাদেশ"
+        ]
+      },
+      {
+        "entity_id": "e11",
+        "name": "ফ্রান্স",
+        "entity_type": "LOCATION",
+        "page_id": "p108",
+        "chunk_id": "p108_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "ফ্রান্স",
+        "aliases": [
+          "ফ্রান্স"
+        ]
+      },
+      {
+        "entity_id": "e17",
+        "name": "আমেরিকা",
+        "entity_type": "LOCATION",
+        "page_id": "p108",
+        "chunk_id": "p108_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "আমেরিকা",
+        "aliases": [
+          "আমেরিকা"
+        ]
+      },
+      {
+        "entity_id": "e12",
+        "name": "রাশিয়া",
+        "entity_type": "LOCATION",
+        "page_id": "p108",
+        "chunk_id": "p108_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "রাশিয়া",
+        "aliases": [
+          "রাশিয়া"
+        ]
+      },
+      {
+        "entity_id": "e13",
+        "name": "চীন",
+        "entity_type": "LOCATION",
+        "page_id": "p108",
+        "chunk_id": "p108_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "চীন",
+        "aliases": [
+          "চীন"
+        ]
+      },
+      {
+        "entity_id": "e16",
+        "name": "হেগ",
+        "entity_type": "LOCATION",
+        "page_id": "p108",
+        "chunk_id": "p108_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "হেগ",
+        "aliases": [
+          "হেগ"
+        ]
+      },
+      {
+        "entity_id": "e9",
+        "name": "মার্কিন যুক্তরাষ্ট্র",
+        "entity_type": "LOCATION",
+        "page_id": "p108",
+        "chunk_id": "p108_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "মার্কিন যুক্তরাষ্ট্র",
+        "aliases": [
+          "মার্কিন যুক্তরাষ্ট্র"
+        ]
+      },
+      {
+        "entity_id": "e19",
+        "name": "জাতিসংঘ চার্টার বা সনদ",
+        "entity_type": "DOCUMENT/TREATY/LAW",
+        "page_id": "p108",
+        "chunk_id": "p108_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "জাতিসংঘ চার্টার বা সনদ",
+        "aliases": [
+          "জাতিসংঘ চার্টার বা সনদ"
+        ]
+      },
+      {
+        "entity_id": "e24",
+        "name": "জাতিসংঘে বাংলাদেশের অন্তর্ভুক্তি",
+        "entity_type": "EVENT",
+        "page_id": "p108",
+        "chunk_id": "p108_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "বাংলাদেশ ১৯৭৪ সালের ১৭ সেপ্টেম্বর জাতিসংঘের ১৩৬তম সদস্য হিসেবে অন্তর্ভুক্ত হয়",
+        "aliases": [
+          "জাতিসংঘে বাংলাদেশের অন্তর্ভুক্তি"
+        ]
+      },
+      {
+        "entity_id": "e23",
+        "name": "জাতিসংঘের আত্মপ্রকাশ",
+        "entity_type": "EVENT",
+        "page_id": "p108",
+        "chunk_id": "p108_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "আনুষ্ঠানিকভাবে জাতিসংঘ আত্মপ্রকাশ করে",
+        "aliases": [
+          "জাতিসংঘের আত্মপ্রকাশ"
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "relation_id": "r1",
+        "head_text": "জাতিসংঘের আত্মপ্রকাশ",
+        "head_type": "EVENT",
+        "relation_type": "occurred_on",
+        "tail_text": "১৯৪৫ সালের ২৪শে অক্টোবর",
+        "tail_type": "DATE/PERIOD",
+        "page_id": "p108",
+        "chunk_id": "p108_c001",
+        "evidence_span": "১৯৪৫ সালের ২৪শে অক্টোবর আনুষ্ঠানিকভাবে জাতিসংঘ আত্মপ্রকাশ করে।"
+      },
+      {
+        "relation_id": "r2",
+        "head_text": "হেগ",
+        "head_type": "LOCATION",
+        "relation_type": "located_in",
+        "tail_text": "নেদারল্যান্ডস",
+        "tail_type": "LOCATION",
+        "page_id": "p108",
+        "chunk_id": "p108_c001",
+        "evidence_span": "নেদারল্যান্ডসের হেগ শহরে"
+      },
+      {
+        "relation_id": "r3",
+        "head_text": "আন্তর্জাতিক বিচারালয়",
+        "head_type": "ORGANIZATION",
+        "relation_type": "located_in",
+        "tail_text": "হেগ",
+        "tail_type": "LOCATION",
+        "page_id": "p108",
+        "chunk_id": "p108_c001",
+        "evidence_span": "আন্তর্জাতিক বিচারালয়ের কাজ নেদারল্যান্ডসের হেগ শহরে এর কার্যালয় অবস্থিত"
+      },
+      {
+        "relation_id": "r4",
+        "head_text": "নিউইয়র্ক",
+        "head_type": "LOCATION",
+        "relation_type": "located_in",
+        "tail_text": "আমেরিকা",
+        "tail_type": "LOCATION",
+        "page_id": "p108",
+        "chunk_id": "p108_c001",
+        "evidence_span": "আমেরিকার নিউইয়র্ক শহরে"
+      },
+      {
+        "relation_id": "r5",
+        "head_text": "জাতিসংঘ",
+        "head_type": "ORGANIZATION",
+        "relation_type": "located_in",
+        "tail_text": "নিউইয়র্ক",
+        "tail_type": "LOCATION",
+        "page_id": "p108",
+        "chunk_id": "p108_c001",
+        "evidence_span": "আমেরিকার নিউইয়র্ক শহরে জাতিসংঘের সদর দপ্তর অবস্থিত"
+      },
+      {
+        "relation_id": "r6",
+        "head_text": "জাতিসংঘে বাংলাদেশের অন্তর্ভুক্তি",
+        "head_type": "EVENT",
+        "relation_type": "occurred_on",
+        "tail_text": "১৯৭৪ সালের ১৭ সেপ্টেম্বর",
+        "tail_type": "DATE/PERIOD",
+        "page_id": "p108",
+        "chunk_id": "p108_c001",
+        "evidence_span": "বাংলাদেশ ১৯৭৪ সালের ১৭ সেপ্টেম্বর জাতিসংঘের ১৩৬তম সদস্য হিসেবে অন্তর্ভুক্ত হয়।"
+      },
+      {
+        "relation_id": "r1",
+        "head_text": "বাংলাদেশ",
+        "head_type": "PERSON",
+        "relation_type": "member_of",
+        "tail_text": "জাতিসংঘ",
+        "tail_type": "ORGANIZATION",
+        "page_id": "p108",
+        "chunk_id": "p108_c002",
+        "evidence_span": "জাতিসংঘের ১৩৬তম সদস্য বাংলাদেশ"
+      }
+    ],
+    "events": [
+      {
+        "event_id": "ev1",
+        "event_type": "ESTABLISHMENT",
+        "trigger_name": "আত্মপ্রকাশ",
+        "participants": [
+          {
+            "name": "জাতিসংঘ",
+            "entity_type": "ORGANIZATION",
+            "role": "participant"
+          }
+        ],
+        "location": null,
+        "date": "১৯৪৫ সালের ২৪শে অক্টোবর",
+        "causes": [],
+        "consequences": [],
+        "page_id": "p108",
+        "chunk_id": "p108_c001",
+        "evidence_span": "১৯৪৫ সালের ২৪শে অক্টোবর আনুষ্ঠানিকভাবে জাতিসংঘ আত্মপ্রকাশ করে।"
+      },
+      {
+        "event_id": "ev2",
+        "event_type": "MEMBERSHIP",
+        "trigger_name": "অন্তর্ভুক্ত হয়",
+        "participants": [
+          {
+            "name": "বাংলাদেশ",
+            "entity_type": "ORGANIZATION",
+            "role": "participant"
+          },
+          {
+            "name": "জাতিসংঘ",
+            "entity_type": "ORGANIZATION",
+            "role": "participant"
+          }
+        ],
+        "location": null,
+        "date": "১৯৭৪ সালের ১৭ সেপ্টেম্বর",
+        "causes": [],
+        "consequences": [],
+        "page_id": "p108",
+        "chunk_id": "p108_c001",
+        "evidence_span": "বাংলাদেশ ১৯৭৪ সালের ১৭ সেপ্টেম্বর জাতিসংঘের ১৩৬তম সদস্য হিসেবে অন্তর্ভুক্ত হয়।"
+      }
+    ]
+  }
+}

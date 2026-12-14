@@ -1,0 +1,664 @@
+{
+  "page_id": "p015",
+  "source_name": "tesseract_raw",
+  "model_name": "gemini",
+  "split": "test",
+  "chunk_count": 1,
+  "entities": [
+    {
+      "entity_id": "e1",
+      "name": "ভুট্টো",
+      "entity_type": "PERSON",
+      "page_id": "p015",
+      "chunk_id": "p015_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "ভুট্টো-ইয়াহিয়ার ষড়যন্ত্রের ফল"
+    },
+    {
+      "entity_id": "e2",
+      "name": "ইয়াহিয়া খান",
+      "entity_type": "PERSON",
+      "page_id": "p015",
+      "chunk_id": "p015_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "ইয়াহিয়া খান ১লা মার্চ ভুট্টোর ঘোষণাকে অজুহাত দেখিয়ে"
+    },
+    {
+      "entity_id": "e3",
+      "name": "শেখ মুজিবুর রহমান",
+      "entity_type": "PERSON",
+      "page_id": "p015",
+      "chunk_id": "p015_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "শেখ মুজিবুর রহমান"
+    },
+    {
+      "entity_id": "e4",
+      "name": "সর্বদলীয় সংগ্রাম পরিষদ",
+      "entity_type": "ORGANIZATION",
+      "page_id": "p015",
+      "chunk_id": "p015_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "সর্বদলীয় সংগ্রাম পরিষদ"
+    },
+    {
+      "entity_id": "e5",
+      "name": "ঢাকা",
+      "entity_type": "LOCATION",
+      "page_id": "p015",
+      "chunk_id": "p015_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "ঢাকায়"
+    },
+    {
+      "entity_id": "e6",
+      "name": "ঢাকা বিশ্ববিদ্যালয়",
+      "entity_type": "ORGANIZATION",
+      "page_id": "p015",
+      "chunk_id": "p015_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "ঢাকা বিশ্ববিদ্যালয়ে"
+    },
+    {
+      "entity_id": "e7",
+      "name": "আ সম আবদুর রব",
+      "entity_type": "PERSON",
+      "page_id": "p015",
+      "chunk_id": "p015_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "আ সম আবদুর রব"
+    },
+    {
+      "entity_id": "e8",
+      "name": "পল্টন ময়দান",
+      "entity_type": "LOCATION",
+      "page_id": "p015",
+      "chunk_id": "p015_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "পল্টন ময়দানের"
+    },
+    {
+      "entity_id": "e9",
+      "name": "শাজাহান সিরাজ",
+      "entity_type": "PERSON",
+      "page_id": "p015",
+      "chunk_id": "p015_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "ছাত্রনেতা শাজাহান সিরাজ"
+    },
+    {
+      "entity_id": "e10",
+      "name": "রেসকোর্স ময়দান",
+      "entity_type": "LOCATION",
+      "page_id": "p015",
+      "chunk_id": "p015_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "রেসকোর্স ময়দানে"
+    },
+    {
+      "entity_id": "e11",
+      "name": "সোহরাওয়ার্দী উদ্যান",
+      "entity_type": "LOCATION",
+      "page_id": "p015",
+      "chunk_id": "p015_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "বর্তমান সোহরাওয়ার্দী উদ্যান"
+    },
+    {
+      "entity_id": "e12",
+      "name": "ইউনেস্কো",
+      "entity_type": "ORGANIZATION",
+      "page_id": "p015",
+      "chunk_id": "p015_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "ইউনেস্কো"
+    },
+    {
+      "entity_id": "e13",
+      "name": "৭ই মার্চের ভাষণ",
+      "entity_type": "DOCUMENT/TREATY/LAW",
+      "page_id": "p015",
+      "chunk_id": "p015_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "শেখ মুজিবুর রহমানের এতিহাসিক ৭ই মার্চের ভাষণ"
+    },
+    {
+      "entity_id": "e14",
+      "name": "২০১৭",
+      "entity_type": "DATE/PERIOD",
+      "page_id": "p015",
+      "chunk_id": "p015_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "২০১৭ সালে"
+    },
+    {
+      "entity_id": "e15",
+      "name": "১লা মার্চ",
+      "entity_type": "DATE/PERIOD",
+      "page_id": "p015",
+      "chunk_id": "p015_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "১লা মার্চ"
+    },
+    {
+      "entity_id": "e16",
+      "name": "৩রা মার্চ",
+      "entity_type": "DATE/PERIOD",
+      "page_id": "p015",
+      "chunk_id": "p015_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "৩রা মার্চ"
+    },
+    {
+      "entity_id": "e17",
+      "name": "২রা মার্চ",
+      "entity_type": "DATE/PERIOD",
+      "page_id": "p015",
+      "chunk_id": "p015_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "২রা মার্চ"
+    },
+    {
+      "entity_id": "e18",
+      "name": "৭ই মার্চ",
+      "entity_type": "DATE/PERIOD",
+      "page_id": "p015",
+      "chunk_id": "p015_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "৭ই মার্চ"
+    }
+  ],
+  "relations": [
+    {
+      "relation_id": "r1",
+      "head_text": "আ সম আবদুর রব",
+      "head_type": "PERSON",
+      "relation_type": "participated_in",
+      "tail_text": "পতাকা উত্তোলন",
+      "tail_type": "EVENT",
+      "page_id": "p015",
+      "chunk_id": "p015_c001",
+      "evidence_span": "আ সম আবদুর রবের নেতৃত্বে ছাত্রসমাজ স্বাধীন বাংলাদেশের পতাকা উত্তোলন করেন।"
+    },
+    {
+      "relation_id": "r2",
+      "head_text": "ইউনেস্কো",
+      "head_type": "ORGANIZATION",
+      "relation_type": "signed_issued",
+      "tail_text": "৭ই মার্চের ভাষণ",
+      "tail_type": "DOCUMENT/TREATY/LAW",
+      "page_id": "p015",
+      "chunk_id": "p015_c001",
+      "evidence_span": "ইউনেস্কো ২০১৭ সালে শেখ মুজিবুর রহমানের এতিহাসিক ৭ই মার্চের ভাষণকে “ওয়ার্ড ডকুমেন্টারি হেরিটেজ\" ... হিসেবে স্বীকৃতি দিয়েছে।"
+    },
+    {
+      "relation_id": "r3",
+      "head_text": "৭ই মার্চের ভাষণ",
+      "head_type": "DOCUMENT/TREATY/LAW",
+      "relation_type": "occurred_on",
+      "tail_text": "২০১৭",
+      "tail_type": "DATE/PERIOD",
+      "page_id": "p015",
+      "chunk_id": "p015_c001",
+      "evidence_span": "ইউনেস্কো ২০১৭ সালে শেখ মুজিবুর রহমানের এতিহাসিক ৭ই মার্চের ভাষণকে"
+    },
+    {
+      "relation_id": "r4",
+      "head_text": "সোহরাওয়ার্দী উদ্যান",
+      "head_type": "LOCATION",
+      "relation_type": "located_in",
+      "tail_text": "রেসকোর্স ময়দান",
+      "tail_type": "LOCATION",
+      "page_id": "p015",
+      "chunk_id": "p015_c001",
+      "evidence_span": "রেসকোর্স ময়দানে (বর্তমান সোহরাওয়ার্দী উদ্যান)"
+    }
+  ],
+  "events": [
+    {
+      "event_id": "ev1",
+      "event_type": "POLITICAL ACTION",
+      "trigger_name": "অধিবেশন স্থগিত",
+      "participants": [
+        {
+          "name": "ইয়াহিয়া খান",
+          "entity_type": "PERSON",
+          "role": "initiator"
+        }
+      ],
+      "location": "",
+      "date": "৩রা মার্চ",
+      "causes": [],
+      "consequences": [
+        "হরতাল পালিত হয়"
+      ],
+      "page_id": "p015",
+      "chunk_id": "p015_c001",
+      "evidence_span": "ইয়াহিয়া খান ১লা মার্চ ভুট্টোর ঘোষণাকে অজুহাত দেখিয়ে ৩রা মার্চের অধিবেশন অনির্দিষ্টকালের জন্য স্থগিত ঘোষণা করেন।"
+    },
+    {
+      "event_id": "ev2",
+      "event_type": "PROTEST",
+      "trigger_name": "হরতাল",
+      "participants": [
+        {
+          "name": "সর্বদলীয় সংগ্রাম পরিষদ",
+          "entity_type": "ORGANIZATION",
+          "role": "organizer"
+        },
+        {
+          "name": "শেখ মুজিবুর রহমান",
+          "entity_type": "PERSON",
+          "role": "organizer"
+        }
+      ],
+      "location": "ঢাকা",
+      "date": "২রা মার্চ",
+      "causes": [
+        "অধিবেশন স্থগিত"
+      ],
+      "consequences": [],
+      "page_id": "p015",
+      "chunk_id": "p015_c001",
+      "evidence_span": "অধিবেশন ছ্থগিত করার প্রতিবাদে সর্বদলীয় সংগ্রাম পরিষদ ও শেখ মুজিবুর রহমানের আহ্বানে ২রা মার্চ ঢাকায় এবং ৩রা মার্চ সারা দেশে হরতাল পালিত হয়।"
+    },
+    {
+      "event_id": "ev3",
+      "event_type": "SPEECH",
+      "trigger_name": "ভাষণ",
+      "participants": [
+        {
+          "name": "শেখ মুজিবুর রহমান",
+          "entity_type": "PERSON",
+          "role": "speaker"
+        }
+      ],
+      "location": "রেসকোর্স ময়দান",
+      "date": "৭ই মার্চ",
+      "causes": [],
+      "consequences": [],
+      "page_id": "p015",
+      "chunk_id": "p015_c001",
+      "evidence_span": "শেখ মুজিবুর রহমান ৭ই মার্চ রেসকোর্স ময়দানে (বর্তমান সোহরাওয়ার্দী উদ্যান) বিশাল এক জনসভায় এতিহাসিক ভাষণ দেন।"
+    }
+  ],
+  "chunk_metadata": [
+    {
+      "attempts": 1,
+      "latency_sec": 10.056,
+      "status": "SUCCESS",
+      "ungrounded_count": 8,
+      "unsupported_item_rate": 0.32
+    }
+  ],
+  "postprocessed_kg": {
+    "entities": [
+      {
+        "entity_id": "e3",
+        "name": "শেখ মুজিবুর রহমান",
+        "entity_type": "PERSON",
+        "page_id": "p015",
+        "chunk_id": "p015_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "শেখ মুজিবুর রহমান",
+        "aliases": [
+          "শেখ মুজিবুর রহমান"
+        ]
+      },
+      {
+        "entity_id": "e7",
+        "name": "আ সম আবদুর রব",
+        "entity_type": "PERSON",
+        "page_id": "p015",
+        "chunk_id": "p015_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "আ সম আবদুর রব",
+        "aliases": [
+          "আ সম আবদুর রব"
+        ]
+      },
+      {
+        "entity_id": "e9",
+        "name": "শাজাহান সিরাজ",
+        "entity_type": "PERSON",
+        "page_id": "p015",
+        "chunk_id": "p015_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "ছাত্রনেতা শাজাহান সিরাজ",
+        "aliases": [
+          "শাজাহান সিরাজ"
+        ]
+      },
+      {
+        "entity_id": "e2",
+        "name": "ইয়াহিয়া খান",
+        "entity_type": "PERSON",
+        "page_id": "p015",
+        "chunk_id": "p015_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "ইয়াহিয়া খান ১লা মার্চ ভুট্টোর ঘোষণাকে অজুহাত দেখিয়ে",
+        "aliases": [
+          "ইয়াহিয়া খান"
+        ]
+      },
+      {
+        "entity_id": "e1",
+        "name": "ভুট্টো",
+        "entity_type": "PERSON",
+        "page_id": "p015",
+        "chunk_id": "p015_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "ভুট্টো-ইয়াহিয়ার ষড়যন্ত্রের ফল",
+        "aliases": [
+          "ভুট্টো"
+        ]
+      },
+      {
+        "entity_id": "e4",
+        "name": "সর্বদলীয় সংগ্রাম পরিষদ",
+        "entity_type": "ORGANIZATION",
+        "page_id": "p015",
+        "chunk_id": "p015_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "সর্বদলীয় সংগ্রাম পরিষদ",
+        "aliases": [
+          "সর্বদলীয় সংগ্রাম পরিষদ"
+        ]
+      },
+      {
+        "entity_id": "e6",
+        "name": "ঢাকা বিশ্ববিদ্যালয়",
+        "entity_type": "ORGANIZATION",
+        "page_id": "p015",
+        "chunk_id": "p015_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "ঢাকা বিশ্ববিদ্যালয়ে",
+        "aliases": [
+          "ঢাকা বিশ্ববিদ্যালয়"
+        ]
+      },
+      {
+        "entity_id": "e12",
+        "name": "ইউনেস্কো",
+        "entity_type": "ORGANIZATION",
+        "page_id": "p015",
+        "chunk_id": "p015_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "ইউনেস্কো",
+        "aliases": [
+          "ইউনেস্কো"
+        ]
+      },
+      {
+        "entity_id": "e11",
+        "name": "সোহরাওয়ার্দী উদ্যান",
+        "entity_type": "LOCATION",
+        "page_id": "p015",
+        "chunk_id": "p015_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "বর্তমান সোহরাওয়ার্দী উদ্যান",
+        "aliases": [
+          "সোহরাওয়ার্দী উদ্যান"
+        ]
+      },
+      {
+        "entity_id": "e10",
+        "name": "রেসকোর্স ময়দান",
+        "entity_type": "LOCATION",
+        "page_id": "p015",
+        "chunk_id": "p015_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "রেসকোর্স ময়দানে",
+        "aliases": [
+          "রেসকোর্স ময়দান"
+        ]
+      },
+      {
+        "entity_id": "e8",
+        "name": "পল্টন ময়দান",
+        "entity_type": "LOCATION",
+        "page_id": "p015",
+        "chunk_id": "p015_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "পল্টন ময়দানের",
+        "aliases": [
+          "পল্টন ময়দান"
+        ]
+      },
+      {
+        "entity_id": "e5",
+        "name": "ঢাকা",
+        "entity_type": "LOCATION",
+        "page_id": "p015",
+        "chunk_id": "p015_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "ঢাকায়",
+        "aliases": [
+          "ঢাকা"
+        ]
+      },
+      {
+        "entity_id": "e13",
+        "name": "৭ই মার্চের ভাষণ",
+        "entity_type": "DOCUMENT/TREATY/LAW",
+        "page_id": "p015",
+        "chunk_id": "p015_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "শেখ মুজিবুর রহমানের এতিহাসিক ৭ই মার্চের ভাষণ",
+        "aliases": [
+          "৭ই মার্চের ভাষণ"
+        ]
+      },
+      {
+        "entity_id": "e15",
+        "name": "১লা মার্চ",
+        "entity_type": "DATE/PERIOD",
+        "page_id": "p015",
+        "chunk_id": "p015_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "১লা মার্চ",
+        "aliases": [
+          "১লা মার্চ"
+        ]
+      },
+      {
+        "entity_id": "e16",
+        "name": "৩রা মার্চ",
+        "entity_type": "DATE/PERIOD",
+        "page_id": "p015",
+        "chunk_id": "p015_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "৩রা মার্চ",
+        "aliases": [
+          "৩রা মার্চ"
+        ]
+      },
+      {
+        "entity_id": "e17",
+        "name": "২রা মার্চ",
+        "entity_type": "DATE/PERIOD",
+        "page_id": "p015",
+        "chunk_id": "p015_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "২রা মার্চ",
+        "aliases": [
+          "২রা মার্চ"
+        ]
+      },
+      {
+        "entity_id": "e18",
+        "name": "৭ই মার্চ",
+        "entity_type": "DATE/PERIOD",
+        "page_id": "p015",
+        "chunk_id": "p015_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "৭ই মার্চ",
+        "aliases": [
+          "৭ই মার্চ"
+        ]
+      },
+      {
+        "entity_id": "e14",
+        "name": "২০১৭",
+        "entity_type": "DATE/PERIOD",
+        "page_id": "p015",
+        "chunk_id": "p015_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "২০১৭ সালে",
+        "aliases": [
+          "২০১৭"
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "relation_id": "r1",
+        "head_text": "আ সম আবদুর রব",
+        "head_type": "PERSON",
+        "relation_type": "participated_in",
+        "tail_text": "পতাকা উত্তোলন",
+        "tail_type": "EVENT",
+        "page_id": "p015",
+        "chunk_id": "p015_c001",
+        "evidence_span": "আ সম আবদুর রবের নেতৃত্বে ছাত্রসমাজ স্বাধীন বাংলাদেশের পতাকা উত্তোলন করেন।"
+      },
+      {
+        "relation_id": "r2",
+        "head_text": "ইউনেস্কো",
+        "head_type": "ORGANIZATION",
+        "relation_type": "signed_issued",
+        "tail_text": "৭ই মার্চের ভাষণ",
+        "tail_type": "DOCUMENT/TREATY/LAW",
+        "page_id": "p015",
+        "chunk_id": "p015_c001",
+        "evidence_span": "ইউনেস্কো ২০১৭ সালে শেখ মুজিবুর রহমানের এতিহাসিক ৭ই মার্চের ভাষণকে “ওয়ার্ড ডকুমেন্টারি হেরিটেজ\" ... হিসেবে স্বীকৃতি দিয়েছে।"
+      },
+      {
+        "relation_id": "r3",
+        "head_text": "৭ই মার্চের ভাষণ",
+        "head_type": "DOCUMENT/TREATY/LAW",
+        "relation_type": "occurred_on",
+        "tail_text": "২০১৭",
+        "tail_type": "DATE/PERIOD",
+        "page_id": "p015",
+        "chunk_id": "p015_c001",
+        "evidence_span": "ইউনেস্কো ২০১৭ সালে শেখ মুজিবুর রহমানের এতিহাসিক ৭ই মার্চের ভাষণকে"
+      },
+      {
+        "relation_id": "r4",
+        "head_text": "সোহরাওয়ার্দী উদ্যান",
+        "head_type": "LOCATION",
+        "relation_type": "located_in",
+        "tail_text": "রেসকোর্স ময়দান",
+        "tail_type": "LOCATION",
+        "page_id": "p015",
+        "chunk_id": "p015_c001",
+        "evidence_span": "রেসকোর্স ময়দানে (বর্তমান সোহরাওয়ার্দী উদ্যান)"
+      }
+    ],
+    "events": [
+      {
+        "event_id": "ev1",
+        "event_type": "POLITICAL ACTION",
+        "trigger_name": "অধিবেশন স্থগিত",
+        "participants": [
+          {
+            "name": "ইয়াহিয়া খান",
+            "entity_type": "PERSON",
+            "role": "initiator"
+          }
+        ],
+        "location": "",
+        "date": "৩রা মার্চ",
+        "causes": [],
+        "consequences": [
+          "হরতাল পালিত হয়"
+        ],
+        "page_id": "p015",
+        "chunk_id": "p015_c001",
+        "evidence_span": "ইয়াহিয়া খান ১লা মার্চ ভুট্টোর ঘোষণাকে অজুহাত দেখিয়ে ৩রা মার্চের অধিবেশন অনির্দিষ্টকালের জন্য স্থগিত ঘোষণা করেন।"
+      },
+      {
+        "event_id": "ev2",
+        "event_type": "PROTEST",
+        "trigger_name": "হরতাল",
+        "participants": [
+          {
+            "name": "সর্বদলীয় সংগ্রাম পরিষদ",
+            "entity_type": "ORGANIZATION",
+            "role": "organizer"
+          },
+          {
+            "name": "শেখ মুজিবুর রহমান",
+            "entity_type": "PERSON",
+            "role": "organizer"
+          }
+        ],
+        "location": "ঢাকা",
+        "date": "২রা মার্চ",
+        "causes": [
+          "অধিবেশন স্থগিত"
+        ],
+        "consequences": [],
+        "page_id": "p015",
+        "chunk_id": "p015_c001",
+        "evidence_span": "অধিবেশন ছ্থগিত করার প্রতিবাদে সর্বদলীয় সংগ্রাম পরিষদ ও শেখ মুজিবুর রহমানের আহ্বানে ২রা মার্চ ঢাকায় এবং ৩রা মার্চ সারা দেশে হরতাল পালিত হয়।"
+      },
+      {
+        "event_id": "ev3",
+        "event_type": "SPEECH",
+        "trigger_name": "ভাষণ",
+        "participants": [
+          {
+            "name": "শেখ মুজিবুর রহমান",
+            "entity_type": "PERSON",
+            "role": "speaker"
+          }
+        ],
+        "location": "রেসকোর্স ময়দান",
+        "date": "৭ই মার্চ",
+        "causes": [],
+        "consequences": [],
+        "page_id": "p015",
+        "chunk_id": "p015_c001",
+        "evidence_span": "শেখ মুজিবুর রহমান ৭ই মার্চ রেসকোর্স ময়দানে (বর্তমান সোহরাওয়ার্দী উদ্যান) বিশাল এক জনসভায় এতিহাসিক ভাষণ দেন।"
+      }
+    ]
+  }
+}

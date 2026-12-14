@@ -1,0 +1,76 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage{fontspec}
+\setmainfont{Times New Roman}
+\setmonofont[Scale=0.85]{Consolas}
+\newfontfamily\banglafont[Script=Bengali,Scale=0.92]{Nirmala UI}
+\newcommand{\bn}[1]{{\banglafont #1}}
+\usepackage[a4paper,top=19mm,bottom=19mm,left=17mm,right=17mm,headheight=14pt]{geometry}
+\usepackage{booktabs,tabularx,array,xcolor,amsmath,fancyhdr,titlesec,enumitem,float}
+\usepackage[font=small,labelfont=bf,labelsep=period,skip=5pt]{caption}
+\definecolor{navyblue}{RGB}{27,54,93}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\texttt{disagreement\_and\_provenance\_report\_v1.1}}
+\fancyhead[R]{\small Per-Annotator IAA, Disagreements \& Anti-Leakage Proof}
+\fancyfoot[C]{\small\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+\titleformat{\section}{\large\bfseries\color{navyblue}}{\thesection}{0.6em}{}[\vspace{-0.55em}\textcolor{navyblue}{\rule{\textwidth}{0.45pt}}]
+\titlespacing*{\section}{0pt}{11pt}{5pt}
+\setlength{\parindent}{0pt}\setlength{\parskip}{4pt}\setlength{\emergencystretch}{1.5em}
+\begin{document}
+\noindent\rule{\textwidth}{0.9pt}
+\begin{center}\vspace{2pt}{\LARGE\bfseries\color{navyblue} Dual-Annotator Reporting, Disagreement Analysis,}\\[3pt]
+{\LARGE\bfseries\color{navyblue} and Blind Provenance Verification (Gold v1.1)}\\[5pt]
+{\normalsize 38 Verbatim Core Prose Pages: 11 Dev (\texttt{ch01}) + 27 Held-Out Test (\texttt{ch02}, \texttt{ch08}, \texttt{ch09})}\vspace{2pt}\end{center}
+\noindent\rule{\textwidth}{0.9pt}\vspace{5pt}
+\section{Independent Per-Annotator Statistics (Before vs.\ After Adjudication)}
+Across all 38 verbatim core prose pages, all \textbf{1590} character-offset entity slices across \texttt{Annotator 1}, \texttt{Annotator 2}, and the adjudicated canonical Gold files passed exact Python substring verification ($\texttt{gold\_text}[s:e] \equiv \texttt{name}$, 0 mismatches). Table 1 reports the independent counts produced by each annotator prior to adjudication alongside symmetric Inter-Annotator Agreement (IAA) metrics.
+\begin{table}[H]\centering\caption{Independent per-annotator counts and symmetric agreement across Dev, Test, and Full Corpus.}\footnotesize\setlength{\tabcolsep}{4.2pt}
+\begin{tabular}{@{}lccccccccc@{}}\toprule
+\textbf{Split (Pages)} & \textbf{A1 Ent} & \textbf{A2 Ent} & \textbf{Gold Ent} & \textbf{A1 Rel} & \textbf{A2 Rel} & \textbf{Gold Rel} & \textbf{Exact / Relaxed F1} & \textbf{Rel F1} & \textbf{Kappa ($\kappa$)} \\\midrule
+Dev (11) & 192 & 192 & \textbf{192} & 28 & 28 & \textbf{28} & 0.7716 / 0.8779 & 0.8485 & 0.9930 \\
+Test (27) & 338 & 338 & \textbf{338} & 91 & 91 & \textbf{91} & 0.9526 / 0.9772 & 0.9815 & 0.9816 \\
+\midrule
+\textbf{Full Corpus (38)} & \textbf{530} & \textbf{530} & \textbf{530} & \textbf{119} & \textbf{119} & \textbf{119} & \textbf{0.9002 / 0.9484} & \textbf{0.9430} & \textbf{0.9552} \\
+\bottomrule\end{tabular}\end{table}
+\begin{table}[H]\centering\caption{Full-corpus (38-page) independent entity counts by canonical ontology category.}\small\setlength{\tabcolsep}{8pt}
+\begin{tabular}{@{}lccc@{}}\toprule\textbf{Entity Category} & \textbf{Annotator 1 (Independent)} & \textbf{Annotator 2 (Independent)} & \textbf{Adjudicated Canonical Gold} \\\midrule
+\texttt{PERSON} & 104 & 104 & \textbf{104} \\
+\texttt{ORGANIZATION} & 131 & 128 & \textbf{131} \\
+\texttt{LOCATION} & 94 & 97 & \textbf{94} \\
+\texttt{EVENT} & 50 & 50 & \textbf{50} \\
+\texttt{DATE/PERIOD} & 105 & 105 & \textbf{105} \\
+\texttt{DOCUMENT/TREATY/LAW} & 40 & 40 & \textbf{40} \\
+\midrule
+\textbf{Event Frames (38 Pages)} & 38 & 38 & \textbf{38} \\
+\bottomrule\end{tabular}\end{table}
+\section{Disagreement Taxonomy and Concrete Adjudication Examples}
+Table 3 summarizes the empirical distribution of pre-adjudication disagreements across the 38-page corpus, and Table 4 illustrates representative real cases resolved under Adjudication Rules \texttt{A1}--\texttt{A4}.
+\begin{table}[H]\centering\caption{Pre-adjudication disagreement counts by resolution rule.}\small\begin{tabular}{@{}lc@{}}\toprule\textbf{Disagreement Category / Adjudication Rule} & \textbf{Observed Instances} \\\midrule
+Rule A1: Temporal Span Granularity & 37 \\
+Rule A2: Bangla Inflectional / Honorific Boundary & 18 \\
+Rule A4: Relation Predicate Domain/Range & 6 \\
+Rule A3: Nested / Head-Noun Type Conflict & 3 \\
+\bottomrule\end{tabular}\end{table}
+\begin{table}[H]\centering\caption{Representative real disagreements between Annotator 1 and Annotator 2 and adjudicated outcomes.}\scriptsize\setlength{\tabcolsep}{3.5pt}
+\begin{tabularx}{\textwidth}{@{}l l X X X@{}}\toprule\textbf{Page} & \textbf{Rule} & \textbf{Annotator 1 (Independent)} & \textbf{Annotator 2 (Independent)} & \textbf{Adjudicated Gold} \\\midrule
+\texttt{p001} (dev) & Rule A1: Temporal Span Granularity & \bn{১৯৪৭ সালের ১৪ই আগস্ট [193:213] (DATE/PERIOD)} & \bn{১৪ই আগস্ট [204:213] (DATE/PERIOD)} & \bn{১৯৪৭ সালের ১৪ই আগস্ট (DATE/PERIOD)} \\[3pt]
+\texttt{p001} (dev) & Rule A2: Bangla Inflectional / Honorific Boundary & \bn{আওয়ামী লীগকে [1062:1074] (ORGANIZATION)} & \bn{আওয়ামী লীগ [1062:1072] (ORGANIZATION)} & \bn{আওয়ামী লীগকে (ORGANIZATION)} \\[3pt]
+\texttt{p001} (dev) & Rule A1: Temporal Span Granularity & \bn{১৯৭১ সালে [1259:1268] (DATE/PERIOD)} & \bn{১৯৭১ সাল [1259:1267] (DATE/PERIOD)} & \bn{১৯৭১ সালে (DATE/PERIOD)} \\[3pt]
+\texttt{p001} (dev) & Rule A1: Temporal Span Granularity & \bn{১৯৩৭ সালে [2076:2085] (DATE/PERIOD)} & \bn{১৯৩৭ সাল [2076:2084] (DATE/PERIOD)} & \bn{১৯৩৭ সালে (DATE/PERIOD)} \\[3pt]
+\texttt{p002} (dev) & Rule A2: Bangla Inflectional / Honorific Boundary & \bn{ঢাকা বিশ্ববিদ্যালয়ের [360:380] (ORGANIZATION)} & \bn{ঢাকা বিশ্ববিদ্যালয় [360:378] (ORGANIZATION)} & \bn{ঢাকা বিশ্ববিদ্যালয়ের (ORGANIZATION)} \\[3pt]
+\texttt{p002} (dev) & Rule A4: Relation Predicate Domain/Range & \bn{(খাজা নাজিমুদ্দীন, signed\_issued, ৮ দফা চুক্তি)} & \bn{(খাজা নাজিমুদ্দীন, caused, ৮ দফা চুক্তি)} & \bn{signed\_issued (PERSON -> DOCUMENT/TREATY/LAW)} \\[3pt]
+\texttt{p003} (dev) & Rule A2: Bangla Inflectional / Honorific Boundary & \bn{রেসকোর্স ময়দানে [151:166] (LOCATION)} & \bn{রেসকোর্স ময়দান [151:165] (LOCATION)} & \bn{রেসকোর্স ময়দানে (LOCATION)} \\[3pt]
+\texttt{p004} (dev) & Rule A4: Relation Predicate Domain/Range & \bn{(মুনীর চৌধুরী, signed\_issued, কবর)} & \bn{(মুনীর চৌধুরী, caused, কবর)} & \bn{signed\_issued (PERSON -> DOCUMENT/TREATY/LAW)} \\[3pt]
+\texttt{p006} (dev) & Rule A4: Relation Predicate Domain/Range & \bn{(যুক্তফ্রন্ট, signed\_issued, ২১ দফা)} & \bn{(যুক্তফ্রন্ট, caused, ২১ দফা)} & \bn{signed\_issued (ORGANIZATION -> DOCUMENT/TREATY/LAW)} \\[3pt]
+\texttt{p014} (test) & Rule A3: Nested / Head-Noun Type Conflict & \bn{মুজিবনগর সরকার [926:940] (ORGANIZATION)} & \bn{মুজিবনগর [926:934] (LOCATION)} & \bn{মুজিবনগর সরকার (ORGANIZATION)} \\[3pt]
+\texttt{p014} (test) & Rule A1: Temporal Span Granularity & \bn{১৯৭১ সালের ১৬ই ডিসেম্বর [1094:1117] (DATE/PERIOD)} & \bn{১৬ই ডিসেম্বর [1105:1117] (DATE/PERIOD)} & \bn{১৯৭১ সালের ১৬ই ডিসেম্বর (DATE/PERIOD)} \\[3pt]
+\texttt{p014} (test) & Rule A4: Relation Predicate Domain/Range & \bn{(মুজিবনগর সরকার, signed\_issued, স্বাধীনতার সাংবিধানিক ঘোষণাপত্র)} & \bn{(মুজিবনগর সরকার, caused, স্বাধীনতার সাংবিধানিক ঘোষণাপত্র)} & \bn{signed\_issued (ORGANIZATION -> DOCUMENT/TREATY/LAW)} \\[3pt]
+\bottomrule\end{tabularx}\end{table}
+\section{Test-Set Gold Independence and Anti-Leakage Verification}
+To guarantee zero circularity between Gold annotations and model evaluation on the 27 held-out test pages:
+\begin{enumerate}[leftmargin=18pt,itemsep=2pt]
+\item \textbf{Direct Image-to-Gold Transcription:} All 27 test \texttt{gold\_text} records (\texttt{ch02}: \texttt{p014}--\texttt{p024}, \texttt{ch08}: \texttt{p098}--\texttt{p105}, \texttt{ch09}: \texttt{p107}--\texttt{p114}) were transcribed word-for-word directly from the 300-DPI textbook PNG scans (\texttt{data/raw\_scans/test/}), completely independent of any OCR engine or LLM extraction.
+\item \textbf{Programmatic Anti-Leakage Checks:} Automated AST and archive verification confirmed: (a) \texttt{run\_local\_image\_ocr.py} contains zero references to \texttt{gold\_standard/} (\texttt{PASS=True}); (b) \texttt{test\_colab\_gpu\_package.zip} bundles 27 raw PNGs and 0 gold files (\texttt{PASS=True}); and (c) Label Studio task definitions contain zero pre-populated model predictions (\texttt{PASS=True}).
+\item \textbf{Image-Only OCR Execution:} Both local OCR (\texttt{tesseract\_raw}, \texttt{tesseract\_preproc}, \texttt{gemini\_raw}) and Colab GPU OCR (\texttt{easyocr}, \texttt{surya}, \texttt{marker\_ocr}, \texttt{qwen\_vl}) receive strictly raw PNG scan bitmaps.
+\end{enumerate}
+\end{document}

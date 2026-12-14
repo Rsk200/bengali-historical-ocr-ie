@@ -1,0 +1,865 @@
+{
+  "page_id": "p111",
+  "source_name": "gemini_raw",
+  "model_name": "gemini",
+  "split": "test",
+  "chunk_count": 2,
+  "entities": [
+    {
+      "entity_id": "e1",
+      "name": "সিডও সনদ",
+      "entity_type": "DOCUMENT/TREATY/LAW",
+      "page_id": "p111",
+      "chunk_id": "p111_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "সিডও সনদ"
+    },
+    {
+      "entity_id": "e2",
+      "name": "১৯৯৯ সালের ১৭ই নভেম্বর",
+      "entity_type": "DATE/PERIOD",
+      "page_id": "p111",
+      "chunk_id": "p111_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "১৯৯৯ সালের ১৭ই নভেম্বর"
+    },
+    {
+      "entity_id": "e3",
+      "name": "জাতিসংঘের সাধারণ পরিষদ",
+      "entity_type": "ORGANIZATION",
+      "page_id": "p111",
+      "chunk_id": "p111_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "জাতিসংঘের সাধারণ পরিষদে"
+    },
+    {
+      "entity_id": "e4",
+      "name": "২৫শে নভেম্বর",
+      "entity_type": "DATE/PERIOD",
+      "page_id": "p111",
+      "chunk_id": "p111_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "২৫শে নভেম্বরকে"
+    },
+    {
+      "entity_id": "e5",
+      "name": "আন্তর্জাতিক নারী নির্যাতন প্রতিরোধ দিবস",
+      "entity_type": "EVENT",
+      "page_id": "p111",
+      "chunk_id": "p111_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "‘আন্তর্জাতিক নারী নির্যাতন প্রতিরোধ দিবস’"
+    },
+    {
+      "entity_id": "e6",
+      "name": "২৫শে নভেম্বর থেকে ১০ই ডিসেম্বর",
+      "entity_type": "DATE/PERIOD",
+      "page_id": "p111",
+      "chunk_id": "p111_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "২৫শে নভেম্বর থেকে ১০ই ডিসেম্বর"
+    },
+    {
+      "entity_id": "e7",
+      "name": "নারী নির্যাতন প্রতিরোধ পক্ষ",
+      "entity_type": "EVENT",
+      "page_id": "p111",
+      "chunk_id": "p111_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "নারী নির্যাতন প্রতিরোধ পক্ষ"
+    },
+    {
+      "entity_id": "e8",
+      "name": "৮ই মার্চ",
+      "entity_type": "DATE/PERIOD",
+      "page_id": "p111",
+      "chunk_id": "p111_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "৮ই মার্চকে"
+    },
+    {
+      "entity_id": "e9",
+      "name": "বিশ্ব নারী দিবস",
+      "entity_type": "EVENT",
+      "page_id": "p111",
+      "chunk_id": "p111_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "বিশ্ব নারী দিবস"
+    },
+    {
+      "entity_id": "জাতিসংঘ",
+      "name": "জাতিসংঘ",
+      "entity_type": "ORGANIZATION",
+      "page_id": "p111",
+      "chunk_id": "p111_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "জাতিসংঘ"
+    },
+    {
+      "entity_id": "e10",
+      "name": "বাংলাদেশ",
+      "entity_type": "LOCATION",
+      "page_id": "p111",
+      "chunk_id": "p111_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "বাংলাদেশ"
+    },
+    {
+      "entity_id": "e11",
+      "name": "১৯৮৮ সাল থেকে শুরু করে ২০২৫ সাল",
+      "entity_type": "DATE/PERIOD",
+      "page_id": "p111",
+      "chunk_id": "p111_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "১৯৮৮ সাল থেকে শুরু করে ২০২৫ সাল পর্যন্ত"
+    },
+    {
+      "entity_id": "e12",
+      "name": "সেন্ট্রাল আফ্রিকান রিপাবলিক",
+      "entity_type": "LOCATION",
+      "page_id": "p111",
+      "chunk_id": "p111_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "সেন্ট্রাল আফ্রিকান রিপাবলিক"
+    },
+    {
+      "entity_id": "e13",
+      "name": "মালি",
+      "entity_type": "LOCATION",
+      "page_id": "p111",
+      "chunk_id": "p111_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "মালি"
+    },
+    {
+      "entity_id": "e14",
+      "name": "দক্ষিণ সুদান",
+      "entity_type": "LOCATION",
+      "page_id": "p111",
+      "chunk_id": "p111_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "দক্ষিণ সুদান"
+    },
+    {
+      "entity_id": "e15",
+      "name": "লেবানন",
+      "entity_type": "LOCATION",
+      "page_id": "p111",
+      "chunk_id": "p111_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "লেবানন"
+    },
+    {
+      "entity_id": "e16",
+      "name": "ডি আর কঙ্গো",
+      "entity_type": "LOCATION",
+      "page_id": "p111",
+      "chunk_id": "p111_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "ডি আর কঙ্গো"
+    },
+    {
+      "entity_id": "e17",
+      "name": "ওয়েস্টার্ন সাহারা",
+      "entity_type": "LOCATION",
+      "page_id": "p111",
+      "chunk_id": "p111_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "ওয়েস্টার্ন সাহারা"
+    },
+    {
+      "entity_id": "e18",
+      "name": "আবেই (সুদান)",
+      "entity_type": "LOCATION",
+      "page_id": "p111",
+      "chunk_id": "p111_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "আবেই (সুদান)"
+    },
+    {
+      "entity_id": "e19",
+      "name": "আফ্রিকা",
+      "entity_type": "LOCATION",
+      "page_id": "p111",
+      "chunk_id": "p111_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "আফ্রিকার"
+    },
+    {
+      "entity_id": "e20",
+      "name": "সিয়েরা লিওন",
+      "entity_type": "LOCATION",
+      "page_id": "p111",
+      "chunk_id": "p111_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "সিয়েরা লিওনে"
+    },
+    {
+      "entity_id": "e21",
+      "name": "আইভরিকোস্ট",
+      "entity_type": "LOCATION",
+      "page_id": "p111",
+      "chunk_id": "p111_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "আইভরিকোস্টে"
+    },
+    {
+      "entity_id": "e1",
+      "name": "বাংলাদেশ সেনাবাহিনী",
+      "entity_type": "ORGANIZATION",
+      "page_id": "p111",
+      "chunk_id": "p111_c002",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "বাংলাদেশ সেনাবাহিনী"
+    },
+    {
+      "entity_id": "e2",
+      "name": "পুলিশ বাহিনী",
+      "entity_type": "ORGANIZATION",
+      "page_id": "p111",
+      "chunk_id": "p111_c002",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "পুলিশ বাহিনী"
+    },
+    {
+      "entity_id": "e3",
+      "name": "মহিলা পুলিশ",
+      "entity_type": "ORGANIZATION",
+      "page_id": "p111",
+      "chunk_id": "p111_c002",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "মহিলা পুলিশ"
+    },
+    {
+      "entity_id": "e4",
+      "name": "জাতিসংঘ",
+      "entity_type": "ORGANIZATION",
+      "page_id": "p111",
+      "chunk_id": "p111_c002",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "জাতিসংঘে"
+    },
+    {
+      "entity_id": "e5",
+      "name": "বাংলাদেশ",
+      "entity_type": "LOCATION",
+      "page_id": "p111",
+      "chunk_id": "p111_c002",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "বাংলাদেশ"
+    },
+    {
+      "entity_id": "e6",
+      "name": "২০২৩",
+      "entity_type": "DATE/PERIOD",
+      "page_id": "p111",
+      "chunk_id": "p111_c002",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "২০২৩"
+    }
+  ],
+  "relations": [
+    {
+      "relation_id": "r1",
+      "head_text": "আন্তর্জাতিক নারী নির্যাতন প্রতিরোধ দিবস",
+      "head_type": "EVENT",
+      "relation_type": "occurred_on",
+      "tail_text": "১৯৯৯ সালের ১৭ই নভেম্বর",
+      "tail_type": "DATE/PERIOD",
+      "page_id": "p111",
+      "chunk_id": "p111_c001",
+      "evidence_span": "১৯৯৯ সালের ১৭ই নভেম্বর জাতিসংঘের সাধারণ পরিষদে ২৫শে নভেম্বরকে ‘আন্তর্জাতিক নারী নির্যাতন প্রতিরোধ দিবস’ হিসেবে পালনের ঘোষণা দেওয়া হয়।"
+    },
+    {
+      "relation_id": "r2",
+      "head_text": "নারী নির্যাতন প্রতিরোধ পক্ষ",
+      "head_type": "EVENT",
+      "relation_type": "occurred_on",
+      "tail_text": "২৫শে নভেম্বর থেকে ১০ই ডিসেম্বর",
+      "tail_type": "DATE/PERIOD",
+      "page_id": "p111",
+      "chunk_id": "p111_c001",
+      "evidence_span": "২৫শে নভেম্বর থেকে ১০ই ডিসেম্বর বিশ্বব্যাপী পালিত হয় নারী নির্যাতন প্রতিরোধ পক্ষ।"
+    },
+    {
+      "relation_id": "r1",
+      "head_text": "বাংলাদেশ সেনাবাহিনী",
+      "head_type": "ORGANIZATION",
+      "relation_type": "participated_in",
+      "tail_text": "শান্তিমিশনে",
+      "tail_type": "EVENT",
+      "page_id": "p111",
+      "chunk_id": "p111_c002",
+      "evidence_span": "শান্তিমিশনে শুধু বাংলাদেশ সেনাবাহিনী নয়"
+    },
+    {
+      "relation_id": "r2",
+      "head_text": "পুলিশ বাহিনী",
+      "head_type": "ORGANIZATION",
+      "relation_type": "participated_in",
+      "tail_text": "শান্তিমিশনে",
+      "tail_type": "EVENT",
+      "page_id": "p111",
+      "chunk_id": "p111_c002",
+      "evidence_span": "শান্তিমিশনে শুধু বাংলাদেশ সেনাবাহিনী নয়, পাশাপাশি পুলিশ বাহিনী ও মহিলা পুলিশও নিয়োজিত আছেন।"
+    },
+    {
+      "relation_id": "r3",
+      "head_text": "মহিলা পুলিশ",
+      "head_type": "ORGANIZATION",
+      "relation_type": "participated_in",
+      "tail_text": "শান্তিমিশনে",
+      "tail_type": "EVENT",
+      "page_id": "p111",
+      "chunk_id": "p111_c002",
+      "evidence_span": "শান্তিমিশনে শুধু বাংলাদেশ সেনাবাহিনী নয়, পাশাপাশি পুলিশ বাহিনী ও মহিলা পুলিশও নিয়োজিত আছেন।"
+    }
+  ],
+  "events": [
+    {
+      "event_id": "ev1",
+      "event_type": "DECLARATION",
+      "trigger_name": "ঘোষণা",
+      "participants": [
+        {
+          "name": "জাতিসংঘের সাধারণ পরিষদ",
+          "entity_type": "ORGANIZATION",
+          "role": "declarer"
+        }
+      ],
+      "location": "জাতিসংঘের সাধারণ পরিষদ",
+      "date": "১৯৯৯ সালের ১৭ই নভেম্বর",
+      "causes": [],
+      "consequences": [
+        "আন্তর্জাতিক নারী নির্যাতন প্রতিরোধ দিবস"
+      ],
+      "page_id": "p111",
+      "chunk_id": "p111_c001",
+      "evidence_span": "১৯৯৯ সালের ১৭ই নভেম্বর জাতিসংঘের সাধারণ পরিষদে ২৫শে নভেম্বরকে ‘আন্তর্জাতিক নারী নির্যাতন প্রতিরোধ দিবস’ হিসেবে পালনের ঘোষণা দেওয়া হয়।"
+    },
+    {
+      "event_id": "ev1",
+      "event_type": "MISSION",
+      "trigger_name": "শান্তিমিশনে",
+      "participants": [
+        {
+          "name": "বাংলাদেশ সেনাবাহিনী",
+          "entity_type": "ORGANIZATION",
+          "role": "participant"
+        },
+        {
+          "name": "পুলিশ বাহিনী",
+          "entity_type": "ORGANIZATION",
+          "role": "participant"
+        },
+        {
+          "name": "মহিলা পুলিশ",
+          "entity_type": "ORGANIZATION",
+          "role": "participant"
+        }
+      ],
+      "location": "জাতিসংঘ",
+      "date": "",
+      "causes": [],
+      "consequences": [],
+      "page_id": "p111",
+      "chunk_id": "p111_c002",
+      "evidence_span": "শান্তিমিশনে শুধু বাংলাদেশ সেনাবাহিনী নয়, পাশাপাশি পুলিশ বাহিনী ও মহিলা পুলিশও নিয়োজিত আছেন।"
+    }
+  ],
+  "chunk_metadata": [
+    {
+      "attempts": 1,
+      "latency_sec": 11.128,
+      "status": "SUCCESS",
+      "ungrounded_count": 0,
+      "unsupported_item_rate": 0.0
+    },
+    {
+      "attempts": 1,
+      "latency_sec": 6.48,
+      "status": "SUCCESS",
+      "ungrounded_count": 0,
+      "unsupported_item_rate": 0.0
+    }
+  ],
+  "postprocessed_kg": {
+    "entities": [
+      {
+        "entity_id": "e1",
+        "name": "সিডও সনদ",
+        "entity_type": "DOCUMENT/TREATY/LAW",
+        "page_id": "p111",
+        "chunk_id": "p111_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "সিডও সনদ",
+        "aliases": [
+          "সিডও সনদ"
+        ]
+      },
+      {
+        "entity_id": "e11",
+        "name": "১৯৮৮ সাল থেকে শুরু করে ২০২৫ সাল",
+        "entity_type": "DATE/PERIOD",
+        "page_id": "p111",
+        "chunk_id": "p111_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "১৯৮৮ সাল থেকে শুরু করে ২০২৫ সাল পর্যন্ত",
+        "aliases": [
+          "১৯৮৮ সাল থেকে শুরু করে ২০২৫ সাল"
+        ]
+      },
+      {
+        "entity_id": "e8",
+        "name": "৮ই মার্চ",
+        "entity_type": "DATE/PERIOD",
+        "page_id": "p111",
+        "chunk_id": "p111_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "৮ই মার্চকে",
+        "aliases": [
+          "৮ই মার্চ"
+        ]
+      },
+      {
+        "entity_id": "e6",
+        "name": "২০২৩",
+        "entity_type": "DATE/PERIOD",
+        "page_id": "p111",
+        "chunk_id": "p111_c002",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "২০২৩",
+        "aliases": [
+          "২০২৩"
+        ]
+      },
+      {
+        "entity_id": "e6",
+        "name": "২৫শে নভেম্বর থেকে ১০ই ডিসেম্বর",
+        "entity_type": "DATE/PERIOD",
+        "page_id": "p111",
+        "chunk_id": "p111_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "২৫শে নভেম্বর থেকে ১০ই ডিসেম্বর",
+        "aliases": [
+          "২৫শে নভেম্বর থেকে ১০ই ডিসেম্বর"
+        ]
+      },
+      {
+        "entity_id": "e2",
+        "name": "১৯৯৯ সালের ১৭ই নভেম্বর",
+        "entity_type": "DATE/PERIOD",
+        "page_id": "p111",
+        "chunk_id": "p111_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "১৯৯৯ সালের ১৭ই নভেম্বর",
+        "aliases": [
+          "১৯৯৯ সালের ১৭ই নভেম্বর"
+        ]
+      },
+      {
+        "entity_id": "e4",
+        "name": "২৫শে নভেম্বর",
+        "entity_type": "DATE/PERIOD",
+        "page_id": "p111",
+        "chunk_id": "p111_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "২৫শে নভেম্বরকে",
+        "aliases": [
+          "২৫শে নভেম্বর"
+        ]
+      },
+      {
+        "entity_id": "e3",
+        "name": "জাতিসংঘের সাধারণ পরিষদ",
+        "entity_type": "ORGANIZATION",
+        "page_id": "p111",
+        "chunk_id": "p111_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "জাতিসংঘের সাধারণ পরিষদে",
+        "aliases": [
+          "জাতিসংঘের সাধারণ পরিষদ"
+        ]
+      },
+      {
+        "entity_id": "e1",
+        "name": "বাংলাদেশ সেনাবাহিনী",
+        "entity_type": "ORGANIZATION",
+        "page_id": "p111",
+        "chunk_id": "p111_c002",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "বাংলাদেশ সেনাবাহিনী",
+        "aliases": [
+          "বাংলাদেশ সেনাবাহিনী"
+        ]
+      },
+      {
+        "entity_id": "e2",
+        "name": "পুলিশ বাহিনী",
+        "entity_type": "ORGANIZATION",
+        "page_id": "p111",
+        "chunk_id": "p111_c002",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "পুলিশ বাহিনী",
+        "aliases": [
+          "পুলিশ বাহিনী"
+        ]
+      },
+      {
+        "entity_id": "e3",
+        "name": "মহিলা পুলিশ",
+        "entity_type": "ORGANIZATION",
+        "page_id": "p111",
+        "chunk_id": "p111_c002",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "মহিলা পুলিশ",
+        "aliases": [
+          "মহিলা পুলিশ"
+        ]
+      },
+      {
+        "entity_id": "জাতিসংঘ",
+        "name": "জাতিসংঘ",
+        "entity_type": "ORGANIZATION",
+        "page_id": "p111",
+        "chunk_id": "p111_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "জাতিসংঘ",
+        "aliases": [
+          "জাতিসংঘ"
+        ]
+      },
+      {
+        "entity_id": "e5",
+        "name": "আন্তর্জাতিক নারী নির্যাতন প্রতিরোধ দিবস",
+        "entity_type": "EVENT",
+        "page_id": "p111",
+        "chunk_id": "p111_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "‘আন্তর্জাতিক নারী নির্যাতন প্রতিরোধ দিবস’",
+        "aliases": [
+          "আন্তর্জাতিক নারী নির্যাতন প্রতিরোধ দিবস"
+        ]
+      },
+      {
+        "entity_id": "e7",
+        "name": "নারী নির্যাতন প্রতিরোধ পক্ষ",
+        "entity_type": "EVENT",
+        "page_id": "p111",
+        "chunk_id": "p111_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "নারী নির্যাতন প্রতিরোধ পক্ষ",
+        "aliases": [
+          "নারী নির্যাতন প্রতিরোধ পক্ষ"
+        ]
+      },
+      {
+        "entity_id": "e9",
+        "name": "বিশ্ব নারী দিবস",
+        "entity_type": "EVENT",
+        "page_id": "p111",
+        "chunk_id": "p111_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "বিশ্ব নারী দিবস",
+        "aliases": [
+          "বিশ্ব নারী দিবস"
+        ]
+      },
+      {
+        "entity_id": "e12",
+        "name": "সেন্ট্রাল আফ্রিকান রিপাবলিক",
+        "entity_type": "LOCATION",
+        "page_id": "p111",
+        "chunk_id": "p111_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "সেন্ট্রাল আফ্রিকান রিপাবলিক",
+        "aliases": [
+          "সেন্ট্রাল আফ্রিকান রিপাবলিক"
+        ]
+      },
+      {
+        "entity_id": "e17",
+        "name": "ওয়েস্টার্ন সাহারা",
+        "entity_type": "LOCATION",
+        "page_id": "p111",
+        "chunk_id": "p111_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "ওয়েস্টার্ন সাহারা",
+        "aliases": [
+          "ওয়েস্টার্ন সাহারা"
+        ]
+      },
+      {
+        "entity_id": "e14",
+        "name": "দক্ষিণ সুদান",
+        "entity_type": "LOCATION",
+        "page_id": "p111",
+        "chunk_id": "p111_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "দক্ষিণ সুদান",
+        "aliases": [
+          "দক্ষিণ সুদান"
+        ]
+      },
+      {
+        "entity_id": "e16",
+        "name": "ডি আর কঙ্গো",
+        "entity_type": "LOCATION",
+        "page_id": "p111",
+        "chunk_id": "p111_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "ডি আর কঙ্গো",
+        "aliases": [
+          "ডি আর কঙ্গো"
+        ]
+      },
+      {
+        "entity_id": "e20",
+        "name": "সিয়েরা লিওন",
+        "entity_type": "LOCATION",
+        "page_id": "p111",
+        "chunk_id": "p111_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "সিয়েরা লিওনে",
+        "aliases": [
+          "সিয়েরা লিওন"
+        ]
+      },
+      {
+        "entity_id": "e21",
+        "name": "আইভরিকোস্ট",
+        "entity_type": "LOCATION",
+        "page_id": "p111",
+        "chunk_id": "p111_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "আইভরিকোস্টে",
+        "aliases": [
+          "আইভরিকোস্ট"
+        ]
+      },
+      {
+        "entity_id": "e10",
+        "name": "বাংলাদেশ",
+        "entity_type": "LOCATION",
+        "page_id": "p111",
+        "chunk_id": "p111_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "বাংলাদেশ",
+        "aliases": [
+          "বাংলাদেশ"
+        ]
+      },
+      {
+        "entity_id": "e19",
+        "name": "আফ্রিকা",
+        "entity_type": "LOCATION",
+        "page_id": "p111",
+        "chunk_id": "p111_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "আফ্রিকার",
+        "aliases": [
+          "আফ্রিকা"
+        ]
+      },
+      {
+        "entity_id": "e15",
+        "name": "লেবানন",
+        "entity_type": "LOCATION",
+        "page_id": "p111",
+        "chunk_id": "p111_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "লেবানন",
+        "aliases": [
+          "লেবানন"
+        ]
+      },
+      {
+        "entity_id": "e13",
+        "name": "মালি",
+        "entity_type": "LOCATION",
+        "page_id": "p111",
+        "chunk_id": "p111_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "মালি",
+        "aliases": [
+          "মালি"
+        ]
+      },
+      {
+        "entity_id": "e18",
+        "name": "আবেই (সুদান)",
+        "entity_type": "LOCATION",
+        "page_id": "p111",
+        "chunk_id": "p111_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "আবেই (সুদান)",
+        "aliases": [
+          "আবেই (সুদান)"
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "relation_id": "r1",
+        "head_text": "আন্তর্জাতিক নারী নির্যাতন প্রতিরোধ দিবস",
+        "head_type": "EVENT",
+        "relation_type": "occurred_on",
+        "tail_text": "১৯৯৯ সালের ১৭ই নভেম্বর",
+        "tail_type": "DATE/PERIOD",
+        "page_id": "p111",
+        "chunk_id": "p111_c001",
+        "evidence_span": "১৯৯৯ সালের ১৭ই নভেম্বর জাতিসংঘের সাধারণ পরিষদে ২৫শে নভেম্বরকে ‘আন্তর্জাতিক নারী নির্যাতন প্রতিরোধ দিবস’ হিসেবে পালনের ঘোষণা দেওয়া হয়।"
+      },
+      {
+        "relation_id": "r2",
+        "head_text": "নারী নির্যাতন প্রতিরোধ পক্ষ",
+        "head_type": "EVENT",
+        "relation_type": "occurred_on",
+        "tail_text": "২৫শে নভেম্বর থেকে ১০ই ডিসেম্বর",
+        "tail_type": "DATE/PERIOD",
+        "page_id": "p111",
+        "chunk_id": "p111_c001",
+        "evidence_span": "২৫শে নভেম্বর থেকে ১০ই ডিসেম্বর বিশ্বব্যাপী পালিত হয় নারী নির্যাতন প্রতিরোধ পক্ষ।"
+      },
+      {
+        "relation_id": "r1",
+        "head_text": "বাংলাদেশ সেনাবাহিনী",
+        "head_type": "ORGANIZATION",
+        "relation_type": "participated_in",
+        "tail_text": "শান্তিমিশনে",
+        "tail_type": "EVENT",
+        "page_id": "p111",
+        "chunk_id": "p111_c002",
+        "evidence_span": "শান্তিমিশনে শুধু বাংলাদেশ সেনাবাহিনী নয়"
+      },
+      {
+        "relation_id": "r2",
+        "head_text": "পুলিশ বাহিনী",
+        "head_type": "ORGANIZATION",
+        "relation_type": "participated_in",
+        "tail_text": "শান্তিমিশনে",
+        "tail_type": "EVENT",
+        "page_id": "p111",
+        "chunk_id": "p111_c002",
+        "evidence_span": "শান্তিমিশনে শুধু বাংলাদেশ সেনাবাহিনী নয়, পাশাপাশি পুলিশ বাহিনী ও মহিলা পুলিশও নিয়োজিত আছেন।"
+      },
+      {
+        "relation_id": "r3",
+        "head_text": "মহিলা পুলিশ",
+        "head_type": "ORGANIZATION",
+        "relation_type": "participated_in",
+        "tail_text": "শান্তিমিশনে",
+        "tail_type": "EVENT",
+        "page_id": "p111",
+        "chunk_id": "p111_c002",
+        "evidence_span": "শান্তিমিশনে শুধু বাংলাদেশ সেনাবাহিনী নয়, পাশাপাশি পুলিশ বাহিনী ও মহিলা পুলিশও নিয়োজিত আছেন।"
+      }
+    ],
+    "events": [
+      {
+        "event_id": "ev1",
+        "event_type": "DECLARATION",
+        "trigger_name": "ঘোষণা",
+        "participants": [
+          {
+            "name": "জাতিসংঘের সাধারণ পরিষদ",
+            "entity_type": "ORGANIZATION",
+            "role": "declarer"
+          }
+        ],
+        "location": "জাতিসংঘের সাধারণ পরিষদ",
+        "date": "১৯৯৯ সালের ১৭ই নভেম্বর",
+        "causes": [],
+        "consequences": [
+          "আন্তর্জাতিক নারী নির্যাতন প্রতিরোধ দিবস"
+        ],
+        "page_id": "p111",
+        "chunk_id": "p111_c001",
+        "evidence_span": "১৯৯৯ সালের ১৭ই নভেম্বর জাতিসংঘের সাধারণ পরিষদে ২৫শে নভেম্বরকে ‘আন্তর্জাতিক নারী নির্যাতন প্রতিরোধ দিবস’ হিসেবে পালনের ঘোষণা দেওয়া হয়।"
+      },
+      {
+        "event_id": "ev1",
+        "event_type": "MISSION",
+        "trigger_name": "শান্তিমিশনে",
+        "participants": [
+          {
+            "name": "বাংলাদেশ সেনাবাহিনী",
+            "entity_type": "ORGANIZATION",
+            "role": "participant"
+          },
+          {
+            "name": "পুলিশ বাহিনী",
+            "entity_type": "ORGANIZATION",
+            "role": "participant"
+          },
+          {
+            "name": "মহিলা পুলিশ",
+            "entity_type": "ORGANIZATION",
+            "role": "participant"
+          }
+        ],
+        "location": "জাতিসংঘ",
+        "date": "",
+        "causes": [],
+        "consequences": [],
+        "page_id": "p111",
+        "chunk_id": "p111_c002",
+        "evidence_span": "শান্তিমিশনে শুধু বাংলাদেশ সেনাবাহিনী নয়, পাশাপাশি পুলিশ বাহিনী ও মহিলা পুলিশও নিয়োজিত আছেন।"
+      }
+    ]
+  }
+}

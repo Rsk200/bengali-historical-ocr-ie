@@ -1,0 +1,58 @@
+[
+  {
+    "source_alias": "মুজিবনগর সরকার",
+    "canonical_name": "মুজিবনগর সরকার",
+    "entity_type": "ORGANIZATION",
+    "reason": "Stem match after suffix stripping",
+    "page_id": "p017"
+  },
+  {
+    "source_alias": "ভারত",
+    "canonical_name": "ভারত",
+    "entity_type": "LOCATION",
+    "reason": "Stem match after suffix stripping",
+    "page_id": "p020"
+  },
+  {
+    "source_alias": "শেখ হাসিনা",
+    "canonical_name": "শেখ হাসিনা",
+    "entity_type": "PERSON",
+    "reason": "Stem match after suffix stripping",
+    "page_id": "p023"
+  },
+  {
+    "source_alias": "২০২৪",
+    "canonical_name": "২০২৪",
+    "entity_type": "DATE/PERIOD",
+    "reason": "Stem match after suffix stripping",
+    "page_id": "p023"
+  },
+  {
+    "source_alias": "শেখ হাসিনা",
+    "canonical_name": "শেখ হাসিনা",
+    "entity_type": "PERSON",
+    "reason": "Stem match after suffix stripping",
+    "page_id": "p024"
+  },
+  {
+    "source_alias": "নির্বাচন কমিশনার",
+    "canonical_name": "প্রধান নির্বাচন কমিশনার",
+    "entity_type": "PERSON",
+    "reason": "Alias containment under PERSON type",
+    "page_id": "p103"
+  },
+  {
+    "source_alias": "জাতিসংঘ",
+    "canonical_name": "জাতিসংঘ",
+    "entity_type": "ORGANIZATION",
+    "reason": "Stem match after suffix stripping",
+    "page_id": "p108"
+  },
+  {
+    "source_alias": "বাংলাদেশ",
+    "canonical_name": "বাংলাদেশ",
+    "entity_type": "LOCATION",
+    "reason": "Stem match after suffix stripping",
+    "page_id": "p109"
+  }
+]

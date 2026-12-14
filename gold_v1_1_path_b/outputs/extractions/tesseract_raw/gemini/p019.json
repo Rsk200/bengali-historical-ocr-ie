@@ -1,0 +1,205 @@
+{
+  "page_id": "p019",
+  "source_name": "tesseract_raw",
+  "model_name": "gemini",
+  "split": "test",
+  "chunk_count": 1,
+  "entities": [
+    {
+      "entity_id": "e1",
+      "name": "স্বাধীন বাংলা বেতার কেন্দ্র",
+      "entity_type": "ORGANIZATION",
+      "page_id": "p019",
+      "chunk_id": "p019_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "স্বাধীন বাংলা বেতার কেন্দ্র"
+    },
+    {
+      "entity_id": "e2",
+      "name": "মুজিবনগর সরকার",
+      "entity_type": "ORGANIZATION",
+      "page_id": "p019",
+      "chunk_id": "p019_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "মুজিবনগর সরকারের"
+    },
+    {
+      "entity_id": "e3",
+      "name": "২৬শে মার্চ",
+      "entity_type": "DATE/PERIOD",
+      "page_id": "p019",
+      "chunk_id": "p019_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "২৬শে মার্চ"
+    },
+    {
+      "entity_id": "e4",
+      "name": "জয়বাংলা",
+      "entity_type": "DOCUMENT/TREATY/LAW",
+      "page_id": "p019",
+      "chunk_id": "p019_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "জয়বাংলা"
+    },
+    {
+      "entity_id": "e5",
+      "name": "চট্টগ্রাম বেতার",
+      "entity_type": "ORGANIZATION",
+      "page_id": "p019",
+      "chunk_id": "p019_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "চট্টগ্রাম বেতারের"
+    }
+  ],
+  "relations": [
+    {
+      "relation_id": "r1",
+      "head_text": "২৬শে মার্চ",
+      "head_type": "DOCUMENT/TREATY/LAW",
+      "relation_type": "occurred_on",
+      "tail_text": "স্বাধীন বাংলা বেতার কেন্দ্র",
+      "tail_type": "DATE/PERIOD",
+      "page_id": "p019",
+      "chunk_id": "p019_c001",
+      "evidence_span": "২৬শে মার্চ চট্টগ্রাম বেতারের শিল্পী ও সঞ্চকৃতি কর্মীরা স্বাধীন বাংলা বেতার কেন্দ্র চালু করেন।"
+    }
+  ],
+  "events": [
+    {
+      "event_id": "ev1",
+      "event_type": "ESTABLISHMENT",
+      "trigger_name": "চালু করেন",
+      "participants": [
+        {
+          "name": "চট্টগ্রাম বেতারের শিল্পী ও সঞ্চকৃতি কর্মীরা",
+          "entity_type": "PERSON",
+          "role": "founder"
+        }
+      ],
+      "location": "চট্টগ্রাম",
+      "date": "২৬শে মার্চ",
+      "causes": [],
+      "consequences": [],
+      "page_id": "p019",
+      "chunk_id": "p019_c001",
+      "evidence_span": "২৬শে মার্চ চট্টগ্রাম বেতারের শিল্পী ও সঞ্চকৃতি কর্মীরা স্বাধীন বাংলা বেতার কেন্দ্র চালু করেন।"
+    }
+  ],
+  "chunk_metadata": [
+    {
+      "attempts": 1,
+      "latency_sec": 6.412,
+      "status": "SUCCESS",
+      "ungrounded_count": 0,
+      "unsupported_item_rate": 0.0
+    }
+  ],
+  "postprocessed_kg": {
+    "entities": [
+      {
+        "entity_id": "e1",
+        "name": "স্বাধীন বাংলা বেতার কেন্দ্র",
+        "entity_type": "ORGANIZATION",
+        "page_id": "p019",
+        "chunk_id": "p019_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "স্বাধীন বাংলা বেতার কেন্দ্র",
+        "aliases": [
+          "স্বাধীন বাংলা বেতার কেন্দ্র"
+        ]
+      },
+      {
+        "entity_id": "e5",
+        "name": "চট্টগ্রাম বেতার",
+        "entity_type": "ORGANIZATION",
+        "page_id": "p019",
+        "chunk_id": "p019_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "চট্টগ্রাম বেতারের",
+        "aliases": [
+          "চট্টগ্রাম বেতার"
+        ]
+      },
+      {
+        "entity_id": "e2",
+        "name": "মুজিবনগর সরকার",
+        "entity_type": "ORGANIZATION",
+        "page_id": "p019",
+        "chunk_id": "p019_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "মুজিবনগর সরকারের",
+        "aliases": [
+          "মুজিবনগর সরকার"
+        ]
+      },
+      {
+        "entity_id": "e3",
+        "name": "২৬শে মার্চ",
+        "entity_type": "DATE/PERIOD",
+        "page_id": "p019",
+        "chunk_id": "p019_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "২৬শে মার্চ",
+        "aliases": [
+          "২৬শে মার্চ"
+        ]
+      },
+      {
+        "entity_id": "e4",
+        "name": "জয়বাংলা",
+        "entity_type": "DOCUMENT/TREATY/LAW",
+        "page_id": "p019",
+        "chunk_id": "p019_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "জয়বাংলা",
+        "aliases": [
+          "জয়বাংলা"
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "relation_id": "r1",
+        "head_text": "২৬শে মার্চ",
+        "head_type": "DOCUMENT/TREATY/LAW",
+        "relation_type": "occurred_on",
+        "tail_text": "স্বাধীন বাংলা বেতার কেন্দ্র",
+        "tail_type": "DATE/PERIOD",
+        "page_id": "p019",
+        "chunk_id": "p019_c001",
+        "evidence_span": "২৬শে মার্চ চট্টগ্রাম বেতারের শিল্পী ও সঞ্চকৃতি কর্মীরা স্বাধীন বাংলা বেতার কেন্দ্র চালু করেন।"
+      }
+    ],
+    "events": [
+      {
+        "event_id": "ev1",
+        "event_type": "ESTABLISHMENT",
+        "trigger_name": "চালু করেন",
+        "participants": [
+          {
+            "name": "চট্টগ্রাম বেতারের শিল্পী ও সঞ্চকৃতি কর্মীরা",
+            "entity_type": "PERSON",
+            "role": "founder"
+          }
+        ],
+        "location": "চট্টগ্রাম",
+        "date": "২৬শে মার্চ",
+        "causes": [],
+        "consequences": [],
+        "page_id": "p019",
+        "chunk_id": "p019_c001",
+        "evidence_span": "২৬শে মার্চ চট্টগ্রাম বেতারের শিল্পী ও সঞ্চকৃতি কর্মীরা স্বাধীন বাংলা বেতার কেন্দ্র চালু করেন।"
+      }
+    ]
+  }
+}

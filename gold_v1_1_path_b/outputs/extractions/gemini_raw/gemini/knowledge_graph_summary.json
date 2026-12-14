@@ -1,0 +1,8 @@
+{
+  "source_name": "gemini_raw",
+  "split": "test",
+  "page_count": 27,
+  "unsupported_item_rate": 0.0245,
+  "total_raw_items": 571,
+  "total_ungrounded_items": 14
+}

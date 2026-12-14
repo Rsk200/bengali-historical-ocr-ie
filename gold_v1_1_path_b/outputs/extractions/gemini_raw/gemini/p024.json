@@ -1,0 +1,387 @@
+{
+  "page_id": "p024",
+  "source_name": "gemini_raw",
+  "model_name": "gemini",
+  "split": "test",
+  "chunk_count": 2,
+  "entities": [
+    {
+      "entity_id": "e1",
+      "name": "আন্দোলন",
+      "entity_type": "EVENT",
+      "page_id": "p024",
+      "chunk_id": "p024_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "রাজনৈতিকদলসমূহও আন্দোলনে গুরুত্বপূর্ণ ভূমিকা পালন করে।"
+    },
+    {
+      "entity_id": "e2",
+      "name": "রাজনৈতিকদলসমূহ",
+      "entity_type": "ORGANIZATION",
+      "page_id": "p024",
+      "chunk_id": "p024_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "রাজনৈতিকদলসমূহও আন্দোলনে গুরুত্বপূর্ণ ভূমিকা পালন করে।"
+    },
+    {
+      "entity_id": "e3",
+      "name": "গণঅভ্যুত্থান",
+      "entity_type": "EVENT",
+      "page_id": "p024",
+      "chunk_id": "p024_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "গণঅভ্যুত্থানে নেতৃত্ব এবং রাজপথের আন্দোলনে নারীদের সক্রিয় ভূমিকা ছিলো চোখে পড়ার মতো।"
+    },
+    {
+      "entity_id": "e1",
+      "name": "শেখ হাসিনা",
+      "entity_type": "PERSON",
+      "page_id": "p024",
+      "chunk_id": "p024_c002",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "শেখ হাসিনা"
+    },
+    {
+      "entity_id": "e2",
+      "name": "আওয়ামীলীগ",
+      "entity_type": "ORGANIZATION",
+      "page_id": "p024",
+      "chunk_id": "p024_c002",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "আওয়ামীলীগ"
+    },
+    {
+      "entity_id": "e3",
+      "name": "২০২৪ সালের শেখ হাসিনার ফ্যাসিবাদবিরোধী আন্দোলন",
+      "entity_type": "EVENT",
+      "page_id": "p024",
+      "chunk_id": "p024_c002",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "২০২৪ সালের শেখ হাসিনার ফ্যাসিবাদবিরোধী আন্দোলনে"
+    },
+    {
+      "entity_id": "e4",
+      "name": "বিবিসি",
+      "entity_type": "ORGANIZATION",
+      "page_id": "p024",
+      "chunk_id": "p024_c002",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "বিবিসি"
+    },
+    {
+      "entity_id": "e5",
+      "name": "আল জাজিরা",
+      "entity_type": "ORGANIZATION",
+      "page_id": "p024",
+      "chunk_id": "p024_c002",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "আল জাজিরা"
+    },
+    {
+      "entity_id": "e6",
+      "name": "দি গার্ডিয়ান",
+      "entity_type": "ORGANIZATION",
+      "page_id": "p024",
+      "chunk_id": "p024_c002",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "দি গার্ডিয়ানে"
+    },
+    {
+      "entity_id": "e7",
+      "name": "বাংলাদেশ ব্যাংক",
+      "entity_type": "ORGANIZATION",
+      "page_id": "p024",
+      "chunk_id": "p024_c002",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "বাংলাদেশ ব্যাংক"
+    }
+  ],
+  "relations": [
+    {
+      "relation_id": "r1",
+      "head_text": "রাজনৈতিকদলসমূহ",
+      "head_type": "ORGANIZATION",
+      "relation_type": "participated_in",
+      "tail_text": "আন্দোলন",
+      "tail_type": "EVENT",
+      "page_id": "p024",
+      "chunk_id": "p024_c001",
+      "evidence_span": "রাজনৈতিকদলসমূহও আন্দোলনে গুরুত্বপূর্ণ ভূমিকা পালন করে।"
+    },
+    {
+      "relation_id": "r1",
+      "head_text": "শেখ হাসিনা",
+      "head_type": "ORGANIZATION",
+      "relation_type": "led_by",
+      "tail_text": "২০২৪ সালের শেখ হাসিনার ফ্যাসিবাদবিরোধী আন্দোলন",
+      "tail_type": "PERSON",
+      "page_id": "p024",
+      "chunk_id": "p024_c002",
+      "evidence_span": "২০২৪ সালের শেখ হাসিনার ফ্যাসিবাদবিরোধী আন্দোলনে"
+    }
+  ],
+  "events": [
+    {
+      "event_id": "ev1",
+      "event_type": "আন্দোলন",
+      "trigger_name": "আন্দোলন",
+      "participants": [
+        {
+          "name": "রাজনৈতিকদলসমূহ",
+          "entity_type": "ORGANIZATION",
+          "role": "participant"
+        }
+      ],
+      "location": null,
+      "date": null,
+      "causes": [],
+      "consequences": [],
+      "page_id": "p024",
+      "chunk_id": "p024_c001",
+      "evidence_span": "রাজনৈতিকদলসমূহও আন্দোলনে গুরুত্বপূর্ণ ভূমিকা পালন করে।"
+    },
+    {
+      "event_id": "ev1",
+      "event_type": "POLITICAL MOVEMENT",
+      "trigger_name": "আন্দোলন",
+      "participants": [
+        {
+          "name": "শেখ হাসিনা",
+          "entity_type": "PERSON",
+          "role": "Opposing Force"
+        }
+      ],
+      "location": "",
+      "date": "২০২৪",
+      "causes": [],
+      "consequences": [],
+      "page_id": "p024",
+      "chunk_id": "p024_c002",
+      "evidence_span": "২০২৪ সালের শেখ হাসিনার ফ্যাসিবাদবিরোধী আন্দোলনে শিক্ষার্থীরা নেতৃত্ব দিলেও আওয়ামীলীগ ও তার দোসররা ব্যতীত সমাজের সকল রাজনৈতিক শক্তি ঐক্যবদ্ধভাবে আন্দোলনে সক্রিয়ভাবে শরিক হয়।"
+    }
+  ],
+  "chunk_metadata": [
+    {
+      "attempts": 1,
+      "latency_sec": 106.354,
+      "status": "SUCCESS",
+      "ungrounded_count": 0,
+      "unsupported_item_rate": 0.0
+    },
+    {
+      "attempts": 1,
+      "latency_sec": 6.513,
+      "status": "SUCCESS",
+      "ungrounded_count": 0,
+      "unsupported_item_rate": 0.0
+    }
+  ],
+  "postprocessed_kg": {
+    "entities": [
+      {
+        "entity_id": "e3",
+        "name": "২০২৪ সালের শেখ হাসিনার ফ্যাসিবাদবিরোধী আন্দোলন",
+        "entity_type": "EVENT",
+        "page_id": "p024",
+        "chunk_id": "p024_c002",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "২০২৪ সালের শেখ হাসিনার ফ্যাসিবাদবিরোধী আন্দোলনে",
+        "aliases": [
+          "২০২৪ সালের শেখ হাসিনার ফ্যাসিবাদবিরোধী আন্দোলন"
+        ]
+      },
+      {
+        "entity_id": "e3",
+        "name": "গণঅভ্যুত্থান",
+        "entity_type": "EVENT",
+        "page_id": "p024",
+        "chunk_id": "p024_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "গণঅভ্যুত্থানে নেতৃত্ব এবং রাজপথের আন্দোলনে নারীদের সক্রিয় ভূমিকা ছিলো চোখে পড়ার মতো।",
+        "aliases": [
+          "গণঅভ্যুত্থান"
+        ]
+      },
+      {
+        "entity_id": "e1",
+        "name": "আন্দোলন",
+        "entity_type": "EVENT",
+        "page_id": "p024",
+        "chunk_id": "p024_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "রাজনৈতিকদলসমূহও আন্দোলনে গুরুত্বপূর্ণ ভূমিকা পালন করে।",
+        "aliases": [
+          "আন্দোলন"
+        ]
+      },
+      {
+        "entity_id": "e7",
+        "name": "বাংলাদেশ ব্যাংক",
+        "entity_type": "ORGANIZATION",
+        "page_id": "p024",
+        "chunk_id": "p024_c002",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "বাংলাদেশ ব্যাংক",
+        "aliases": [
+          "বাংলাদেশ ব্যাংক"
+        ]
+      },
+      {
+        "entity_id": "e6",
+        "name": "দি গার্ডিয়ান",
+        "entity_type": "ORGANIZATION",
+        "page_id": "p024",
+        "chunk_id": "p024_c002",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "দি গার্ডিয়ানে",
+        "aliases": [
+          "দি গার্ডিয়ান"
+        ]
+      },
+      {
+        "entity_id": "e2",
+        "name": "আওয়ামীলীগ",
+        "entity_type": "ORGANIZATION",
+        "page_id": "p024",
+        "chunk_id": "p024_c002",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "আওয়ামীলীগ",
+        "aliases": [
+          "আওয়ামীলীগ"
+        ]
+      },
+      {
+        "entity_id": "e5",
+        "name": "আল জাজিরা",
+        "entity_type": "ORGANIZATION",
+        "page_id": "p024",
+        "chunk_id": "p024_c002",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "আল জাজিরা",
+        "aliases": [
+          "আল জাজিরা"
+        ]
+      },
+      {
+        "entity_id": "e4",
+        "name": "বিবিসি",
+        "entity_type": "ORGANIZATION",
+        "page_id": "p024",
+        "chunk_id": "p024_c002",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "বিবিসি",
+        "aliases": [
+          "বিবিসি"
+        ]
+      },
+      {
+        "entity_id": "e2",
+        "name": "রাজনৈতিকদলসমূহ",
+        "entity_type": "ORGANIZATION",
+        "page_id": "p024",
+        "chunk_id": "p024_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "রাজনৈতিকদলসমূহও আন্দোলনে গুরুত্বপূর্ণ ভূমিকা পালন করে।",
+        "aliases": [
+          "রাজনৈতিকদলসমূহ"
+        ]
+      },
+      {
+        "entity_id": "e1",
+        "name": "শেখ হাসিনা",
+        "entity_type": "PERSON",
+        "page_id": "p024",
+        "chunk_id": "p024_c002",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "শেখ হাসিনা",
+        "aliases": [
+          "শেখ হাসিনা"
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "relation_id": "r1",
+        "head_text": "রাজনৈতিকদলসমূহ",
+        "head_type": "ORGANIZATION",
+        "relation_type": "participated_in",
+        "tail_text": "আন্দোলন",
+        "tail_type": "EVENT",
+        "page_id": "p024",
+        "chunk_id": "p024_c001",
+        "evidence_span": "রাজনৈতিকদলসমূহও আন্দোলনে গুরুত্বপূর্ণ ভূমিকা পালন করে।"
+      },
+      {
+        "relation_id": "r1",
+        "head_text": "শেখ হাসিনা",
+        "head_type": "ORGANIZATION",
+        "relation_type": "led_by",
+        "tail_text": "২০২৪ সালের শেখ হাসিনার ফ্যাসিবাদবিরোধী আন্দোলন",
+        "tail_type": "PERSON",
+        "page_id": "p024",
+        "chunk_id": "p024_c002",
+        "evidence_span": "২০২৪ সালের শেখ হাসিনার ফ্যাসিবাদবিরোধী আন্দোলনে"
+      }
+    ],
+    "events": [
+      {
+        "event_id": "ev1",
+        "event_type": "আন্দোলন",
+        "trigger_name": "আন্দোলন",
+        "participants": [
+          {
+            "name": "রাজনৈতিকদলসমূহ",
+            "entity_type": "ORGANIZATION",
+            "role": "participant"
+          }
+        ],
+        "location": null,
+        "date": null,
+        "causes": [],
+        "consequences": [],
+        "page_id": "p024",
+        "chunk_id": "p024_c001",
+        "evidence_span": "রাজনৈতিকদলসমূহও আন্দোলনে গুরুত্বপূর্ণ ভূমিকা পালন করে।"
+      },
+      {
+        "event_id": "ev1",
+        "event_type": "POLITICAL MOVEMENT",
+        "trigger_name": "আন্দোলন",
+        "participants": [
+          {
+            "name": "শেখ হাসিনা",
+            "entity_type": "PERSON",
+            "role": "Opposing Force"
+          }
+        ],
+        "location": "",
+        "date": "২০২৪",
+        "causes": [],
+        "consequences": [],
+        "page_id": "p024",
+        "chunk_id": "p024_c002",
+        "evidence_span": "২০২৪ সালের শেখ হাসিনার ফ্যাসিবাদবিরোধী আন্দোলনে শিক্ষার্থীরা নেতৃত্ব দিলেও আওয়ামীলীগ ও তার দোসররা ব্যতীত সমাজের সকল রাজনৈতিক শক্তি ঐক্যবদ্ধভাবে আন্দোলনে সক্রিয়ভাবে শরিক হয়।"
+      }
+    ]
+  }
+}

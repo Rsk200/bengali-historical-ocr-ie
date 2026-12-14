@@ -1,0 +1,493 @@
+{
+  "page_id": "p103",
+  "source_name": "tesseract_raw",
+  "model_name": "gemini",
+  "split": "test",
+  "chunk_count": 2,
+  "entities": [
+    {
+      "entity_id": "e1",
+      "name": "বাংলাদেশ",
+      "entity_type": "LOCATION",
+      "page_id": "p103",
+      "chunk_id": "p103_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "বাৎলাদেশে নির্ধারিত ৫ বছর মেয়াদান্তে জাতীয় সংসদ নির্বাচন অনুষ্ঠিত হয়।"
+    },
+    {
+      "entity_id": "e2",
+      "name": "জাতীয় সংসদ",
+      "entity_type": "ORGANIZATION",
+      "page_id": "p103",
+      "chunk_id": "p103_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "জাতীয় সংসদ নির্বাচন"
+    },
+    {
+      "entity_id": "e3",
+      "name": "আমেরিকা যুক্তরাষ্ট্র",
+      "entity_type": "LOCATION",
+      "page_id": "p103",
+      "chunk_id": "p103_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "আমেরিকা যুক্তরাষ্ট্রে রাষ্ট্রপতি এ পদ্ধতিতে নির্বাচিত হন।"
+    },
+    {
+      "entity_id": "e4",
+      "name": "নির্বাচন কমিশন",
+      "entity_type": "ORGANIZATION",
+      "page_id": "p103",
+      "chunk_id": "p103_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "নির্বাচন কমিশন নির্বাচনের তারিখ এবং “নির্বাচনি তফসিল” ঘোষণা করে।"
+    },
+    {
+      "entity_id": "e1",
+      "name": "এ কমিশন",
+      "entity_type": "ORGANIZATION",
+      "page_id": "p103",
+      "chunk_id": "p103_c002",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "এ কমিশন"
+    },
+    {
+      "entity_id": "e2",
+      "name": "প্রধান নির্বাচন কমিশনার",
+      "entity_type": "PERSON",
+      "page_id": "p103",
+      "chunk_id": "p103_c002",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "প্রধান নির্বাচন কমিশনার"
+    },
+    {
+      "entity_id": "e3",
+      "name": "রাষ্ট্রপতি",
+      "entity_type": "PERSON",
+      "page_id": "p103",
+      "chunk_id": "p103_c002",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "রাষ্ট্রপতি"
+    },
+    {
+      "entity_id": "e4",
+      "name": "সর্থবিধান",
+      "entity_type": "DOCUMENT/TREATY/LAW",
+      "page_id": "p103",
+      "chunk_id": "p103_c002",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "সর্থবিধান"
+    },
+    {
+      "entity_id": "e5",
+      "name": "পাচ বছর",
+      "entity_type": "DATE/PERIOD",
+      "page_id": "p103",
+      "chunk_id": "p103_c002",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "পাচ বছর"
+    },
+    {
+      "entity_id": "e6",
+      "name": "নির্বাচন কমিশনার",
+      "entity_type": "PERSON",
+      "page_id": "p103",
+      "chunk_id": "p103_c002",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "নির্বাচন কমিশনার"
+    },
+    {
+      "entity_id": "e7",
+      "name": "কমিশনাররা",
+      "entity_type": "PERSON",
+      "page_id": "p103",
+      "chunk_id": "p103_c002",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "কমিশনাররা"
+    }
+  ],
+  "relations": [
+    {
+      "relation_id": "r1",
+      "head_text": "জাতীয় সংসদ",
+      "head_type": "ORGANIZATION",
+      "relation_type": "located_in",
+      "tail_text": "বাংলাদেশ",
+      "tail_type": "LOCATION",
+      "page_id": "p103",
+      "chunk_id": "p103_c001",
+      "evidence_span": "বাৎলাদেশে নির্ধারিত ৫ বছর মেয়াদান্তে জাতীয় সংসদ নির্বাচন অনুষ্ঠিত হয়।"
+    },
+    {
+      "relation_id": "r1",
+      "head_text": "এ কমিশন",
+      "head_type": "ORGANIZATION",
+      "relation_type": "led_by",
+      "tail_text": "প্রধান নির্বাচন কমিশনার",
+      "tail_type": "PERSON",
+      "page_id": "p103",
+      "chunk_id": "p103_c002",
+      "evidence_span": "প্রধান নিবাচন কমিশনার কমিশনের সভাপতি হিসেবে কাজ করেন"
+    },
+    {
+      "relation_id": "r2",
+      "head_text": "প্রধান নির্বাচন কমিশনার",
+      "head_type": "PERSON",
+      "relation_type": "member_of",
+      "tail_text": "এ কমিশন",
+      "tail_type": "ORGANIZATION",
+      "page_id": "p103",
+      "chunk_id": "p103_c002",
+      "evidence_span": "প্রধান নির্বাচন কমিশনার ও অনধিক চারজন নির্বাচন কমিশনার নিয়ে এ কমিশন গঠিত হয়"
+    },
+    {
+      "relation_id": "r3",
+      "head_text": "নির্বাচন কমিশনার",
+      "head_type": "PERSON",
+      "relation_type": "member_of",
+      "tail_text": "এ কমিশন",
+      "tail_type": "ORGANIZATION",
+      "page_id": "p103",
+      "chunk_id": "p103_c002",
+      "evidence_span": "অনধিক চারজন নির্বাচন কমিশনার নিয়ে এ কমিশন গঠিত হয়"
+    }
+  ],
+  "events": [
+    {
+      "event_id": "ev1",
+      "event_type": "APPOINTMENT",
+      "trigger_name": "নিয়োগদান",
+      "participants": [
+        {
+          "name": "রাষ্ট্রপতি",
+          "entity_type": "PERSON",
+          "role": "নিয়োগদানকারী"
+        },
+        {
+          "name": "প্রধান নির্বাচন কমিশনার",
+          "entity_type": "PERSON",
+          "role": "নিযুক্ত ব্যক্তি"
+        }
+      ],
+      "location": null,
+      "date": null,
+      "causes": [],
+      "consequences": [],
+      "page_id": "p103",
+      "chunk_id": "p103_c002",
+      "evidence_span": "রাষ্ট্রপতি প্রধান নির্বাচন কমিশনার ও অন্য কমিশনারদের নিয়োগদান করেন"
+    },
+    {
+      "event_id": "ev2",
+      "event_type": "RESIGNATION",
+      "trigger_name": "পদত্যাগপত্র পেশ",
+      "participants": [
+        {
+          "name": "কমিশনাররা",
+          "entity_type": "PERSON",
+          "role": "পদত্যাগকারী"
+        },
+        {
+          "name": "রাষ্ট্রপতি",
+          "entity_type": "PERSON",
+          "role": "পদত্যাগপত্র গ্রহণকারী"
+        }
+      ],
+      "location": null,
+      "date": null,
+      "causes": [],
+      "consequences": [],
+      "page_id": "p103",
+      "chunk_id": "p103_c002",
+      "evidence_span": "কমিশনাররা রাষ্ট্রপতির কাছে চ্ছেচ্ছায় পদত্যাগপত্র পেশ করতে পারেন"
+    },
+    {
+      "event_id": "ev3",
+      "event_type": "REMOVAL",
+      "trigger_name": "অপসারিত",
+      "participants": [
+        {
+          "name": "কমিশনাররা",
+          "entity_type": "PERSON",
+          "role": "অপসারিত ব্যক্তি"
+        }
+      ],
+      "location": null,
+      "date": null,
+      "causes": [
+        "অসদাচরণ ও অসামর্ঘ্যের কারণে"
+      ],
+      "consequences": [],
+      "page_id": "p103",
+      "chunk_id": "p103_c002",
+      "evidence_span": "অসদাচরণ ও অসামর্ঘ্যের কারণে কমিশনাররা দায়িত্ব থেকে অপসারিত হতে পারেন"
+    }
+  ],
+  "chunk_metadata": [
+    {
+      "attempts": 1,
+      "latency_sec": 7.589,
+      "status": "SUCCESS",
+      "ungrounded_count": 3,
+      "unsupported_item_rate": 0.6
+    },
+    {
+      "attempts": 1,
+      "latency_sec": 52.589,
+      "status": "SUCCESS",
+      "ungrounded_count": 4,
+      "unsupported_item_rate": 0.3077
+    }
+  ],
+  "postprocessed_kg": {
+    "entities": [
+      {
+        "entity_id": "e1",
+        "name": "বাংলাদেশ",
+        "entity_type": "LOCATION",
+        "page_id": "p103",
+        "chunk_id": "p103_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "বাৎলাদেশে নির্ধারিত ৫ বছর মেয়াদান্তে জাতীয় সংসদ নির্বাচন অনুষ্ঠিত হয়।",
+        "aliases": [
+          "বাংলাদেশ"
+        ]
+      },
+      {
+        "entity_id": "e3",
+        "name": "আমেরিকা যুক্তরাষ্ট্র",
+        "entity_type": "LOCATION",
+        "page_id": "p103",
+        "chunk_id": "p103_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "আমেরিকা যুক্তরাষ্ট্রে রাষ্ট্রপতি এ পদ্ধতিতে নির্বাচিত হন।",
+        "aliases": [
+          "আমেরিকা যুক্তরাষ্ট্র"
+        ]
+      },
+      {
+        "entity_id": "e4",
+        "name": "নির্বাচন কমিশন",
+        "entity_type": "ORGANIZATION",
+        "page_id": "p103",
+        "chunk_id": "p103_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "নির্বাচন কমিশন নির্বাচনের তারিখ এবং “নির্বাচনি তফসিল” ঘোষণা করে।",
+        "aliases": [
+          "নির্বাচন কমিশন"
+        ]
+      },
+      {
+        "entity_id": "e2",
+        "name": "জাতীয় সংসদ",
+        "entity_type": "ORGANIZATION",
+        "page_id": "p103",
+        "chunk_id": "p103_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "জাতীয় সংসদ নির্বাচন",
+        "aliases": [
+          "জাতীয় সংসদ"
+        ]
+      },
+      {
+        "entity_id": "e1",
+        "name": "এ কমিশন",
+        "entity_type": "ORGANIZATION",
+        "page_id": "p103",
+        "chunk_id": "p103_c002",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "এ কমিশন",
+        "aliases": [
+          "এ কমিশন"
+        ]
+      },
+      {
+        "entity_id": "e3",
+        "name": "রাষ্ট্রপতি",
+        "entity_type": "PERSON",
+        "page_id": "p103",
+        "chunk_id": "p103_c002",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "রাষ্ট্রপতি",
+        "aliases": [
+          "রাষ্ট্রপতি"
+        ]
+      },
+      {
+        "entity_id": "e7",
+        "name": "কমিশনাররা",
+        "entity_type": "PERSON",
+        "page_id": "p103",
+        "chunk_id": "p103_c002",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "কমিশনাররা",
+        "aliases": [
+          "কমিশনাররা"
+        ]
+      },
+      {
+        "entity_id": "e2",
+        "name": "প্রধান নির্বাচন কমিশনার",
+        "entity_type": "PERSON",
+        "page_id": "p103",
+        "chunk_id": "p103_c002",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "প্রধান নির্বাচন কমিশনার",
+        "aliases": [
+          "প্রধান নির্বাচন কমিশনার",
+          "নির্বাচন কমিশনার"
+        ]
+      },
+      {
+        "entity_id": "e4",
+        "name": "সর্থবিধান",
+        "entity_type": "DOCUMENT/TREATY/LAW",
+        "page_id": "p103",
+        "chunk_id": "p103_c002",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "সর্থবিধান",
+        "aliases": [
+          "সর্থবিধান"
+        ]
+      },
+      {
+        "entity_id": "e5",
+        "name": "পাচ বছর",
+        "entity_type": "DATE/PERIOD",
+        "page_id": "p103",
+        "chunk_id": "p103_c002",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "পাচ বছর",
+        "aliases": [
+          "পাচ বছর"
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "relation_id": "r1",
+        "head_text": "জাতীয় সংসদ",
+        "head_type": "ORGANIZATION",
+        "relation_type": "located_in",
+        "tail_text": "বাংলাদেশ",
+        "tail_type": "LOCATION",
+        "page_id": "p103",
+        "chunk_id": "p103_c001",
+        "evidence_span": "বাৎলাদেশে নির্ধারিত ৫ বছর মেয়াদান্তে জাতীয় সংসদ নির্বাচন অনুষ্ঠিত হয়।"
+      },
+      {
+        "relation_id": "r1",
+        "head_text": "এ কমিশন",
+        "head_type": "ORGANIZATION",
+        "relation_type": "led_by",
+        "tail_text": "প্রধান নির্বাচন কমিশনার",
+        "tail_type": "PERSON",
+        "page_id": "p103",
+        "chunk_id": "p103_c002",
+        "evidence_span": "প্রধান নিবাচন কমিশনার কমিশনের সভাপতি হিসেবে কাজ করেন"
+      },
+      {
+        "relation_id": "r2",
+        "head_text": "প্রধান নির্বাচন কমিশনার",
+        "head_type": "PERSON",
+        "relation_type": "member_of",
+        "tail_text": "এ কমিশন",
+        "tail_type": "ORGANIZATION",
+        "page_id": "p103",
+        "chunk_id": "p103_c002",
+        "evidence_span": "প্রধান নির্বাচন কমিশনার ও অনধিক চারজন নির্বাচন কমিশনার নিয়ে এ কমিশন গঠিত হয়"
+      }
+    ],
+    "events": [
+      {
+        "event_id": "ev1",
+        "event_type": "APPOINTMENT",
+        "trigger_name": "নিয়োগদান",
+        "participants": [
+          {
+            "name": "রাষ্ট্রপতি",
+            "entity_type": "PERSON",
+            "role": "নিয়োগদানকারী"
+          },
+          {
+            "name": "প্রধান নির্বাচন কমিশনার",
+            "entity_type": "PERSON",
+            "role": "নিযুক্ত ব্যক্তি"
+          }
+        ],
+        "location": null,
+        "date": null,
+        "causes": [],
+        "consequences": [],
+        "page_id": "p103",
+        "chunk_id": "p103_c002",
+        "evidence_span": "রাষ্ট্রপতি প্রধান নির্বাচন কমিশনার ও অন্য কমিশনারদের নিয়োগদান করেন"
+      },
+      {
+        "event_id": "ev2",
+        "event_type": "RESIGNATION",
+        "trigger_name": "পদত্যাগপত্র পেশ",
+        "participants": [
+          {
+            "name": "কমিশনাররা",
+            "entity_type": "PERSON",
+            "role": "পদত্যাগকারী"
+          },
+          {
+            "name": "রাষ্ট্রপতি",
+            "entity_type": "PERSON",
+            "role": "পদত্যাগপত্র গ্রহণকারী"
+          }
+        ],
+        "location": null,
+        "date": null,
+        "causes": [],
+        "consequences": [],
+        "page_id": "p103",
+        "chunk_id": "p103_c002",
+        "evidence_span": "কমিশনাররা রাষ্ট্রপতির কাছে চ্ছেচ্ছায় পদত্যাগপত্র পেশ করতে পারেন"
+      },
+      {
+        "event_id": "ev3",
+        "event_type": "REMOVAL",
+        "trigger_name": "অপসারিত",
+        "participants": [
+          {
+            "name": "কমিশনাররা",
+            "entity_type": "PERSON",
+            "role": "অপসারিত ব্যক্তি"
+          }
+        ],
+        "location": null,
+        "date": null,
+        "causes": [
+          "অসদাচরণ ও অসামর্ঘ্যের কারণে"
+        ],
+        "consequences": [],
+        "page_id": "p103",
+        "chunk_id": "p103_c002",
+        "evidence_span": "অসদাচরণ ও অসামর্ঘ্যের কারণে কমিশনাররা দায়িত্ব থেকে অপসারিত হতে পারেন"
+      }
+    ]
+  }
+}

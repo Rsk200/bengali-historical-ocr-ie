@@ -1,0 +1,776 @@
+{
+  "page_id": "p018",
+  "source_name": "tesseract_raw",
+  "model_name": "gemini",
+  "split": "test",
+  "chunk_count": 2,
+  "entities": [
+    {
+      "entity_id": "e1",
+      "name": "পাকিন্তানি সেনাবাহিনী",
+      "entity_type": "ORGANIZATION",
+      "page_id": "p018",
+      "chunk_id": "p018_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "পাকিস্তানি সেনাবাহিনী"
+    },
+    {
+      "entity_id": "e2",
+      "name": "ইপিআর",
+      "entity_type": "ORGANIZATION",
+      "page_id": "p018",
+      "chunk_id": "p018_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "ইপিআর"
+    },
+    {
+      "entity_id": "e3",
+      "name": "১৯৭১ সালের ২৫শে মার্চ",
+      "entity_type": "DATE/PERIOD",
+      "page_id": "p018",
+      "chunk_id": "p018_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "১৯৭১ সালের ২৫শে মার্চ"
+    },
+    {
+      "entity_id": "e4",
+      "name": "মুক্তিযুদ্ধ",
+      "entity_type": "EVENT",
+      "page_id": "p018",
+      "chunk_id": "p018_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "মুক্তিযুদ্ধ"
+    },
+    {
+      "entity_id": "e5",
+      "name": "বেঙ্গল রেজিমেন্ট",
+      "entity_type": "ORGANIZATION",
+      "page_id": "p018",
+      "chunk_id": "p018_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "বেঙ্গল রেজিমেন্টের"
+    },
+    {
+      "entity_id": "e6",
+      "name": "পুলিশ",
+      "entity_type": "ORGANIZATION",
+      "page_id": "p018",
+      "chunk_id": "p018_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "পুলিশ"
+    },
+    {
+      "entity_id": "e7",
+      "name": "আনসার",
+      "entity_type": "ORGANIZATION",
+      "page_id": "p018",
+      "chunk_id": "p018_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "আনসার"
+    },
+    {
+      "entity_id": "e8",
+      "name": "ভাষা আন্দোলন",
+      "entity_type": "EVENT",
+      "page_id": "p018",
+      "chunk_id": "p018_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "ভাষা আন্দোলন"
+    },
+    {
+      "entity_id": "e9",
+      "name": "১৯৪৮- ১৯৫২ সাল",
+      "entity_type": "DATE/PERIOD",
+      "page_id": "p018",
+      "chunk_id": "p018_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "১৯৪৮- ১৯৫২ সালের"
+    },
+    {
+      "entity_id": "e10",
+      "name": "১৯৬২ ও ১৯৬৪ সালের শিক্ষা কমিশন রিপোর্টের বিরুদ্ধে আন্দোলন",
+      "entity_type": "EVENT",
+      "page_id": "p018",
+      "chunk_id": "p018_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "১৯৬২ ও ১৯৬৪ সালের শিক্ষা কমিশন রিপোর্টের বিরুদ্ধে\nআন্দোলন"
+    },
+    {
+      "entity_id": "e11",
+      "name": "১৯৬৬ সালে ছয় দফার আন্দোলন",
+      "entity_type": "EVENT",
+      "page_id": "p018",
+      "chunk_id": "p018_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "১৯৬৬ সালে ছয় দফার আন্দোলন"
+    },
+    {
+      "entity_id": "e12",
+      "name": "উনসন্তরের গণঅ্ঞুথান",
+      "entity_type": "EVENT",
+      "page_id": "p018",
+      "chunk_id": "p018_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "উনসন্তরের গণঅ্ঞুথান"
+    },
+    {
+      "entity_id": "e13",
+      "name": "১৯৭০-এর নির্বাচন",
+      "entity_type": "EVENT",
+      "page_id": "p018",
+      "chunk_id": "p018_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "১৯৭০-এর নির্বাচন"
+    },
+    {
+      "entity_id": "e14",
+      "name": "বঙ্গবন্ধু",
+      "entity_type": "PERSON",
+      "page_id": "p018",
+      "chunk_id": "p018_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "বঙ্গবন্ধুর"
+    },
+    {
+      "entity_id": "e15",
+      "name": "অসহযোগ আন্দোলন",
+      "entity_type": "EVENT",
+      "page_id": "p018",
+      "chunk_id": "p018_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "অসহযোগ আন্দোলন"
+    },
+    {
+      "entity_id": "e16",
+      "name": "১৯৭১ সালের ২৬শে মার্চ",
+      "entity_type": "DATE/PERIOD",
+      "page_id": "p018",
+      "chunk_id": "p018_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "১৯৭১ সালের ২৬শে মার্চ"
+    },
+    {
+      "entity_id": "e17",
+      "name": "ভারত",
+      "entity_type": "LOCATION",
+      "page_id": "p018",
+      "chunk_id": "p018_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "ভারত"
+    },
+    {
+      "entity_id": "e1",
+      "name": "১৯৭১ সালের মুক্তিযুদ্ধ",
+      "entity_type": "EVENT",
+      "page_id": "p018",
+      "chunk_id": "p018_c002",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "১৯৭১ সালের মুক্তিযুদ্ধে"
+    },
+    {
+      "entity_id": "e2",
+      "name": "মুজিবনগর সরকার",
+      "entity_type": "ORGANIZATION",
+      "page_id": "p018",
+      "chunk_id": "p018_c002",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "মুজিবনগর সরকারের"
+    },
+    {
+      "entity_id": "e3",
+      "name": "পরিকল্পনা সেল",
+      "entity_type": "ORGANIZATION",
+      "page_id": "p018",
+      "chunk_id": "p018_c002",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "পরিকল্পনা সেল"
+    },
+    {
+      "entity_id": "e4",
+      "name": "পাকিস্তান সরকার",
+      "entity_type": "ORGANIZATION",
+      "page_id": "p018",
+      "chunk_id": "p018_c002",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "পাকিস্তান সরকারের"
+    },
+    {
+      "entity_id": "e5",
+      "name": "২০২৬",
+      "entity_type": "DATE/PERIOD",
+      "page_id": "p018",
+      "chunk_id": "p018_c002",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "২০২৬"
+    },
+    {
+      "entity_id": "e6",
+      "name": "পেশাজীবী",
+      "entity_type": "PERSON",
+      "page_id": "p018",
+      "chunk_id": "p018_c002",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "পেশাজীবীদের"
+    }
+  ],
+  "relations": [
+    {
+      "relation_id": "r1",
+      "head_text": "ভাষা আন্দোলন",
+      "head_type": "EVENT",
+      "relation_type": "occurred_on",
+      "tail_text": "১৯৪৮- ১৯৫২ সাল",
+      "tail_type": "DATE/PERIOD",
+      "page_id": "p018",
+      "chunk_id": "p018_c001",
+      "evidence_span": "১৯৪৮- ১৯৫২ সালের ভাষা আন্দোলন"
+    },
+    {
+      "relation_id": "r2",
+      "head_text": "বঙ্গবন্ধু",
+      "head_type": "PERSON",
+      "relation_type": "participated_in",
+      "tail_text": "অসহযোগ আন্দোলন",
+      "tail_type": "EVENT",
+      "page_id": "p018",
+      "chunk_id": "p018_c001",
+      "evidence_span": "বঙ্গবন্ধুর অসহযোগ আন্দোলন"
+    },
+    {
+      "relation_id": "r1",
+      "head_text": "পরিকল্পনা সেল",
+      "head_type": "PERSON",
+      "relation_type": "member_of",
+      "tail_text": "মুজিবনগর সরকার",
+      "tail_type": "ORGANIZATION",
+      "page_id": "p018",
+      "chunk_id": "p018_c002",
+      "evidence_span": "পেশাজীবীরা মুজিবনগর সরকারের অধীনে পরিকল্পনা সেল গঠন করে"
+    }
+  ],
+  "events": [
+    {
+      "event_id": "ev1",
+      "event_type": "MILITARY ATTACK",
+      "trigger_name": "আক্রমণ",
+      "participants": [
+        {
+          "name": "পাকিন্তানি সেনাবাহিনী",
+          "entity_type": "ORGANIZATION",
+          "role": "Attacker"
+        }
+      ],
+      "location": "",
+      "date": "১৯৭১ সালের ২৫শে মার্চ",
+      "causes": [],
+      "consequences": [],
+      "page_id": "p018",
+      "chunk_id": "p018_c001",
+      "evidence_span": "১৯৭১ সালের ২৫শে মার্চ নিরস্ত্র জনগণের ওপর পাকিস্তানি সেনাবাহিনী আক্রমণ চালালে"
+    },
+    {
+      "event_id": "ev2",
+      "event_type": "LIBERATION WAR",
+      "trigger_name": "মুক্তিযুদ্ধ",
+      "participants": [
+        {
+          "name": "বেঙ্গল রেজিমেন্ট",
+          "entity_type": "ORGANIZATION",
+          "role": "Participant"
+        },
+        {
+          "name": "ইপিআর",
+          "entity_type": "ORGANIZATION",
+          "role": "Participant"
+        },
+        {
+          "name": "পুলিশ",
+          "entity_type": "ORGANIZATION",
+          "role": "Participant"
+        },
+        {
+          "name": "আনসার",
+          "entity_type": "ORGANIZATION",
+          "role": "Participant"
+        }
+      ],
+      "location": "বাংলাদেশ",
+      "date": "১৯৭১",
+      "causes": [],
+      "consequences": [],
+      "page_id": "p018",
+      "chunk_id": "p018_c001",
+      "evidence_span": "মুক্তিযুদ্ধে বেঙ্গল রেজিমেন্টের সৈনিক, ইপিআর, পুলিশ, আনসার, কৃষক, শ্রমিক, ছাত্র-ছাত্রীসহ বিভিন্ন পেশার মানুষ অংশগ্রহণ করে।"
+    },
+    {
+      "event_id": "ev1",
+      "event_type": "WAR",
+      "trigger_name": "মুক্তিযুদ্ধ",
+      "participants": [
+        {
+          "name": "পেশাজীবী",
+          "entity_type": "PERSON",
+          "role": "participant"
+        }
+      ],
+      "location": "",
+      "date": "১৯৭১",
+      "causes": [],
+      "consequences": [],
+      "page_id": "p018",
+      "chunk_id": "p018_c002",
+      "evidence_span": "১৯৭১ সালের মুক্তিযুদ্ধে এদের ভূমিকা ছিল অনন্য ও গৌরবদীপ্ত। পেশাজীবীদের বড়ো অংশ প্রত্যক্ষ বা পরোক্ষভাবে মুক্তিযুদ্ধে অংশ নেন।"
+    }
+  ],
+  "chunk_metadata": [
+    {
+      "attempts": 1,
+      "latency_sec": 284.344,
+      "status": "SUCCESS",
+      "ungrounded_count": 1,
+      "unsupported_item_rate": 0.0476
+    },
+    {
+      "attempts": 1,
+      "latency_sec": 20.438,
+      "status": "SUCCESS",
+      "ungrounded_count": 1,
+      "unsupported_item_rate": 0.125
+    }
+  ],
+  "postprocessed_kg": {
+    "entities": [
+      {
+        "entity_id": "e1",
+        "name": "পাকিন্তানি সেনাবাহিনী",
+        "entity_type": "ORGANIZATION",
+        "page_id": "p018",
+        "chunk_id": "p018_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "পাকিস্তানি সেনাবাহিনী",
+        "aliases": [
+          "পাকিন্তানি সেনাবাহিনী"
+        ]
+      },
+      {
+        "entity_id": "e5",
+        "name": "বেঙ্গল রেজিমেন্ট",
+        "entity_type": "ORGANIZATION",
+        "page_id": "p018",
+        "chunk_id": "p018_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "বেঙ্গল রেজিমেন্টের",
+        "aliases": [
+          "বেঙ্গল রেজিমেন্ট"
+        ]
+      },
+      {
+        "entity_id": "e3",
+        "name": "পরিকল্পনা সেল",
+        "entity_type": "ORGANIZATION",
+        "page_id": "p018",
+        "chunk_id": "p018_c002",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "পরিকল্পনা সেল",
+        "aliases": [
+          "পরিকল্পনা সেল"
+        ]
+      },
+      {
+        "entity_id": "e6",
+        "name": "পুলিশ",
+        "entity_type": "ORGANIZATION",
+        "page_id": "p018",
+        "chunk_id": "p018_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "পুলিশ",
+        "aliases": [
+          "পুলিশ"
+        ]
+      },
+      {
+        "entity_id": "e4",
+        "name": "পাকিস্তান সরকার",
+        "entity_type": "ORGANIZATION",
+        "page_id": "p018",
+        "chunk_id": "p018_c002",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "পাকিস্তান সরকারের",
+        "aliases": [
+          "পাকিস্তান সরকার"
+        ]
+      },
+      {
+        "entity_id": "e2",
+        "name": "মুজিবনগর সরকার",
+        "entity_type": "ORGANIZATION",
+        "page_id": "p018",
+        "chunk_id": "p018_c002",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "মুজিবনগর সরকারের",
+        "aliases": [
+          "মুজিবনগর সরকার"
+        ]
+      },
+      {
+        "entity_id": "e2",
+        "name": "ইপিআর",
+        "entity_type": "ORGANIZATION",
+        "page_id": "p018",
+        "chunk_id": "p018_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "ইপিআর",
+        "aliases": [
+          "ইপিআর"
+        ]
+      },
+      {
+        "entity_id": "e7",
+        "name": "আনসার",
+        "entity_type": "ORGANIZATION",
+        "page_id": "p018",
+        "chunk_id": "p018_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "আনসার",
+        "aliases": [
+          "আনসার"
+        ]
+      },
+      {
+        "entity_id": "e3",
+        "name": "১৯৭১ সালের ২৫শে মার্চ",
+        "entity_type": "DATE/PERIOD",
+        "page_id": "p018",
+        "chunk_id": "p018_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "১৯৭১ সালের ২৫শে মার্চ",
+        "aliases": [
+          "১৯৭১ সালের ২৫শে মার্চ"
+        ]
+      },
+      {
+        "entity_id": "e16",
+        "name": "১৯৭১ সালের ২৬শে মার্চ",
+        "entity_type": "DATE/PERIOD",
+        "page_id": "p018",
+        "chunk_id": "p018_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "১৯৭১ সালের ২৬শে মার্চ",
+        "aliases": [
+          "১৯৭১ সালের ২৬শে মার্চ"
+        ]
+      },
+      {
+        "entity_id": "e9",
+        "name": "১৯৪৮- ১৯৫২ সাল",
+        "entity_type": "DATE/PERIOD",
+        "page_id": "p018",
+        "chunk_id": "p018_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "১৯৪৮- ১৯৫২ সালের",
+        "aliases": [
+          "১৯৪৮- ১৯৫২ সাল"
+        ]
+      },
+      {
+        "entity_id": "e5",
+        "name": "২০২৬",
+        "entity_type": "DATE/PERIOD",
+        "page_id": "p018",
+        "chunk_id": "p018_c002",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "২০২৬",
+        "aliases": [
+          "২০২৬"
+        ]
+      },
+      {
+        "entity_id": "e10",
+        "name": "১৯৬২ ও ১৯৬৪ সালের শিক্ষা কমিশন রিপোর্টের বিরুদ্ধে আন্দোলন",
+        "entity_type": "EVENT",
+        "page_id": "p018",
+        "chunk_id": "p018_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "১৯৬২ ও ১৯৬৪ সালের শিক্ষা কমিশন রিপোর্টের বিরুদ্ধে\nআন্দোলন",
+        "aliases": [
+          "১৯৬২ ও ১৯৬৪ সালের শিক্ষা কমিশন রিপোর্টের বিরুদ্ধে আন্দোলন"
+        ]
+      },
+      {
+        "entity_id": "e11",
+        "name": "১৯৬৬ সালে ছয় দফার আন্দোলন",
+        "entity_type": "EVENT",
+        "page_id": "p018",
+        "chunk_id": "p018_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "১৯৬৬ সালে ছয় দফার আন্দোলন",
+        "aliases": [
+          "১৯৬৬ সালে ছয় দফার আন্দোলন"
+        ]
+      },
+      {
+        "entity_id": "e1",
+        "name": "১৯৭১ সালের মুক্তিযুদ্ধ",
+        "entity_type": "EVENT",
+        "page_id": "p018",
+        "chunk_id": "p018_c002",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "১৯৭১ সালের মুক্তিযুদ্ধে",
+        "aliases": [
+          "১৯৭১ সালের মুক্তিযুদ্ধ"
+        ]
+      },
+      {
+        "entity_id": "e12",
+        "name": "উনসন্তরের গণঅ্ঞুথান",
+        "entity_type": "EVENT",
+        "page_id": "p018",
+        "chunk_id": "p018_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "উনসন্তরের গণঅ্ঞুথান",
+        "aliases": [
+          "উনসন্তরের গণঅ্ঞুথান"
+        ]
+      },
+      {
+        "entity_id": "e13",
+        "name": "১৯৭০-এর নির্বাচন",
+        "entity_type": "EVENT",
+        "page_id": "p018",
+        "chunk_id": "p018_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "১৯৭০-এর নির্বাচন",
+        "aliases": [
+          "১৯৭০-এর নির্বাচন"
+        ]
+      },
+      {
+        "entity_id": "e15",
+        "name": "অসহযোগ আন্দোলন",
+        "entity_type": "EVENT",
+        "page_id": "p018",
+        "chunk_id": "p018_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "অসহযোগ আন্দোলন",
+        "aliases": [
+          "অসহযোগ আন্দোলন"
+        ]
+      },
+      {
+        "entity_id": "e8",
+        "name": "ভাষা আন্দোলন",
+        "entity_type": "EVENT",
+        "page_id": "p018",
+        "chunk_id": "p018_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "ভাষা আন্দোলন",
+        "aliases": [
+          "ভাষা আন্দোলন"
+        ]
+      },
+      {
+        "entity_id": "e4",
+        "name": "মুক্তিযুদ্ধ",
+        "entity_type": "EVENT",
+        "page_id": "p018",
+        "chunk_id": "p018_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "মুক্তিযুদ্ধ",
+        "aliases": [
+          "মুক্তিযুদ্ধ"
+        ]
+      },
+      {
+        "entity_id": "e14",
+        "name": "বঙ্গবন্ধু",
+        "entity_type": "PERSON",
+        "page_id": "p018",
+        "chunk_id": "p018_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "বঙ্গবন্ধুর",
+        "aliases": [
+          "বঙ্গবন্ধু"
+        ]
+      },
+      {
+        "entity_id": "e6",
+        "name": "পেশাজীবী",
+        "entity_type": "PERSON",
+        "page_id": "p018",
+        "chunk_id": "p018_c002",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "পেশাজীবীদের",
+        "aliases": [
+          "পেশাজীবী"
+        ]
+      },
+      {
+        "entity_id": "e17",
+        "name": "ভারত",
+        "entity_type": "LOCATION",
+        "page_id": "p018",
+        "chunk_id": "p018_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "ভারত",
+        "aliases": [
+          "ভারত"
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "relation_id": "r1",
+        "head_text": "ভাষা আন্দোলন",
+        "head_type": "EVENT",
+        "relation_type": "occurred_on",
+        "tail_text": "১৯৪৮- ১৯৫২ সাল",
+        "tail_type": "DATE/PERIOD",
+        "page_id": "p018",
+        "chunk_id": "p018_c001",
+        "evidence_span": "১৯৪৮- ১৯৫২ সালের ভাষা আন্দোলন"
+      },
+      {
+        "relation_id": "r2",
+        "head_text": "বঙ্গবন্ধু",
+        "head_type": "PERSON",
+        "relation_type": "participated_in",
+        "tail_text": "অসহযোগ আন্দোলন",
+        "tail_type": "EVENT",
+        "page_id": "p018",
+        "chunk_id": "p018_c001",
+        "evidence_span": "বঙ্গবন্ধুর অসহযোগ আন্দোলন"
+      },
+      {
+        "relation_id": "r1",
+        "head_text": "পরিকল্পনা সেল",
+        "head_type": "PERSON",
+        "relation_type": "member_of",
+        "tail_text": "মুজিবনগর সরকার",
+        "tail_type": "ORGANIZATION",
+        "page_id": "p018",
+        "chunk_id": "p018_c002",
+        "evidence_span": "পেশাজীবীরা মুজিবনগর সরকারের অধীনে পরিকল্পনা সেল গঠন করে"
+      }
+    ],
+    "events": [
+      {
+        "event_id": "ev1",
+        "event_type": "MILITARY ATTACK",
+        "trigger_name": "আক্রমণ",
+        "participants": [
+          {
+            "name": "পাকিন্তানি সেনাবাহিনী",
+            "entity_type": "ORGANIZATION",
+            "role": "Attacker"
+          }
+        ],
+        "location": "",
+        "date": "১৯৭১ সালের ২৫শে মার্চ",
+        "causes": [],
+        "consequences": [],
+        "page_id": "p018",
+        "chunk_id": "p018_c001",
+        "evidence_span": "১৯৭১ সালের ২৫শে মার্চ নিরস্ত্র জনগণের ওপর পাকিস্তানি সেনাবাহিনী আক্রমণ চালালে"
+      },
+      {
+        "event_id": "ev2",
+        "event_type": "LIBERATION WAR",
+        "trigger_name": "মুক্তিযুদ্ধ",
+        "participants": [
+          {
+            "name": "বেঙ্গল রেজিমেন্ট",
+            "entity_type": "ORGANIZATION",
+            "role": "Participant"
+          },
+          {
+            "name": "ইপিআর",
+            "entity_type": "ORGANIZATION",
+            "role": "Participant"
+          },
+          {
+            "name": "পুলিশ",
+            "entity_type": "ORGANIZATION",
+            "role": "Participant"
+          },
+          {
+            "name": "আনসার",
+            "entity_type": "ORGANIZATION",
+            "role": "Participant"
+          }
+        ],
+        "location": "বাংলাদেশ",
+        "date": "১৯৭১",
+        "causes": [],
+        "consequences": [],
+        "page_id": "p018",
+        "chunk_id": "p018_c001",
+        "evidence_span": "মুক্তিযুদ্ধে বেঙ্গল রেজিমেন্টের সৈনিক, ইপিআর, পুলিশ, আনসার, কৃষক, শ্রমিক, ছাত্র-ছাত্রীসহ বিভিন্ন পেশার মানুষ অংশগ্রহণ করে।"
+      },
+      {
+        "event_id": "ev1",
+        "event_type": "WAR",
+        "trigger_name": "মুক্তিযুদ্ধ",
+        "participants": [
+          {
+            "name": "পেশাজীবী",
+            "entity_type": "PERSON",
+            "role": "participant"
+          }
+        ],
+        "location": "",
+        "date": "১৯৭১",
+        "causes": [],
+        "consequences": [],
+        "page_id": "p018",
+        "chunk_id": "p018_c002",
+        "evidence_span": "১৯৭১ সালের মুক্তিযুদ্ধে এদের ভূমিকা ছিল অনন্য ও গৌরবদীপ্ত। পেশাজীবীদের বড়ো অংশ প্রত্যক্ষ বা পরোক্ষভাবে মুক্তিযুদ্ধে অংশ নেন।"
+      }
+    ]
+  }
+}

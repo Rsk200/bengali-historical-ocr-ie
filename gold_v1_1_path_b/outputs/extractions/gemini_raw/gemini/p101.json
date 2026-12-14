@@ -1,0 +1,79 @@
+{
+  "page_id": "p101",
+  "source_name": "gemini_raw",
+  "model_name": "gemini",
+  "split": "test",
+  "chunk_count": 2,
+  "entities": [
+    {
+      "entity_id": "e1",
+      "name": "ফাইনার",
+      "entity_type": "PERSON",
+      "page_id": "p101",
+      "chunk_id": "p101_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "অধ্যাপক ফাইনার (Finer)"
+    },
+    {
+      "entity_id": "e1",
+      "name": "২০২৩",
+      "entity_type": "DATE/PERIOD",
+      "page_id": "p101",
+      "chunk_id": "p101_c002",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "২০২৩"
+    }
+  ],
+  "relations": [],
+  "events": [],
+  "chunk_metadata": [
+    {
+      "attempts": 1,
+      "latency_sec": 5.44,
+      "status": "SUCCESS",
+      "ungrounded_count": 0,
+      "unsupported_item_rate": 0.0
+    },
+    {
+      "attempts": 1,
+      "latency_sec": 5.188,
+      "status": "SUCCESS",
+      "ungrounded_count": 0,
+      "unsupported_item_rate": 0.0
+    }
+  ],
+  "postprocessed_kg": {
+    "entities": [
+      {
+        "entity_id": "e1",
+        "name": "ফাইনার",
+        "entity_type": "PERSON",
+        "page_id": "p101",
+        "chunk_id": "p101_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "অধ্যাপক ফাইনার (Finer)",
+        "aliases": [
+          "ফাইনার"
+        ]
+      },
+      {
+        "entity_id": "e1",
+        "name": "২০২৩",
+        "entity_type": "DATE/PERIOD",
+        "page_id": "p101",
+        "chunk_id": "p101_c002",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "২০২৩",
+        "aliases": [
+          "২০২৩"
+        ]
+      }
+    ],
+    "relations": [],
+    "events": []
+  }
+}

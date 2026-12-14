@@ -1,0 +1,1052 @@
+{
+  "page_id": "p110",
+  "source_name": "tesseract_raw",
+  "model_name": "gemini",
+  "split": "test",
+  "chunk_count": 1,
+  "entities": [
+    {
+      "entity_id": "e1",
+      "name": "জাতিসংঘ",
+      "entity_type": "ORGANIZATION",
+      "page_id": "p110",
+      "chunk_id": "p110_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "জাতিসংঘ"
+    },
+    {
+      "entity_id": "e2",
+      "name": "১৯৪৮ সাল",
+      "entity_type": "DATE/PERIOD",
+      "page_id": "p110",
+      "chunk_id": "p110_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "১৯৪৮ সালে"
+    },
+    {
+      "entity_id": "e3",
+      "name": "মানবাধিকারের সর্বজনীন ঘোষণাপত্র",
+      "entity_type": "DOCUMENT/TREATY/LAW",
+      "page_id": "p110",
+      "chunk_id": "p110_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "মানবাধিকারের সর্বজনীন ঘোষণাপত্র"
+    },
+    {
+      "entity_id": "e4",
+      "name": "১৯৪৯",
+      "entity_type": "DATE/PERIOD",
+      "page_id": "p110",
+      "chunk_id": "p110_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "১৯৪৯"
+    },
+    {
+      "entity_id": "e5",
+      "name": "আন্তর্জাতিক শ্রম সংস্থা",
+      "entity_type": "ORGANIZATION",
+      "page_id": "p110",
+      "chunk_id": "p110_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "আন্তর্জাতিক শ্রম সঞ্তথা"
+    },
+    {
+      "entity_id": "e6",
+      "name": "১৯৫১",
+      "entity_type": "DATE/PERIOD",
+      "page_id": "p110",
+      "chunk_id": "p110_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "১৯৫১"
+    },
+    {
+      "entity_id": "e7",
+      "name": "১৯৫২",
+      "entity_type": "DATE/PERIOD",
+      "page_id": "p110",
+      "chunk_id": "p110_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "১৯৫২"
+    },
+    {
+      "entity_id": "e8",
+      "name": "১৯৫৭",
+      "entity_type": "DATE/PERIOD",
+      "page_id": "p110",
+      "chunk_id": "p110_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "১৯৫৭"
+    },
+    {
+      "entity_id": "e9",
+      "name": "১৯৬০",
+      "entity_type": "DATE/PERIOD",
+      "page_id": "p110",
+      "chunk_id": "p110_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "১৯৬০"
+    },
+    {
+      "entity_id": "e10",
+      "name": "১৯৬২",
+      "entity_type": "DATE/PERIOD",
+      "page_id": "p110",
+      "chunk_id": "p110_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "১৯৬২"
+    },
+    {
+      "entity_id": "e11",
+      "name": "১৯৭৫",
+      "entity_type": "DATE/PERIOD",
+      "page_id": "p110",
+      "chunk_id": "p110_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "১৯৭৫"
+    },
+    {
+      "entity_id": "e12",
+      "name": "মেক্সিকো",
+      "entity_type": "LOCATION",
+      "page_id": "p110",
+      "chunk_id": "p110_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "মেক্সিকোতে"
+    },
+    {
+      "entity_id": "e13",
+      "name": "১৯৭৬-১৯৮৫",
+      "entity_type": "DATE/PERIOD",
+      "page_id": "p110",
+      "chunk_id": "p110_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "১৯৭৬-১৯৮৫"
+    },
+    {
+      "entity_id": "e14",
+      "name": "১৯৭৯",
+      "entity_type": "DATE/PERIOD",
+      "page_id": "p110",
+      "chunk_id": "p110_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "১৯৭৯"
+    },
+    {
+      "entity_id": "e15",
+      "name": "সিডও",
+      "entity_type": "DOCUMENT/TREATY/LAW",
+      "page_id": "p110",
+      "chunk_id": "p110_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "সিডও"
+    },
+    {
+      "entity_id": "e16",
+      "name": "১৯৮১",
+      "entity_type": "DATE/PERIOD",
+      "page_id": "p110",
+      "chunk_id": "p110_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "১৯৮১ সালে"
+    },
+    {
+      "entity_id": "e17",
+      "name": "১৯৮০",
+      "entity_type": "DATE/PERIOD",
+      "page_id": "p110",
+      "chunk_id": "p110_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "১৯৮০"
+    },
+    {
+      "entity_id": "e18",
+      "name": "ডেনমার্ক",
+      "entity_type": "LOCATION",
+      "page_id": "p110",
+      "chunk_id": "p110_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "ডেনমার্কের"
+    },
+    {
+      "entity_id": "e19",
+      "name": "কোপেনহেগেন",
+      "entity_type": "LOCATION",
+      "page_id": "p110",
+      "chunk_id": "p110_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "কোপেনহেগেনে"
+    },
+    {
+      "entity_id": "e20",
+      "name": "১৯৮৫",
+      "entity_type": "DATE/PERIOD",
+      "page_id": "p110",
+      "chunk_id": "p110_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "১৯৮৫"
+    },
+    {
+      "entity_id": "e21",
+      "name": "কেনিয়া",
+      "entity_type": "LOCATION",
+      "page_id": "p110",
+      "chunk_id": "p110_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "কেনিয়ার"
+    },
+    {
+      "entity_id": "e22",
+      "name": "নাইরোবি",
+      "entity_type": "LOCATION",
+      "page_id": "p110",
+      "chunk_id": "p110_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "নাইরোবিতে"
+    },
+    {
+      "entity_id": "e23",
+      "name": "১৯৯২",
+      "entity_type": "DATE/PERIOD",
+      "page_id": "p110",
+      "chunk_id": "p110_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "১৯৯২"
+    },
+    {
+      "entity_id": "e24",
+      "name": "রিও ডি জেনেরো",
+      "entity_type": "LOCATION",
+      "page_id": "p110",
+      "chunk_id": "p110_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "রিও ডি জেনেরোতে"
+    },
+    {
+      "entity_id": "e25",
+      "name": "১৯৯৩",
+      "entity_type": "DATE/PERIOD",
+      "page_id": "p110",
+      "chunk_id": "p110_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "১৯৯৩"
+    },
+    {
+      "entity_id": "e26",
+      "name": "অস্ট্রিয়া",
+      "entity_type": "LOCATION",
+      "page_id": "p110",
+      "chunk_id": "p110_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "অস্ট্রিয়ার"
+    },
+    {
+      "entity_id": "e27",
+      "name": "ভিয়েনা",
+      "entity_type": "LOCATION",
+      "page_id": "p110",
+      "chunk_id": "p110_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "ভিয়েনা"
+    },
+    {
+      "entity_id": "e28",
+      "name": "১৯৯৫",
+      "entity_type": "DATE/PERIOD",
+      "page_id": "p110",
+      "chunk_id": "p110_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "১৯৯৫"
+    },
+    {
+      "entity_id": "e29",
+      "name": "বেইজিং",
+      "entity_type": "LOCATION",
+      "page_id": "p110",
+      "chunk_id": "p110_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "বেইজিং"
+    },
+    {
+      "entity_id": "e30",
+      "name": "২০০০",
+      "entity_type": "DATE/PERIOD",
+      "page_id": "p110",
+      "chunk_id": "p110_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "২০০০"
+    },
+    {
+      "entity_id": "e31",
+      "name": "নিউইয়র্ক",
+      "entity_type": "LOCATION",
+      "page_id": "p110",
+      "chunk_id": "p110_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "নিউইয়র্কে"
+    },
+    {
+      "entity_id": "e32",
+      "name": "২০০৫",
+      "entity_type": "DATE/PERIOD",
+      "page_id": "p110",
+      "chunk_id": "p110_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "২০০৫"
+    },
+    {
+      "entity_id": "e33",
+      "name": "বাংলাদেশ",
+      "entity_type": "LOCATION",
+      "page_id": "p110",
+      "chunk_id": "p110_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "বাংলাদেশ"
+    },
+    {
+      "entity_id": "e34",
+      "name": "১৯৮৪",
+      "entity_type": "DATE/PERIOD",
+      "page_id": "p110",
+      "chunk_id": "p110_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "১৯৮৪ সালে"
+    }
+  ],
+  "relations": [
+    {
+      "relation_id": "r1",
+      "head_text": "মানবাধিকারের সর্বজনীন ঘোষণাপত্র",
+      "head_type": "DOCUMENT/TREATY/LAW",
+      "relation_type": "occurred_on",
+      "tail_text": "১৯৪৮ সাল",
+      "tail_type": "DATE/PERIOD",
+      "page_id": "p110",
+      "chunk_id": "p110_c001",
+      "evidence_span": "১৯৪৮ সালে মানবাধিকারের সর্বজনীন ঘোষণাপত্র"
+    },
+    {
+      "relation_id": "r2",
+      "head_text": "কোপেনহেগেন",
+      "head_type": "LOCATION",
+      "relation_type": "located_in",
+      "tail_text": "ডেনমার্ক",
+      "tail_type": "LOCATION",
+      "page_id": "p110",
+      "chunk_id": "p110_c001",
+      "evidence_span": "ডেনমার্কের রাজধানী কোপেনহেগেনে"
+    },
+    {
+      "relation_id": "r3",
+      "head_text": "নাইরোবি",
+      "head_type": "LOCATION",
+      "relation_type": "located_in",
+      "tail_text": "কেনিয়া",
+      "tail_type": "LOCATION",
+      "page_id": "p110",
+      "chunk_id": "p110_c001",
+      "evidence_span": "কেনিয়ার রাজধানী নাইরোবিতে"
+    },
+    {
+      "relation_id": "r4",
+      "head_text": "ভিয়েনা",
+      "head_type": "LOCATION",
+      "relation_type": "located_in",
+      "tail_text": "অস্ট্রিয়া",
+      "tail_type": "LOCATION",
+      "page_id": "p110",
+      "chunk_id": "p110_c001",
+      "evidence_span": "অস্ট্রিয়ার ভিয়েনা"
+    }
+  ],
+  "events": [
+    {
+      "event_id": "ev1",
+      "event_type": "CONFERENCE",
+      "trigger_name": "প্রথম বিশ্ব নারী সম্মেলন",
+      "participants": [
+        {
+          "name": "জাতিসংঘ",
+          "entity_type": "ORGANIZATION",
+          "role": "organizer"
+        }
+      ],
+      "location": "মেক্সিকো",
+      "date": "১৯৭৫",
+      "causes": [],
+      "consequences": [],
+      "page_id": "p110",
+      "chunk_id": "p110_c001",
+      "evidence_span": "১৯৭৫- প্রথম বিশ্ব নারী সম্মেলন, মেক্সিকোতে অনুষ্ঠিত হয়।"
+    },
+    {
+      "event_id": "ev2",
+      "event_type": "CONFERENCE",
+      "trigger_name": "দ্বিতীয় বিশ্ব নারী সম্মেলন",
+      "participants": [
+        {
+          "name": "জাতিসংঘ",
+          "entity_type": "ORGANIZATION",
+          "role": "organizer"
+        }
+      ],
+      "location": "কোপেনহেগেন",
+      "date": "১৯৮০",
+      "causes": [],
+      "consequences": [],
+      "page_id": "p110",
+      "chunk_id": "p110_c001",
+      "evidence_span": "১৯৮০- দ্বিতীয় বিশ্ব নারী সম্মেলন ডেনমার্কের রাজধানী কোপেনহেগেনে অনুষ্ঠিত হয়"
+    },
+    {
+      "event_id": "ev3",
+      "event_type": "CONFERENCE",
+      "trigger_name": "তৃতীয় বিশ্ব নারী সম্মেলন",
+      "participants": [
+        {
+          "name": "জাতিসংঘ",
+          "entity_type": "ORGANIZATION",
+          "role": "organizer"
+        }
+      ],
+      "location": "নাইরোবি",
+      "date": "১৯৮৫",
+      "causes": [],
+      "consequences": [],
+      "page_id": "p110",
+      "chunk_id": "p110_c001",
+      "evidence_span": "১৯৮৫ - তৃতীয় বিশ্ব নারী সম্মেলন কেনিয়ার রাজধানী নাইরোবিতে অনুষ্ঠিত হয়।"
+    },
+    {
+      "event_id": "ev4",
+      "event_type": "CONFERENCE",
+      "trigger_name": "চতুর্থ বিশ্ব নারী সম্মেলন",
+      "participants": [
+        {
+          "name": "জাতিসংঘ",
+          "entity_type": "ORGANIZATION",
+          "role": "organizer"
+        }
+      ],
+      "location": "বেইজিং",
+      "date": "১৯৯৫",
+      "causes": [],
+      "consequences": [],
+      "page_id": "p110",
+      "chunk_id": "p110_c001",
+      "evidence_span": "১৯৯৫- চতুর্থ বিশ্ব নারী সম্মেলন, বেইজিং।"
+    }
+  ],
+  "chunk_metadata": [
+    {
+      "attempts": 2,
+      "latency_sec": 10.491,
+      "status": "SUCCESS",
+      "ungrounded_count": 1,
+      "unsupported_item_rate": 0.0238
+    }
+  ],
+  "postprocessed_kg": {
+    "entities": [
+      {
+        "entity_id": "e5",
+        "name": "আন্তর্জাতিক শ্রম সংস্থা",
+        "entity_type": "ORGANIZATION",
+        "page_id": "p110",
+        "chunk_id": "p110_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "আন্তর্জাতিক শ্রম সঞ্তথা",
+        "aliases": [
+          "আন্তর্জাতিক শ্রম সংস্থা"
+        ]
+      },
+      {
+        "entity_id": "e1",
+        "name": "জাতিসংঘ",
+        "entity_type": "ORGANIZATION",
+        "page_id": "p110",
+        "chunk_id": "p110_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "জাতিসংঘ",
+        "aliases": [
+          "জাতিসংঘ"
+        ]
+      },
+      {
+        "entity_id": "e13",
+        "name": "১৯৭৬-১৯৮৫",
+        "entity_type": "DATE/PERIOD",
+        "page_id": "p110",
+        "chunk_id": "p110_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "১৯৭৬-১৯৮৫",
+        "aliases": [
+          "১৯৭৬-১৯৮৫"
+        ]
+      },
+      {
+        "entity_id": "e2",
+        "name": "১৯৪৮ সাল",
+        "entity_type": "DATE/PERIOD",
+        "page_id": "p110",
+        "chunk_id": "p110_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "১৯৪৮ সালে",
+        "aliases": [
+          "১৯৪৮ সাল"
+        ]
+      },
+      {
+        "entity_id": "e4",
+        "name": "১৯৪৯",
+        "entity_type": "DATE/PERIOD",
+        "page_id": "p110",
+        "chunk_id": "p110_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "১৯৪৯",
+        "aliases": [
+          "১৯৪৯"
+        ]
+      },
+      {
+        "entity_id": "e6",
+        "name": "১৯৫১",
+        "entity_type": "DATE/PERIOD",
+        "page_id": "p110",
+        "chunk_id": "p110_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "১৯৫১",
+        "aliases": [
+          "১৯৫১"
+        ]
+      },
+      {
+        "entity_id": "e7",
+        "name": "১৯৫২",
+        "entity_type": "DATE/PERIOD",
+        "page_id": "p110",
+        "chunk_id": "p110_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "১৯৫২",
+        "aliases": [
+          "১৯৫২"
+        ]
+      },
+      {
+        "entity_id": "e8",
+        "name": "১৯৫৭",
+        "entity_type": "DATE/PERIOD",
+        "page_id": "p110",
+        "chunk_id": "p110_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "১৯৫৭",
+        "aliases": [
+          "১৯৫৭"
+        ]
+      },
+      {
+        "entity_id": "e9",
+        "name": "১৯৬০",
+        "entity_type": "DATE/PERIOD",
+        "page_id": "p110",
+        "chunk_id": "p110_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "১৯৬০",
+        "aliases": [
+          "১৯৬০"
+        ]
+      },
+      {
+        "entity_id": "e10",
+        "name": "১৯৬২",
+        "entity_type": "DATE/PERIOD",
+        "page_id": "p110",
+        "chunk_id": "p110_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "১৯৬২",
+        "aliases": [
+          "১৯৬২"
+        ]
+      },
+      {
+        "entity_id": "e11",
+        "name": "১৯৭৫",
+        "entity_type": "DATE/PERIOD",
+        "page_id": "p110",
+        "chunk_id": "p110_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "১৯৭৫",
+        "aliases": [
+          "১৯৭৫"
+        ]
+      },
+      {
+        "entity_id": "e14",
+        "name": "১৯৭৯",
+        "entity_type": "DATE/PERIOD",
+        "page_id": "p110",
+        "chunk_id": "p110_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "১৯৭৯",
+        "aliases": [
+          "১৯৭৯"
+        ]
+      },
+      {
+        "entity_id": "e16",
+        "name": "১৯৮১",
+        "entity_type": "DATE/PERIOD",
+        "page_id": "p110",
+        "chunk_id": "p110_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "১৯৮১ সালে",
+        "aliases": [
+          "১৯৮১"
+        ]
+      },
+      {
+        "entity_id": "e17",
+        "name": "১৯৮০",
+        "entity_type": "DATE/PERIOD",
+        "page_id": "p110",
+        "chunk_id": "p110_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "১৯৮০",
+        "aliases": [
+          "১৯৮০"
+        ]
+      },
+      {
+        "entity_id": "e20",
+        "name": "১৯৮৫",
+        "entity_type": "DATE/PERIOD",
+        "page_id": "p110",
+        "chunk_id": "p110_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "১৯৮৫",
+        "aliases": [
+          "১৯৮৫"
+        ]
+      },
+      {
+        "entity_id": "e23",
+        "name": "১৯৯২",
+        "entity_type": "DATE/PERIOD",
+        "page_id": "p110",
+        "chunk_id": "p110_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "১৯৯২",
+        "aliases": [
+          "১৯৯২"
+        ]
+      },
+      {
+        "entity_id": "e25",
+        "name": "১৯৯৩",
+        "entity_type": "DATE/PERIOD",
+        "page_id": "p110",
+        "chunk_id": "p110_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "১৯৯৩",
+        "aliases": [
+          "১৯৯৩"
+        ]
+      },
+      {
+        "entity_id": "e28",
+        "name": "১৯৯৫",
+        "entity_type": "DATE/PERIOD",
+        "page_id": "p110",
+        "chunk_id": "p110_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "১৯৯৫",
+        "aliases": [
+          "১৯৯৫"
+        ]
+      },
+      {
+        "entity_id": "e30",
+        "name": "২০০০",
+        "entity_type": "DATE/PERIOD",
+        "page_id": "p110",
+        "chunk_id": "p110_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "২০০০",
+        "aliases": [
+          "২০০০"
+        ]
+      },
+      {
+        "entity_id": "e32",
+        "name": "২০০৫",
+        "entity_type": "DATE/PERIOD",
+        "page_id": "p110",
+        "chunk_id": "p110_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "২০০৫",
+        "aliases": [
+          "২০০৫"
+        ]
+      },
+      {
+        "entity_id": "e34",
+        "name": "১৯৮৪",
+        "entity_type": "DATE/PERIOD",
+        "page_id": "p110",
+        "chunk_id": "p110_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "১৯৮৪ সালে",
+        "aliases": [
+          "১৯৮৪"
+        ]
+      },
+      {
+        "entity_id": "e15",
+        "name": "সিডও",
+        "entity_type": "DOCUMENT/TREATY/LAW",
+        "page_id": "p110",
+        "chunk_id": "p110_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "সিডও",
+        "aliases": [
+          "সিডও"
+        ]
+      },
+      {
+        "entity_id": "e3",
+        "name": "মানবাধিকারের সর্বজনীন ঘোষণাপত্র",
+        "entity_type": "DOCUMENT/TREATY/LAW",
+        "page_id": "p110",
+        "chunk_id": "p110_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "মানবাধিকারের সর্বজনীন ঘোষণাপত্র",
+        "aliases": [
+          "মানবাধিকারের সর্বজনীন ঘোষণাপত্র"
+        ]
+      },
+      {
+        "entity_id": "e24",
+        "name": "রিও ডি জেনেরো",
+        "entity_type": "LOCATION",
+        "page_id": "p110",
+        "chunk_id": "p110_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "রিও ডি জেনেরোতে",
+        "aliases": [
+          "রিও ডি জেনেরো"
+        ]
+      },
+      {
+        "entity_id": "e19",
+        "name": "কোপেনহেগেন",
+        "entity_type": "LOCATION",
+        "page_id": "p110",
+        "chunk_id": "p110_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "কোপেনহেগেনে",
+        "aliases": [
+          "কোপেনহেগেন"
+        ]
+      },
+      {
+        "entity_id": "e26",
+        "name": "অস্ট্রিয়া",
+        "entity_type": "LOCATION",
+        "page_id": "p110",
+        "chunk_id": "p110_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "অস্ট্রিয়ার",
+        "aliases": [
+          "অস্ট্রিয়া"
+        ]
+      },
+      {
+        "entity_id": "e12",
+        "name": "মেক্সিকো",
+        "entity_type": "LOCATION",
+        "page_id": "p110",
+        "chunk_id": "p110_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "মেক্সিকোতে",
+        "aliases": [
+          "মেক্সিকো"
+        ]
+      },
+      {
+        "entity_id": "e18",
+        "name": "ডেনমার্ক",
+        "entity_type": "LOCATION",
+        "page_id": "p110",
+        "chunk_id": "p110_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "ডেনমার্কের",
+        "aliases": [
+          "ডেনমার্ক"
+        ]
+      },
+      {
+        "entity_id": "e31",
+        "name": "নিউইয়র্ক",
+        "entity_type": "LOCATION",
+        "page_id": "p110",
+        "chunk_id": "p110_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "নিউইয়র্কে",
+        "aliases": [
+          "নিউইয়র্ক"
+        ]
+      },
+      {
+        "entity_id": "e33",
+        "name": "বাংলাদেশ",
+        "entity_type": "LOCATION",
+        "page_id": "p110",
+        "chunk_id": "p110_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "বাংলাদেশ",
+        "aliases": [
+          "বাংলাদেশ"
+        ]
+      },
+      {
+        "entity_id": "e22",
+        "name": "নাইরোবি",
+        "entity_type": "LOCATION",
+        "page_id": "p110",
+        "chunk_id": "p110_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "নাইরোবিতে",
+        "aliases": [
+          "নাইরোবি"
+        ]
+      },
+      {
+        "entity_id": "e21",
+        "name": "কেনিয়া",
+        "entity_type": "LOCATION",
+        "page_id": "p110",
+        "chunk_id": "p110_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "কেনিয়ার",
+        "aliases": [
+          "কেনিয়া"
+        ]
+      },
+      {
+        "entity_id": "e27",
+        "name": "ভিয়েনা",
+        "entity_type": "LOCATION",
+        "page_id": "p110",
+        "chunk_id": "p110_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "ভিয়েনা",
+        "aliases": [
+          "ভিয়েনা"
+        ]
+      },
+      {
+        "entity_id": "e29",
+        "name": "বেইজিং",
+        "entity_type": "LOCATION",
+        "page_id": "p110",
+        "chunk_id": "p110_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "বেইজিং",
+        "aliases": [
+          "বেইজিং"
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "relation_id": "r1",
+        "head_text": "মানবাধিকারের সর্বজনীন ঘোষণাপত্র",
+        "head_type": "DOCUMENT/TREATY/LAW",
+        "relation_type": "occurred_on",
+        "tail_text": "১৯৪৮ সাল",
+        "tail_type": "DATE/PERIOD",
+        "page_id": "p110",
+        "chunk_id": "p110_c001",
+        "evidence_span": "১৯৪৮ সালে মানবাধিকারের সর্বজনীন ঘোষণাপত্র"
+      },
+      {
+        "relation_id": "r2",
+        "head_text": "কোপেনহেগেন",
+        "head_type": "LOCATION",
+        "relation_type": "located_in",
+        "tail_text": "ডেনমার্ক",
+        "tail_type": "LOCATION",
+        "page_id": "p110",
+        "chunk_id": "p110_c001",
+        "evidence_span": "ডেনমার্কের রাজধানী কোপেনহেগেনে"
+      },
+      {
+        "relation_id": "r3",
+        "head_text": "নাইরোবি",
+        "head_type": "LOCATION",
+        "relation_type": "located_in",
+        "tail_text": "কেনিয়া",
+        "tail_type": "LOCATION",
+        "page_id": "p110",
+        "chunk_id": "p110_c001",
+        "evidence_span": "কেনিয়ার রাজধানী নাইরোবিতে"
+      },
+      {
+        "relation_id": "r4",
+        "head_text": "ভিয়েনা",
+        "head_type": "LOCATION",
+        "relation_type": "located_in",
+        "tail_text": "অস্ট্রিয়া",
+        "tail_type": "LOCATION",
+        "page_id": "p110",
+        "chunk_id": "p110_c001",
+        "evidence_span": "অস্ট্রিয়ার ভিয়েনা"
+      }
+    ],
+    "events": [
+      {
+        "event_id": "ev1",
+        "event_type": "CONFERENCE",
+        "trigger_name": "প্রথম বিশ্ব নারী সম্মেলন",
+        "participants": [
+          {
+            "name": "জাতিসংঘ",
+            "entity_type": "ORGANIZATION",
+            "role": "organizer"
+          }
+        ],
+        "location": "মেক্সিকো",
+        "date": "১৯৭৫",
+        "causes": [],
+        "consequences": [],
+        "page_id": "p110",
+        "chunk_id": "p110_c001",
+        "evidence_span": "১৯৭৫- প্রথম বিশ্ব নারী সম্মেলন, মেক্সিকোতে অনুষ্ঠিত হয়।"
+      },
+      {
+        "event_id": "ev2",
+        "event_type": "CONFERENCE",
+        "trigger_name": "দ্বিতীয় বিশ্ব নারী সম্মেলন",
+        "participants": [
+          {
+            "name": "জাতিসংঘ",
+            "entity_type": "ORGANIZATION",
+            "role": "organizer"
+          }
+        ],
+        "location": "কোপেনহেগেন",
+        "date": "১৯৮০",
+        "causes": [],
+        "consequences": [],
+        "page_id": "p110",
+        "chunk_id": "p110_c001",
+        "evidence_span": "১৯৮০- দ্বিতীয় বিশ্ব নারী সম্মেলন ডেনমার্কের রাজধানী কোপেনহেগেনে অনুষ্ঠিত হয়"
+      },
+      {
+        "event_id": "ev3",
+        "event_type": "CONFERENCE",
+        "trigger_name": "তৃতীয় বিশ্ব নারী সম্মেলন",
+        "participants": [
+          {
+            "name": "জাতিসংঘ",
+            "entity_type": "ORGANIZATION",
+            "role": "organizer"
+          }
+        ],
+        "location": "নাইরোবি",
+        "date": "১৯৮৫",
+        "causes": [],
+        "consequences": [],
+        "page_id": "p110",
+        "chunk_id": "p110_c001",
+        "evidence_span": "১৯৮৫ - তৃতীয় বিশ্ব নারী সম্মেলন কেনিয়ার রাজধানী নাইরোবিতে অনুষ্ঠিত হয়।"
+      },
+      {
+        "event_id": "ev4",
+        "event_type": "CONFERENCE",
+        "trigger_name": "চতুর্থ বিশ্ব নারী সম্মেলন",
+        "participants": [
+          {
+            "name": "জাতিসংঘ",
+            "entity_type": "ORGANIZATION",
+            "role": "organizer"
+          }
+        ],
+        "location": "বেইজিং",
+        "date": "১৯৯৫",
+        "causes": [],
+        "consequences": [],
+        "page_id": "p110",
+        "chunk_id": "p110_c001",
+        "evidence_span": "১৯৯৫- চতুর্থ বিশ্ব নারী সম্মেলন, বেইজিং।"
+      }
+    ]
+  }
+}

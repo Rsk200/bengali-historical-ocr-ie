@@ -1,0 +1,1026 @@
+{
+  "page_id": "p021",
+  "source_name": "gemini_raw",
+  "model_name": "gemini",
+  "split": "test",
+  "chunk_count": 2,
+  "entities": [
+    {
+      "entity_id": "e1",
+      "name": "জর্জ হ্যারিসন",
+      "entity_type": "PERSON",
+      "page_id": "p021",
+      "chunk_id": "p021_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "জর্জ হ্যারিসন"
+    },
+    {
+      "entity_id": "e2",
+      "name": "পণ্ডিত রবি শংকর",
+      "entity_type": "PERSON",
+      "page_id": "p021",
+      "chunk_id": "p021_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "পণ্ডিত রবি শংকর"
+    },
+    {
+      "entity_id": "e3",
+      "name": "আলী আকবর খান",
+      "entity_type": "PERSON",
+      "page_id": "p021",
+      "chunk_id": "p021_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "আলী আকবর খান"
+    },
+    {
+      "entity_id": "e4",
+      "name": "কনসার্ট ফর বাংলাদেশ",
+      "entity_type": "EVENT",
+      "page_id": "p021",
+      "chunk_id": "p021_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "'কনসার্ট ফর বাংলাদেশ'"
+    },
+    {
+      "entity_id": "e5",
+      "name": "নিউইয়র্ক",
+      "entity_type": "LOCATION",
+      "page_id": "p021",
+      "chunk_id": "p021_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "নিউইয়র্ক"
+    },
+    {
+      "entity_id": "e6",
+      "name": "যুক্তরাষ্ট্র",
+      "entity_type": "LOCATION",
+      "page_id": "p021",
+      "chunk_id": "p021_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "যুক্তরাষ্ট্র"
+    },
+    {
+      "entity_id": "e7",
+      "name": "যুক্তরাজ্য",
+      "entity_type": "ORGANIZATION",
+      "page_id": "p021",
+      "chunk_id": "p021_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "ব্রিটিশ সরকার"
+    },
+    {
+      "entity_id": "e8",
+      "name": "লন্ডন",
+      "entity_type": "LOCATION",
+      "page_id": "p021",
+      "chunk_id": "p021_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "লন্ডন"
+    },
+    {
+      "entity_id": "e9",
+      "name": "ইরাক",
+      "entity_type": "LOCATION",
+      "page_id": "p021",
+      "chunk_id": "p021_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "ইরাক"
+    },
+    {
+      "entity_id": "e10",
+      "name": "জাতিসংঘ",
+      "entity_type": "ORGANIZATION",
+      "page_id": "p021",
+      "chunk_id": "p021_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "জাতিসংঘ"
+    },
+    {
+      "entity_id": "e11",
+      "name": "ইয়াহিয়া খান",
+      "entity_type": "PERSON",
+      "page_id": "p021",
+      "chunk_id": "p021_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "ইয়াহিয়া খান"
+    },
+    {
+      "entity_id": "e12",
+      "name": "বিজয় অর্জন",
+      "entity_type": "EVENT",
+      "page_id": "p021",
+      "chunk_id": "p021_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "বিজয় অর্জনের"
+    },
+    {
+      "entity_id": "e13",
+      "name": "১৯৭১ সালের ১৬ই ডিসেম্বর",
+      "entity_type": "DATE/PERIOD",
+      "page_id": "p021",
+      "chunk_id": "p021_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "১৯৭১ সালের ১৬ই ডিসেম্বর"
+    },
+    {
+      "entity_id": "e14",
+      "name": "মুক্তিযুদ্ধ",
+      "entity_type": "EVENT",
+      "page_id": "p021",
+      "chunk_id": "p021_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "বাংলাদেশের মুক্তিযুদ্ধ"
+    },
+    {
+      "entity_id": "e1",
+      "name": "বাংলাদেশ",
+      "entity_type": "LOCATION",
+      "page_id": "p021",
+      "chunk_id": "p021_c002",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "বাংলাদেশের"
+    },
+    {
+      "entity_id": "e2",
+      "name": "১৯৫২",
+      "entity_type": "DATE/PERIOD",
+      "page_id": "p021",
+      "chunk_id": "p021_c002",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "১৯৫২ সালের"
+    },
+    {
+      "entity_id": "e3",
+      "name": "ভাষা আন্দোলন",
+      "entity_type": "EVENT",
+      "page_id": "p021",
+      "chunk_id": "p021_c002",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "ভাষা আন্দোলনের"
+    },
+    {
+      "entity_id": "e4",
+      "name": "পূর্ব বাংলা",
+      "entity_type": "LOCATION",
+      "page_id": "p021",
+      "chunk_id": "p021_c002",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "পূর্ব বাংলার"
+    },
+    {
+      "entity_id": "e5",
+      "name": "১৯৬৯",
+      "entity_type": "DATE/PERIOD",
+      "page_id": "p021",
+      "chunk_id": "p021_c002",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "১৯৬৯ সালে"
+    },
+    {
+      "entity_id": "e6",
+      "name": "গণঅভ্যুত্থান",
+      "entity_type": "EVENT",
+      "page_id": "p021",
+      "chunk_id": "p021_c002",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "গণঅভ্যুত্থানের"
+    },
+    {
+      "entity_id": "e7",
+      "name": "আইয়ুব খান",
+      "entity_type": "PERSON",
+      "page_id": "p021",
+      "chunk_id": "p021_c002",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "আইয়ুব খানের"
+    },
+    {
+      "entity_id": "e8",
+      "name": "১৯৭১",
+      "entity_type": "DATE/PERIOD",
+      "page_id": "p021",
+      "chunk_id": "p021_c002",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "১৯৭১ সালে"
+    },
+    {
+      "entity_id": "e9",
+      "name": "মুক্তিযুদ্ধ",
+      "entity_type": "EVENT",
+      "page_id": "p021",
+      "chunk_id": "p021_c002",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "মুক্তিযুদ্ধের"
+    },
+    {
+      "entity_id": "e10",
+      "name": "১৯৯০",
+      "entity_type": "DATE/PERIOD",
+      "page_id": "p021",
+      "chunk_id": "p021_c002",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "১৯৯০ সালের"
+    },
+    {
+      "entity_id": "e11",
+      "name": "গণঅভ্যুত্থান",
+      "entity_type": "EVENT",
+      "page_id": "p021",
+      "chunk_id": "p021_c002",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "১৯৯০ সালের গণঅভ্যুত্থান"
+    },
+    {
+      "entity_id": "e12",
+      "name": "২০২৪",
+      "entity_type": "DATE/PERIOD",
+      "page_id": "p021",
+      "chunk_id": "p021_c002",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "২০২৪ সালের"
+    },
+    {
+      "entity_id": "e13",
+      "name": "জুলাই গণঅভ্যুত্থান",
+      "entity_type": "EVENT",
+      "page_id": "p021",
+      "chunk_id": "p021_c002",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "জুলাই গণঅভ্যুত্থান"
+    }
+  ],
+  "relations": [
+    {
+      "relation_id": "r1",
+      "head_text": "জর্জ হ্যারিসন",
+      "head_type": "PERSON",
+      "relation_type": "participated_in",
+      "tail_text": "কনসার্ট ফর বাংলাদেশ",
+      "tail_type": "EVENT",
+      "page_id": "p021",
+      "chunk_id": "p021_c001",
+      "evidence_span": "ব্রিটিশ নাগরিক বিখ্যাত সংগীত শিল্পী জর্জ হ্যারিসন পণ্ডিত রবি শংকর ও আলী আকবর খান মুক্তিযুদ্ধের সমর্থনে বিশ্ব জনমত সৃষ্টি ও দানসহায়তা কার্যক্রম পরিচালনার লক্ষ্যে যুক্তরাষ্ট্রের নিউইয়র্ক শহরে 'কনসার্ট ফর বাংলাদেশ' আয়োজন করেন।"
+    },
+    {
+      "relation_id": "r2",
+      "head_text": "পণ্ডিত রবি শংকর",
+      "head_type": "PERSON",
+      "relation_type": "participated_in",
+      "tail_text": "কনসার্ট ফর বাংলাদেশ",
+      "tail_type": "EVENT",
+      "page_id": "p021",
+      "chunk_id": "p021_c001",
+      "evidence_span": "ব্রিটিশ নাগরিক বিখ্যাত সংগীত শিল্পী জর্জ হ্যারিসন পণ্ডিত রবি শংকর ও আলী আকবর খান মুক্তিযুদ্ধের সমর্থনে বিশ্ব জনমত সৃষ্টি ও দানসহায়তা কার্যক্রম পরিচালনার লক্ষ্যে যুক্তরাষ্ট্রের নিউইয়র্ক শহরে 'কনসার্ট ফর বাংলাদেশ' আয়োজন করেন।"
+    },
+    {
+      "relation_id": "r3",
+      "head_text": "আলী আকবর খান",
+      "head_type": "PERSON",
+      "relation_type": "participated_in",
+      "tail_text": "কনসার্ট ফর বাংলাদেশ",
+      "tail_type": "EVENT",
+      "page_id": "p021",
+      "chunk_id": "p021_c001",
+      "evidence_span": "ব্রিটিশ নাগরিক বিখ্যাত সংগীত শিল্পী জর্জ হ্যারিসন পণ্ডিত রবি শংকর ও আলী আকবর খান মুক্তিযুদ্ধের সমর্থনে বিশ্ব জনমত সৃষ্টি ও দানসহায়তা কার্যক্রম পরিচালনার লক্ষ্যে যুক্তরাষ্ট্রের নিউইয়র্ক শহরে 'কনসার্ট ফর বাংলাদেশ' আয়োজন করেন।"
+    },
+    {
+      "relation_id": "r4",
+      "head_text": "কনসার্ট ফর বাংলাদেশ",
+      "head_type": "EVENT",
+      "relation_type": "occurred_at",
+      "tail_text": "নিউইয়র্ক",
+      "tail_type": "LOCATION",
+      "page_id": "p021",
+      "chunk_id": "p021_c001",
+      "evidence_span": "যুক্তরাষ্ট্রের নিউইয়র্ক শহরে 'কনসার্ট ফর বাংলাদেশ' আয়োজন করেন।"
+    },
+    {
+      "relation_id": "r5",
+      "head_text": "বিজয় অর্জন",
+      "head_type": "EVENT",
+      "relation_type": "occurred_on",
+      "tail_text": "১৯৭১ সালের ১৬ই ডিসেম্বর",
+      "tail_type": "DATE/PERIOD",
+      "page_id": "p021",
+      "chunk_id": "p021_c001",
+      "evidence_span": "১৯৭১ সালের ১৬ই ডিসেম্বর বিজয় অর্জনের মধ্য দিয়ে এর পরিসমাপ্তি ঘটে।"
+    },
+    {
+      "relation_id": "r1",
+      "head_text": "ভাষা আন্দোলন",
+      "head_type": "EVENT",
+      "relation_type": "occurred_on",
+      "tail_text": "১৯৫২",
+      "tail_type": "DATE/PERIOD",
+      "page_id": "p021",
+      "chunk_id": "p021_c002",
+      "evidence_span": "১৯৫২ সালের ঐতিহাসিক ভাষা আন্দোলনের"
+    },
+    {
+      "relation_id": "r2",
+      "head_text": "গণঅভ্যুত্থান",
+      "head_type": "EVENT",
+      "relation_type": "occurred_on",
+      "tail_text": "১৯৬৯",
+      "tail_type": "DATE/PERIOD",
+      "page_id": "p021",
+      "chunk_id": "p021_c002",
+      "evidence_span": "১৯৬৯ সালে এই ভূখণ্ডে অভূতপূর্ব গণজাগরণ ঘটে। ফলে ছাত্র-জনতার গণঅভ্যুত্থানের"
+    },
+    {
+      "relation_id": "r3",
+      "head_text": "মুক্তিযুদ্ধ",
+      "head_type": "EVENT",
+      "relation_type": "occurred_on",
+      "tail_text": "১৯৭১",
+      "tail_type": "DATE/PERIOD",
+      "page_id": "p021",
+      "chunk_id": "p021_c002",
+      "evidence_span": "১৯৭১ সালে গৌরবময় মুক্তিযুদ্ধের"
+    },
+    {
+      "relation_id": "r4",
+      "head_text": "গণঅভ্যুত্থান",
+      "head_type": "EVENT",
+      "relation_type": "occurred_on",
+      "tail_text": "১৯৯০",
+      "tail_type": "DATE/PERIOD",
+      "page_id": "p021",
+      "chunk_id": "p021_c002",
+      "evidence_span": "১৯৯০ সালের গণঅভ্যুত্থান"
+    },
+    {
+      "relation_id": "r5",
+      "head_text": "জুলাই গণঅভ্যুত্থান",
+      "head_type": "EVENT",
+      "relation_type": "occurred_on",
+      "tail_text": "২০২৪",
+      "tail_type": "DATE/PERIOD",
+      "page_id": "p021",
+      "chunk_id": "p021_c002",
+      "evidence_span": "২০২৪ সালের জুলাই গণঅভ্যুত্থান"
+    }
+  ],
+  "events": [
+    {
+      "event_id": "ev1",
+      "event_type": "CONCERT",
+      "trigger_name": "কনসার্ট",
+      "participants": [
+        {
+          "name": "জর্জ হ্যারিসন",
+          "entity_type": "PERSON",
+          "role": "Organizer"
+        },
+        {
+          "name": "পণ্ডিত রবি শংকর",
+          "entity_type": "PERSON",
+          "role": "Organizer"
+        },
+        {
+          "name": "আলী আকবর খান",
+          "entity_type": "PERSON",
+          "role": "Organizer"
+        }
+      ],
+      "location": "নিউইয়র্ক",
+      "date": null,
+      "causes": [],
+      "consequences": [],
+      "page_id": "p021",
+      "chunk_id": "p021_c001",
+      "evidence_span": "যুক্তরাষ্ট্রের নিউইয়র্ক শহরে 'কনসার্ট ফর বাংলাদেশ' আয়োজন করেন।"
+    },
+    {
+      "event_id": "ev2",
+      "event_type": "VICTORY",
+      "trigger_name": "বিজয় অর্জন",
+      "participants": [],
+      "location": "বাংলাদেশ",
+      "date": "১৯৭১ সালের ১৬ই ডিসেম্বর",
+      "causes": [],
+      "consequences": [],
+      "page_id": "p021",
+      "chunk_id": "p021_c001",
+      "evidence_span": "১৯৭১ সালের ১৬ই ডিসেম্বর বিজয় অর্জনের মধ্য দিয়ে এর পরিসমাপ্তি ঘটে।"
+    },
+    {
+      "event_id": "ev1",
+      "event_type": "MOVEMENT/PROTEST",
+      "trigger_name": "ভাষা আন্দোলনের",
+      "participants": [],
+      "location": "পূর্ব বাংলার",
+      "date": "১৯৫২ সালের",
+      "causes": [],
+      "consequences": [],
+      "page_id": "p021",
+      "chunk_id": "p021_c002",
+      "evidence_span": "১৯৫২ সালের ঐতিহাসিক ভাষা আন্দোলনের মাধ্যমে স্বৈরাচারী শাসকগোষ্ঠীর বিরুদ্ধে পূর্ব বাংলার মানুষ প্রতিবাদী আন্দোলন শুরু করে।"
+    },
+    {
+      "event_id": "ev2",
+      "event_type": "MASS UPRISING",
+      "trigger_name": "গণঅভ্যুত্থানের",
+      "participants": [
+        {
+          "name": "আইয়ুব খানের",
+          "entity_type": "PERSON",
+          "role": "Deposed Leader"
+        }
+      ],
+      "location": null,
+      "date": "১৯৬৯ সালে",
+      "causes": [],
+      "consequences": [],
+      "page_id": "p021",
+      "chunk_id": "p021_c002",
+      "evidence_span": "১৯৬৯ সালে এই ভূখণ্ডে অভূতপূর্ব গণজাগরণ ঘটে। ফলে ছাত্র-জনতার গণঅভ্যুত্থানের মুখে সামরিক স্বৈরাশাসক আইয়ুব খানের পতন ঘটে।"
+    },
+    {
+      "event_id": "ev3",
+      "event_type": "WAR/LIBERATION",
+      "trigger_name": "মুক্তিযুদ্ধের",
+      "participants": [],
+      "location": "বাংলাদেশের",
+      "date": "১৯৭১ সালে",
+      "causes": [],
+      "consequences": [],
+      "page_id": "p021",
+      "chunk_id": "p021_c002",
+      "evidence_span": "এই গণঅভ্যুত্থান পরবর্তী ঘটনাবলি ১৯৭১ সালে গৌরবময় মুক্তিযুদ্ধের মধ্য দিয়ে বাংলাদেশের স্বাধীনতাকে ত্বরান্বিত করে।"
+    }
+  ],
+  "chunk_metadata": [
+    {
+      "attempts": 1,
+      "latency_sec": 8.271,
+      "status": "SUCCESS",
+      "ungrounded_count": 0,
+      "unsupported_item_rate": 0.0
+    },
+    {
+      "attempts": 1,
+      "latency_sec": 121.859,
+      "status": "SUCCESS",
+      "ungrounded_count": 0,
+      "unsupported_item_rate": 0.0
+    }
+  ],
+  "postprocessed_kg": {
+    "entities": [
+      {
+        "entity_id": "e1",
+        "name": "জর্জ হ্যারিসন",
+        "entity_type": "PERSON",
+        "page_id": "p021",
+        "chunk_id": "p021_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "জর্জ হ্যারিসন",
+        "aliases": [
+          "জর্জ হ্যারিসন"
+        ]
+      },
+      {
+        "entity_id": "e3",
+        "name": "আলী আকবর খান",
+        "entity_type": "PERSON",
+        "page_id": "p021",
+        "chunk_id": "p021_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "আলী আকবর খান",
+        "aliases": [
+          "আলী আকবর খান"
+        ]
+      },
+      {
+        "entity_id": "e11",
+        "name": "ইয়াহিয়া খান",
+        "entity_type": "PERSON",
+        "page_id": "p021",
+        "chunk_id": "p021_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "ইয়াহিয়া খান",
+        "aliases": [
+          "ইয়াহিয়া খান"
+        ]
+      },
+      {
+        "entity_id": "e7",
+        "name": "আইয়ুব খান",
+        "entity_type": "PERSON",
+        "page_id": "p021",
+        "chunk_id": "p021_c002",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "আইয়ুব খানের",
+        "aliases": [
+          "আইয়ুব খান"
+        ]
+      },
+      {
+        "entity_id": "e2",
+        "name": "পণ্ডিত রবি শংকর",
+        "entity_type": "PERSON",
+        "page_id": "p021",
+        "chunk_id": "p021_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "পণ্ডিত রবি শংকর",
+        "aliases": [
+          "পণ্ডিত রবি শংকর"
+        ]
+      },
+      {
+        "entity_id": "e4",
+        "name": "কনসার্ট ফর বাংলাদেশ",
+        "entity_type": "EVENT",
+        "page_id": "p021",
+        "chunk_id": "p021_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "'কনসার্ট ফর বাংলাদেশ'",
+        "aliases": [
+          "কনসার্ট ফর বাংলাদেশ"
+        ]
+      },
+      {
+        "entity_id": "e13",
+        "name": "জুলাই গণঅভ্যুত্থান",
+        "entity_type": "EVENT",
+        "page_id": "p021",
+        "chunk_id": "p021_c002",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "জুলাই গণঅভ্যুত্থান",
+        "aliases": [
+          "জুলাই গণঅভ্যুত্থান"
+        ]
+      },
+      {
+        "entity_id": "e3",
+        "name": "ভাষা আন্দোলন",
+        "entity_type": "EVENT",
+        "page_id": "p021",
+        "chunk_id": "p021_c002",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "ভাষা আন্দোলনের",
+        "aliases": [
+          "ভাষা আন্দোলন"
+        ]
+      },
+      {
+        "entity_id": "e6",
+        "name": "গণঅভ্যুত্থান",
+        "entity_type": "EVENT",
+        "page_id": "p021",
+        "chunk_id": "p021_c002",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "গণঅভ্যুত্থানের",
+        "aliases": [
+          "গণঅভ্যুত্থান"
+        ]
+      },
+      {
+        "entity_id": "e14",
+        "name": "মুক্তিযুদ্ধ",
+        "entity_type": "EVENT",
+        "page_id": "p021",
+        "chunk_id": "p021_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "বাংলাদেশের মুক্তিযুদ্ধ",
+        "aliases": [
+          "মুক্তিযুদ্ধ"
+        ]
+      },
+      {
+        "entity_id": "e12",
+        "name": "বিজয় অর্জন",
+        "entity_type": "EVENT",
+        "page_id": "p021",
+        "chunk_id": "p021_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "বিজয় অর্জনের",
+        "aliases": [
+          "বিজয় অর্জন"
+        ]
+      },
+      {
+        "entity_id": "e4",
+        "name": "পূর্ব বাংলা",
+        "entity_type": "LOCATION",
+        "page_id": "p021",
+        "chunk_id": "p021_c002",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "পূর্ব বাংলার",
+        "aliases": [
+          "পূর্ব বাংলা"
+        ]
+      },
+      {
+        "entity_id": "e5",
+        "name": "নিউইয়র্ক",
+        "entity_type": "LOCATION",
+        "page_id": "p021",
+        "chunk_id": "p021_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "নিউইয়র্ক",
+        "aliases": [
+          "নিউইয়র্ক"
+        ]
+      },
+      {
+        "entity_id": "e1",
+        "name": "বাংলাদেশ",
+        "entity_type": "LOCATION",
+        "page_id": "p021",
+        "chunk_id": "p021_c002",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "বাংলাদেশের",
+        "aliases": [
+          "বাংলাদেশ"
+        ]
+      },
+      {
+        "entity_id": "e8",
+        "name": "লন্ডন",
+        "entity_type": "LOCATION",
+        "page_id": "p021",
+        "chunk_id": "p021_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "লন্ডন",
+        "aliases": [
+          "লন্ডন"
+        ]
+      },
+      {
+        "entity_id": "e9",
+        "name": "ইরাক",
+        "entity_type": "LOCATION",
+        "page_id": "p021",
+        "chunk_id": "p021_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "ইরাক",
+        "aliases": [
+          "ইরাক"
+        ]
+      },
+      {
+        "entity_id": "e6",
+        "name": "যুক্তরাষ্ট্র",
+        "entity_type": "LOCATION",
+        "page_id": "p021",
+        "chunk_id": "p021_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "যুক্তরাষ্ট্র",
+        "aliases": [
+          "যুক্তরাষ্ট্র"
+        ]
+      },
+      {
+        "entity_id": "e7",
+        "name": "যুক্তরাজ্য",
+        "entity_type": "ORGANIZATION",
+        "page_id": "p021",
+        "chunk_id": "p021_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "ব্রিটিশ সরকার",
+        "aliases": [
+          "যুক্তরাজ্য"
+        ]
+      },
+      {
+        "entity_id": "e10",
+        "name": "জাতিসংঘ",
+        "entity_type": "ORGANIZATION",
+        "page_id": "p021",
+        "chunk_id": "p021_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "জাতিসংঘ",
+        "aliases": [
+          "জাতিসংঘ"
+        ]
+      },
+      {
+        "entity_id": "e2",
+        "name": "১৯৫২",
+        "entity_type": "DATE/PERIOD",
+        "page_id": "p021",
+        "chunk_id": "p021_c002",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "১৯৫২ সালের",
+        "aliases": [
+          "১৯৫২"
+        ]
+      },
+      {
+        "entity_id": "e5",
+        "name": "১৯৬৯",
+        "entity_type": "DATE/PERIOD",
+        "page_id": "p021",
+        "chunk_id": "p021_c002",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "১৯৬৯ সালে",
+        "aliases": [
+          "১৯৬৯"
+        ]
+      },
+      {
+        "entity_id": "e8",
+        "name": "১৯৭১",
+        "entity_type": "DATE/PERIOD",
+        "page_id": "p021",
+        "chunk_id": "p021_c002",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "১৯৭১ সালে",
+        "aliases": [
+          "১৯৭১"
+        ]
+      },
+      {
+        "entity_id": "e10",
+        "name": "১৯৯০",
+        "entity_type": "DATE/PERIOD",
+        "page_id": "p021",
+        "chunk_id": "p021_c002",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "১৯৯০ সালের",
+        "aliases": [
+          "১৯৯০"
+        ]
+      },
+      {
+        "entity_id": "e12",
+        "name": "২০২৪",
+        "entity_type": "DATE/PERIOD",
+        "page_id": "p021",
+        "chunk_id": "p021_c002",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "২০২৪ সালের",
+        "aliases": [
+          "২০২৪"
+        ]
+      },
+      {
+        "entity_id": "e13",
+        "name": "১৯৭১ সালের ১৬ই ডিসেম্বর",
+        "entity_type": "DATE/PERIOD",
+        "page_id": "p021",
+        "chunk_id": "p021_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "১৯৭১ সালের ১৬ই ডিসেম্বর",
+        "aliases": [
+          "১৯৭১ সালের ১৬ই ডিসেম্বর"
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "relation_id": "r1",
+        "head_text": "জর্জ হ্যারিসন",
+        "head_type": "PERSON",
+        "relation_type": "participated_in",
+        "tail_text": "কনসার্ট ফর বাংলাদেশ",
+        "tail_type": "EVENT",
+        "page_id": "p021",
+        "chunk_id": "p021_c001",
+        "evidence_span": "ব্রিটিশ নাগরিক বিখ্যাত সংগীত শিল্পী জর্জ হ্যারিসন পণ্ডিত রবি শংকর ও আলী আকবর খান মুক্তিযুদ্ধের সমর্থনে বিশ্ব জনমত সৃষ্টি ও দানসহায়তা কার্যক্রম পরিচালনার লক্ষ্যে যুক্তরাষ্ট্রের নিউইয়র্ক শহরে 'কনসার্ট ফর বাংলাদেশ' আয়োজন করেন।"
+      },
+      {
+        "relation_id": "r2",
+        "head_text": "পণ্ডিত রবি শংকর",
+        "head_type": "PERSON",
+        "relation_type": "participated_in",
+        "tail_text": "কনসার্ট ফর বাংলাদেশ",
+        "tail_type": "EVENT",
+        "page_id": "p021",
+        "chunk_id": "p021_c001",
+        "evidence_span": "ব্রিটিশ নাগরিক বিখ্যাত সংগীত শিল্পী জর্জ হ্যারিসন পণ্ডিত রবি শংকর ও আলী আকবর খান মুক্তিযুদ্ধের সমর্থনে বিশ্ব জনমত সৃষ্টি ও দানসহায়তা কার্যক্রম পরিচালনার লক্ষ্যে যুক্তরাষ্ট্রের নিউইয়র্ক শহরে 'কনসার্ট ফর বাংলাদেশ' আয়োজন করেন।"
+      },
+      {
+        "relation_id": "r3",
+        "head_text": "আলী আকবর খান",
+        "head_type": "PERSON",
+        "relation_type": "participated_in",
+        "tail_text": "কনসার্ট ফর বাংলাদেশ",
+        "tail_type": "EVENT",
+        "page_id": "p021",
+        "chunk_id": "p021_c001",
+        "evidence_span": "ব্রিটিশ নাগরিক বিখ্যাত সংগীত শিল্পী জর্জ হ্যারিসন পণ্ডিত রবি শংকর ও আলী আকবর খান মুক্তিযুদ্ধের সমর্থনে বিশ্ব জনমত সৃষ্টি ও দানসহায়তা কার্যক্রম পরিচালনার লক্ষ্যে যুক্তরাষ্ট্রের নিউইয়র্ক শহরে 'কনসার্ট ফর বাংলাদেশ' আয়োজন করেন।"
+      },
+      {
+        "relation_id": "r4",
+        "head_text": "কনসার্ট ফর বাংলাদেশ",
+        "head_type": "EVENT",
+        "relation_type": "occurred_at",
+        "tail_text": "নিউইয়র্ক",
+        "tail_type": "LOCATION",
+        "page_id": "p021",
+        "chunk_id": "p021_c001",
+        "evidence_span": "যুক্তরাষ্ট্রের নিউইয়র্ক শহরে 'কনসার্ট ফর বাংলাদেশ' আয়োজন করেন।"
+      },
+      {
+        "relation_id": "r5",
+        "head_text": "বিজয় অর্জন",
+        "head_type": "EVENT",
+        "relation_type": "occurred_on",
+        "tail_text": "১৯৭১ সালের ১৬ই ডিসেম্বর",
+        "tail_type": "DATE/PERIOD",
+        "page_id": "p021",
+        "chunk_id": "p021_c001",
+        "evidence_span": "১৯৭১ সালের ১৬ই ডিসেম্বর বিজয় অর্জনের মধ্য দিয়ে এর পরিসমাপ্তি ঘটে।"
+      },
+      {
+        "relation_id": "r1",
+        "head_text": "ভাষা আন্দোলন",
+        "head_type": "EVENT",
+        "relation_type": "occurred_on",
+        "tail_text": "১৯৫২",
+        "tail_type": "DATE/PERIOD",
+        "page_id": "p021",
+        "chunk_id": "p021_c002",
+        "evidence_span": "১৯৫২ সালের ঐতিহাসিক ভাষা আন্দোলনের"
+      },
+      {
+        "relation_id": "r2",
+        "head_text": "গণঅভ্যুত্থান",
+        "head_type": "EVENT",
+        "relation_type": "occurred_on",
+        "tail_text": "১৯৬৯",
+        "tail_type": "DATE/PERIOD",
+        "page_id": "p021",
+        "chunk_id": "p021_c002",
+        "evidence_span": "১৯৬৯ সালে এই ভূখণ্ডে অভূতপূর্ব গণজাগরণ ঘটে। ফলে ছাত্র-জনতার গণঅভ্যুত্থানের"
+      },
+      {
+        "relation_id": "r3",
+        "head_text": "মুক্তিযুদ্ধ",
+        "head_type": "EVENT",
+        "relation_type": "occurred_on",
+        "tail_text": "১৯৭১",
+        "tail_type": "DATE/PERIOD",
+        "page_id": "p021",
+        "chunk_id": "p021_c002",
+        "evidence_span": "১৯৭১ সালে গৌরবময় মুক্তিযুদ্ধের"
+      },
+      {
+        "relation_id": "r4",
+        "head_text": "গণঅভ্যুত্থান",
+        "head_type": "EVENT",
+        "relation_type": "occurred_on",
+        "tail_text": "১৯৯০",
+        "tail_type": "DATE/PERIOD",
+        "page_id": "p021",
+        "chunk_id": "p021_c002",
+        "evidence_span": "১৯৯০ সালের গণঅভ্যুত্থান"
+      },
+      {
+        "relation_id": "r5",
+        "head_text": "জুলাই গণঅভ্যুত্থান",
+        "head_type": "EVENT",
+        "relation_type": "occurred_on",
+        "tail_text": "২০২৪",
+        "tail_type": "DATE/PERIOD",
+        "page_id": "p021",
+        "chunk_id": "p021_c002",
+        "evidence_span": "২০২৪ সালের জুলাই গণঅভ্যুত্থান"
+      }
+    ],
+    "events": [
+      {
+        "event_id": "ev1",
+        "event_type": "CONCERT",
+        "trigger_name": "কনসার্ট",
+        "participants": [
+          {
+            "name": "জর্জ হ্যারিসন",
+            "entity_type": "PERSON",
+            "role": "Organizer"
+          },
+          {
+            "name": "পণ্ডিত রবি শংকর",
+            "entity_type": "PERSON",
+            "role": "Organizer"
+          },
+          {
+            "name": "আলী আকবর খান",
+            "entity_type": "PERSON",
+            "role": "Organizer"
+          }
+        ],
+        "location": "নিউইয়র্ক",
+        "date": null,
+        "causes": [],
+        "consequences": [],
+        "page_id": "p021",
+        "chunk_id": "p021_c001",
+        "evidence_span": "যুক্তরাষ্ট্রের নিউইয়র্ক শহরে 'কনসার্ট ফর বাংলাদেশ' আয়োজন করেন।"
+      },
+      {
+        "event_id": "ev2",
+        "event_type": "VICTORY",
+        "trigger_name": "বিজয় অর্জন",
+        "participants": [],
+        "location": "বাংলাদেশ",
+        "date": "১৯৭১ সালের ১৬ই ডিসেম্বর",
+        "causes": [],
+        "consequences": [],
+        "page_id": "p021",
+        "chunk_id": "p021_c001",
+        "evidence_span": "১৯৭১ সালের ১৬ই ডিসেম্বর বিজয় অর্জনের মধ্য দিয়ে এর পরিসমাপ্তি ঘটে।"
+      },
+      {
+        "event_id": "ev1",
+        "event_type": "MOVEMENT/PROTEST",
+        "trigger_name": "ভাষা আন্দোলনের",
+        "participants": [],
+        "location": "পূর্ব বাংলার",
+        "date": "১৯৫২ সালের",
+        "causes": [],
+        "consequences": [],
+        "page_id": "p021",
+        "chunk_id": "p021_c002",
+        "evidence_span": "১৯৫২ সালের ঐতিহাসিক ভাষা আন্দোলনের মাধ্যমে স্বৈরাচারী শাসকগোষ্ঠীর বিরুদ্ধে পূর্ব বাংলার মানুষ প্রতিবাদী আন্দোলন শুরু করে।"
+      },
+      {
+        "event_id": "ev2",
+        "event_type": "MASS UPRISING",
+        "trigger_name": "গণঅভ্যুত্থানের",
+        "participants": [
+          {
+            "name": "আইয়ুব খানের",
+            "entity_type": "PERSON",
+            "role": "Deposed Leader"
+          }
+        ],
+        "location": null,
+        "date": "১৯৬৯ সালে",
+        "causes": [],
+        "consequences": [],
+        "page_id": "p021",
+        "chunk_id": "p021_c002",
+        "evidence_span": "১৯৬৯ সালে এই ভূখণ্ডে অভূতপূর্ব গণজাগরণ ঘটে। ফলে ছাত্র-জনতার গণঅভ্যুত্থানের মুখে সামরিক স্বৈরাশাসক আইয়ুব খানের পতন ঘটে।"
+      },
+      {
+        "event_id": "ev3",
+        "event_type": "WAR/LIBERATION",
+        "trigger_name": "মুক্তিযুদ্ধের",
+        "participants": [],
+        "location": "বাংলাদেশের",
+        "date": "১৯৭১ সালে",
+        "causes": [],
+        "consequences": [],
+        "page_id": "p021",
+        "chunk_id": "p021_c002",
+        "evidence_span": "এই গণঅভ্যুত্থান পরবর্তী ঘটনাবলি ১৯৭১ সালে গৌরবময় মুক্তিযুদ্ধের মধ্য দিয়ে বাংলাদেশের স্বাধীনতাকে ত্বরান্বিত করে।"
+      }
+    ]
+  }
+}

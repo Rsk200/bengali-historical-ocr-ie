@@ -1,0 +1,118 @@
+{
+  "page_id": "p098",
+  "source_name": "gemini_raw",
+  "model_name": "gemini",
+  "split": "test",
+  "chunk_count": 1,
+  "entities": [
+    {
+      "entity_id": "e1",
+      "name": "বাংলাদেশ",
+      "entity_type": "LOCATION",
+      "page_id": "p098",
+      "chunk_id": "p098_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "বাংলাদেশের সরকার পদ্ধতি একটি গণতান্ত্রিক ব্যবস্থা।"
+    },
+    {
+      "entity_id": "e2",
+      "name": "নির্বাচন কমিশন",
+      "entity_type": "ORGANIZATION",
+      "page_id": "p098",
+      "chunk_id": "p098_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "এজন্যে সরকার নির্বাচন কমিশন গঠন করেছে।"
+    },
+    {
+      "entity_id": "e3",
+      "name": "আমেরিকার প্রখ্যাত প্রেসিডেন্ট আব্রাহাম লিংকন",
+      "entity_type": "PERSON",
+      "page_id": "p098",
+      "chunk_id": "p098_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "আমেরিকার প্রখ্যাত প্রেসিডেন্ট আব্রাহাম লিংকন"
+    },
+    {
+      "entity_id": "e4",
+      "name": "অধ্যাপক গেটেল",
+      "entity_type": "PERSON",
+      "page_id": "p098",
+      "chunk_id": "p098_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "অধ্যাপক গেটেল"
+    }
+  ],
+  "relations": [],
+  "events": [],
+  "chunk_metadata": [
+    {
+      "attempts": 1,
+      "latency_sec": 5.732,
+      "status": "SUCCESS",
+      "ungrounded_count": 0,
+      "unsupported_item_rate": 0.0
+    }
+  ],
+  "postprocessed_kg": {
+    "entities": [
+      {
+        "entity_id": "e1",
+        "name": "বাংলাদেশ",
+        "entity_type": "LOCATION",
+        "page_id": "p098",
+        "chunk_id": "p098_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "বাংলাদেশের সরকার পদ্ধতি একটি গণতান্ত্রিক ব্যবস্থা।",
+        "aliases": [
+          "বাংলাদেশ"
+        ]
+      },
+      {
+        "entity_id": "e2",
+        "name": "নির্বাচন কমিশন",
+        "entity_type": "ORGANIZATION",
+        "page_id": "p098",
+        "chunk_id": "p098_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "এজন্যে সরকার নির্বাচন কমিশন গঠন করেছে।",
+        "aliases": [
+          "নির্বাচন কমিশন"
+        ]
+      },
+      {
+        "entity_id": "e3",
+        "name": "আমেরিকার প্রখ্যাত প্রেসিডেন্ট আব্রাহাম লিংকন",
+        "entity_type": "PERSON",
+        "page_id": "p098",
+        "chunk_id": "p098_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "আমেরিকার প্রখ্যাত প্রেসিডেন্ট আব্রাহাম লিংকন",
+        "aliases": [
+          "আমেরিকার প্রখ্যাত প্রেসিডেন্ট আব্রাহাম লিংকন"
+        ]
+      },
+      {
+        "entity_id": "e4",
+        "name": "অধ্যাপক গেটেল",
+        "entity_type": "PERSON",
+        "page_id": "p098",
+        "chunk_id": "p098_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "অধ্যাপক গেটেল",
+        "aliases": [
+          "অধ্যাপক গেটেল"
+        ]
+      }
+    ],
+    "relations": [],
+    "events": []
+  }
+}

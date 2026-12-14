@@ -1,0 +1,392 @@
+{
+  "page_id": "p104",
+  "source_name": "tesseract_raw",
+  "model_name": "gemini",
+  "split": "test",
+  "chunk_count": 2,
+  "entities": [
+    {
+      "entity_id": "e1",
+      "name": "নির্বাচন কমিশন",
+      "entity_type": "ORGANIZATION",
+      "page_id": "p104",
+      "chunk_id": "p104_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "নির্বাচন কমিশন"
+    },
+    {
+      "entity_id": "e2",
+      "name": "ইউনিয়ন পরিষদ",
+      "entity_type": "ORGANIZATION",
+      "page_id": "p104",
+      "chunk_id": "p104_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "ইউনিয়ন পরিষদ"
+    },
+    {
+      "entity_id": "e3",
+      "name": "জেলা পরিষদ",
+      "entity_type": "ORGANIZATION",
+      "page_id": "p104",
+      "chunk_id": "p104_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "জেলা পরিষদ"
+    },
+    {
+      "entity_id": "e4",
+      "name": "পৌরসভা",
+      "entity_type": "ORGANIZATION",
+      "page_id": "p104",
+      "chunk_id": "p104_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "পৌরসভা"
+    },
+    {
+      "entity_id": "e5",
+      "name": "সিটি কর্পোরেশন",
+      "entity_type": "ORGANIZATION",
+      "page_id": "p104",
+      "chunk_id": "p104_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "সিটি কর্পোরেশন"
+    },
+    {
+      "entity_id": "e6",
+      "name": "জাতীয় সংসদ",
+      "entity_type": "ORGANIZATION",
+      "page_id": "p104",
+      "chunk_id": "p104_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "জাতীয় সংসদ"
+    },
+    {
+      "entity_id": "e1",
+      "name": "নির্বাচন",
+      "entity_type": "EVENT",
+      "page_id": "p104",
+      "chunk_id": "p104_c002",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "নির্বাচন"
+    },
+    {
+      "entity_id": "e2",
+      "name": "নাগরিক",
+      "entity_type": "PERSON",
+      "page_id": "p104",
+      "chunk_id": "p104_c002",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "নাগরিকের"
+    },
+    {
+      "entity_id": "e3",
+      "name": "২০২৬",
+      "entity_type": "DATE/PERIOD",
+      "page_id": "p104",
+      "chunk_id": "p104_c002",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "২০২৬"
+    }
+  ],
+  "relations": [
+    {
+      "relation_id": "r1",
+      "head_text": "নির্বাচন কমিশন",
+      "head_type": "ORGANIZATION",
+      "relation_type": "participated_in",
+      "tail_text": "ইউনিয়ন পরিষদ",
+      "tail_type": "EVENT",
+      "page_id": "p104",
+      "chunk_id": "p104_c001",
+      "evidence_span": "কমিশন ইউনিয়ন পরিষদ, জেলা পরিষদ, পৌরসভা, সিটি কর্পোরেশন ও জাতীয় সংসদ নির্বাচন পরিচালনা করে।"
+    },
+    {
+      "relation_id": "r2",
+      "head_text": "নির্বাচন কমিশন",
+      "head_type": "ORGANIZATION",
+      "relation_type": "participated_in",
+      "tail_text": "জেলা পরিষদ",
+      "tail_type": "EVENT",
+      "page_id": "p104",
+      "chunk_id": "p104_c001",
+      "evidence_span": "কমিশন ইউনিয়ন পরিষদ, জেলা পরিষদ, পৌরসভা, সিটি কর্পোরেশন ও জাতীয় সংসদ নির্বাচন পরিচালনা করে।"
+    },
+    {
+      "relation_id": "r3",
+      "head_text": "নির্বাচন কমিশন",
+      "head_type": "ORGANIZATION",
+      "relation_type": "participated_in",
+      "tail_text": "পৌরসভা",
+      "tail_type": "EVENT",
+      "page_id": "p104",
+      "chunk_id": "p104_c001",
+      "evidence_span": "কমিশন ইউনিয়ন পরিষদ, জেলা পরিষদ, পৌরসভা, সিটি কর্পোরেশন ও জাতীয় সংসদ নির্বাচন পরিচালনা করে।"
+    },
+    {
+      "relation_id": "r4",
+      "head_text": "নির্বাচন কমিশন",
+      "head_type": "ORGANIZATION",
+      "relation_type": "participated_in",
+      "tail_text": "সিটি কর্পোরেশন",
+      "tail_type": "EVENT",
+      "page_id": "p104",
+      "chunk_id": "p104_c001",
+      "evidence_span": "কমিশন ইউনিয়ন পরিষদ, জেলা পরিষদ, পৌরসভা, সিটি কর্পোরেশন ও জাতীয় সংসদ নির্বাচন পরিচালনা করে।"
+    },
+    {
+      "relation_id": "r5",
+      "head_text": "নির্বাচন কমিশন",
+      "head_type": "ORGANIZATION",
+      "relation_type": "participated_in",
+      "tail_text": "জাতীয় সংসদ",
+      "tail_type": "EVENT",
+      "page_id": "p104",
+      "chunk_id": "p104_c001",
+      "evidence_span": "কমিশন ইউনিয়ন পরিষদ, জেলা পরিষদ, পৌরসভা, সিটি কর্পোরেশন ও জাতীয় সংসদ নির্বাচন পরিচালনা করে।"
+    }
+  ],
+  "events": [
+    {
+      "event_id": "ev1",
+      "event_type": "EVENT",
+      "trigger_name": "নির্বাচন",
+      "participants": [
+        {
+          "name": "নাগরিক",
+          "entity_type": "PERSON",
+          "role": "citizen"
+        }
+      ],
+      "location": null,
+      "date": null,
+      "causes": [],
+      "consequences": [],
+      "page_id": "p104",
+      "chunk_id": "p104_c002",
+      "evidence_span": "নির্বাচন উপলক্ষে কোনো নাগরিকের জমি, বাড়িঘর বা কোনো স্থাবর ও অস্থাবর সম্পত্তির ক্ষতি সাধন করা যাবে না।"
+    }
+  ],
+  "chunk_metadata": [
+    {
+      "attempts": 1,
+      "latency_sec": 6.68,
+      "status": "SUCCESS",
+      "ungrounded_count": 6,
+      "unsupported_item_rate": 0.5455
+    },
+    {
+      "attempts": 1,
+      "latency_sec": 45.605,
+      "status": "SUCCESS",
+      "ungrounded_count": 1,
+      "unsupported_item_rate": 0.25
+    }
+  ],
+  "postprocessed_kg": {
+    "entities": [
+      {
+        "entity_id": "e1",
+        "name": "নির্বাচন কমিশন",
+        "entity_type": "ORGANIZATION",
+        "page_id": "p104",
+        "chunk_id": "p104_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "নির্বাচন কমিশন",
+        "aliases": [
+          "নির্বাচন কমিশন"
+        ]
+      },
+      {
+        "entity_id": "e5",
+        "name": "সিটি কর্পোরেশন",
+        "entity_type": "ORGANIZATION",
+        "page_id": "p104",
+        "chunk_id": "p104_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "সিটি কর্পোরেশন",
+        "aliases": [
+          "সিটি কর্পোরেশন"
+        ]
+      },
+      {
+        "entity_id": "e2",
+        "name": "ইউনিয়ন পরিষদ",
+        "entity_type": "ORGANIZATION",
+        "page_id": "p104",
+        "chunk_id": "p104_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "ইউনিয়ন পরিষদ",
+        "aliases": [
+          "ইউনিয়ন পরিষদ"
+        ]
+      },
+      {
+        "entity_id": "e3",
+        "name": "জেলা পরিষদ",
+        "entity_type": "ORGANIZATION",
+        "page_id": "p104",
+        "chunk_id": "p104_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "জেলা পরিষদ",
+        "aliases": [
+          "জেলা পরিষদ"
+        ]
+      },
+      {
+        "entity_id": "e6",
+        "name": "জাতীয় সংসদ",
+        "entity_type": "ORGANIZATION",
+        "page_id": "p104",
+        "chunk_id": "p104_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "জাতীয় সংসদ",
+        "aliases": [
+          "জাতীয় সংসদ"
+        ]
+      },
+      {
+        "entity_id": "e4",
+        "name": "পৌরসভা",
+        "entity_type": "ORGANIZATION",
+        "page_id": "p104",
+        "chunk_id": "p104_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "পৌরসভা",
+        "aliases": [
+          "পৌরসভা"
+        ]
+      },
+      {
+        "entity_id": "e1",
+        "name": "নির্বাচন",
+        "entity_type": "EVENT",
+        "page_id": "p104",
+        "chunk_id": "p104_c002",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "নির্বাচন",
+        "aliases": [
+          "নির্বাচন"
+        ]
+      },
+      {
+        "entity_id": "e2",
+        "name": "নাগরিক",
+        "entity_type": "PERSON",
+        "page_id": "p104",
+        "chunk_id": "p104_c002",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "নাগরিকের",
+        "aliases": [
+          "নাগরিক"
+        ]
+      },
+      {
+        "entity_id": "e3",
+        "name": "২০২৬",
+        "entity_type": "DATE/PERIOD",
+        "page_id": "p104",
+        "chunk_id": "p104_c002",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "২০২৬",
+        "aliases": [
+          "২০২৬"
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "relation_id": "r1",
+        "head_text": "নির্বাচন কমিশন",
+        "head_type": "ORGANIZATION",
+        "relation_type": "participated_in",
+        "tail_text": "ইউনিয়ন পরিষদ",
+        "tail_type": "EVENT",
+        "page_id": "p104",
+        "chunk_id": "p104_c001",
+        "evidence_span": "কমিশন ইউনিয়ন পরিষদ, জেলা পরিষদ, পৌরসভা, সিটি কর্পোরেশন ও জাতীয় সংসদ নির্বাচন পরিচালনা করে।"
+      },
+      {
+        "relation_id": "r2",
+        "head_text": "নির্বাচন কমিশন",
+        "head_type": "ORGANIZATION",
+        "relation_type": "participated_in",
+        "tail_text": "জেলা পরিষদ",
+        "tail_type": "EVENT",
+        "page_id": "p104",
+        "chunk_id": "p104_c001",
+        "evidence_span": "কমিশন ইউনিয়ন পরিষদ, জেলা পরিষদ, পৌরসভা, সিটি কর্পোরেশন ও জাতীয় সংসদ নির্বাচন পরিচালনা করে।"
+      },
+      {
+        "relation_id": "r3",
+        "head_text": "নির্বাচন কমিশন",
+        "head_type": "ORGANIZATION",
+        "relation_type": "participated_in",
+        "tail_text": "পৌরসভা",
+        "tail_type": "EVENT",
+        "page_id": "p104",
+        "chunk_id": "p104_c001",
+        "evidence_span": "কমিশন ইউনিয়ন পরিষদ, জেলা পরিষদ, পৌরসভা, সিটি কর্পোরেশন ও জাতীয় সংসদ নির্বাচন পরিচালনা করে।"
+      },
+      {
+        "relation_id": "r4",
+        "head_text": "নির্বাচন কমিশন",
+        "head_type": "ORGANIZATION",
+        "relation_type": "participated_in",
+        "tail_text": "সিটি কর্পোরেশন",
+        "tail_type": "EVENT",
+        "page_id": "p104",
+        "chunk_id": "p104_c001",
+        "evidence_span": "কমিশন ইউনিয়ন পরিষদ, জেলা পরিষদ, পৌরসভা, সিটি কর্পোরেশন ও জাতীয় সংসদ নির্বাচন পরিচালনা করে।"
+      },
+      {
+        "relation_id": "r5",
+        "head_text": "নির্বাচন কমিশন",
+        "head_type": "ORGANIZATION",
+        "relation_type": "participated_in",
+        "tail_text": "জাতীয় সংসদ",
+        "tail_type": "EVENT",
+        "page_id": "p104",
+        "chunk_id": "p104_c001",
+        "evidence_span": "কমিশন ইউনিয়ন পরিষদ, জেলা পরিষদ, পৌরসভা, সিটি কর্পোরেশন ও জাতীয় সংসদ নির্বাচন পরিচালনা করে।"
+      }
+    ],
+    "events": [
+      {
+        "event_id": "ev1",
+        "event_type": "EVENT",
+        "trigger_name": "নির্বাচন",
+        "participants": [
+          {
+            "name": "নাগরিক",
+            "entity_type": "PERSON",
+            "role": "citizen"
+          }
+        ],
+        "location": null,
+        "date": null,
+        "causes": [],
+        "consequences": [],
+        "page_id": "p104",
+        "chunk_id": "p104_c002",
+        "evidence_span": "নির্বাচন উপলক্ষে কোনো নাগরিকের জমি, বাড়িঘর বা কোনো স্থাবর ও অস্থাবর সম্পত্তির ক্ষতি সাধন করা যাবে না।"
+      }
+    ]
+  }
+}

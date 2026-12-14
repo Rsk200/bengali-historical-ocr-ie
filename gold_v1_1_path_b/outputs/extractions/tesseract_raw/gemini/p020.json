@@ -1,0 +1,750 @@
+{
+  "page_id": "p020",
+  "source_name": "tesseract_raw",
+  "model_name": "gemini",
+  "split": "test",
+  "chunk_count": 2,
+  "entities": [
+    {
+      "entity_id": "e1",
+      "name": "চরমপত্র",
+      "entity_type": "EVENT",
+      "page_id": "p020",
+      "chunk_id": "p020_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "চরমপত্র"
+    },
+    {
+      "entity_id": "e2",
+      "name": "জল্লাদের দরবার",
+      "entity_type": "EVENT",
+      "page_id": "p020",
+      "chunk_id": "p020_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "'জল্লাদের দরবার'"
+    },
+    {
+      "entity_id": "e3",
+      "name": "২৫শে মার্চের কালরাত্রি",
+      "entity_type": "EVENT",
+      "page_id": "p020",
+      "chunk_id": "p020_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "২৫শে মার্চের কালরাত্রি"
+    },
+    {
+      "entity_id": "e4",
+      "name": "জাতীয় গণহত্যা দিবস",
+      "entity_type": "EVENT",
+      "page_id": "p020",
+      "chunk_id": "p020_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "জাতীয় গণহত্যা দিবস"
+    },
+    {
+      "entity_id": "e5",
+      "name": "১৯৭১ সাল",
+      "entity_type": "DATE/PERIOD",
+      "page_id": "p020",
+      "chunk_id": "p020_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "১৯৭১ সালের"
+    },
+    {
+      "entity_id": "e6",
+      "name": "ভারত",
+      "entity_type": "LOCATION",
+      "page_id": "p020",
+      "chunk_id": "p020_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "ভারত"
+    },
+    {
+      "entity_id": "e7",
+      "name": "৬ ডিসেম্বর",
+      "entity_type": "DATE/PERIOD",
+      "page_id": "p020",
+      "chunk_id": "p020_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "৬ ডিসেম্বর"
+    },
+    {
+      "entity_id": "e8",
+      "name": "মুক্তি বাহিনী",
+      "entity_type": "ORGANIZATION",
+      "page_id": "p020",
+      "chunk_id": "p020_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "মুক্তিবাহিনী"
+    },
+    {
+      "entity_id": "e9",
+      "name": "ভারতীয় বাহিনী",
+      "entity_type": "ORGANIZATION",
+      "page_id": "p020",
+      "chunk_id": "p020_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "ভারতীয় বাহিনী"
+    },
+    {
+      "entity_id": "e10",
+      "name": "যৌথ কমান্ড",
+      "entity_type": "ORGANIZATION",
+      "page_id": "p020",
+      "chunk_id": "p020_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "যৌথ কমান্ড"
+    },
+    {
+      "entity_id": "e11",
+      "name": "জেনারেল এ কে নিয়াজী",
+      "entity_type": "PERSON",
+      "page_id": "p020",
+      "chunk_id": "p020_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "জেনারেল এ কে নিয়াজী"
+    },
+    {
+      "entity_id": "e12",
+      "name": "সোভিয়েত ইউনিয়ন",
+      "entity_type": "LOCATION",
+      "page_id": "p020",
+      "chunk_id": "p020_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "সোভিয়েত ইউনিয়ন"
+    },
+    {
+      "entity_id": "e13",
+      "name": "রাশিয়া",
+      "entity_type": "LOCATION",
+      "page_id": "p020",
+      "chunk_id": "p020_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "রাশিয়া"
+    },
+    {
+      "entity_id": "e14",
+      "name": "জেনারেল ইয়াহিয়া খান",
+      "entity_type": "PERSON",
+      "page_id": "p020",
+      "chunk_id": "p020_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "জেনারেল ইয়াহিয়া খান"
+    },
+    {
+      "entity_id": "e15",
+      "name": "কিউবা",
+      "entity_type": "LOCATION",
+      "page_id": "p020",
+      "chunk_id": "p020_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "কিউবা"
+    },
+    {
+      "entity_id": "e16",
+      "name": "যুগোস্নাভিয়া",
+      "entity_type": "LOCATION",
+      "page_id": "p020",
+      "chunk_id": "p020_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "যুগোস্নাভিয়া"
+    },
+    {
+      "entity_id": "e17",
+      "name": "পোল্যান্ড",
+      "entity_type": "LOCATION",
+      "page_id": "p020",
+      "chunk_id": "p020_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "পোল্যান্ড"
+    },
+    {
+      "entity_id": "e18",
+      "name": "হাঙ্গেরি",
+      "entity_type": "LOCATION",
+      "page_id": "p020",
+      "chunk_id": "p020_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "হাঙ্গেরি"
+    },
+    {
+      "entity_id": "e19",
+      "name": "বুলগেরিয়া",
+      "entity_type": "LOCATION",
+      "page_id": "p020",
+      "chunk_id": "p020_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "বুলগেরিয়া"
+    },
+    {
+      "entity_id": "e20",
+      "name": "চেকোস্রোভাকিয়া",
+      "entity_type": "LOCATION",
+      "page_id": "p020",
+      "chunk_id": "p020_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "চেকোস্রোভাকিয়া"
+    },
+    {
+      "entity_id": "e21",
+      "name": "পূর্ব জার্মানি",
+      "entity_type": "LOCATION",
+      "page_id": "p020",
+      "chunk_id": "p020_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "পূর্ব জার্মানি"
+    },
+    {
+      "entity_id": "e22",
+      "name": "১৯৭০ সাল",
+      "entity_type": "DATE/PERIOD",
+      "page_id": "p020",
+      "chunk_id": "p020_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "১৯৭০ সালের"
+    },
+    {
+      "entity_id": "e1",
+      "name": "বিবিসি",
+      "entity_type": "ORGANIZATION",
+      "page_id": "p020",
+      "chunk_id": "p020_c002",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "বিবিসি"
+    },
+    {
+      "entity_id": "e2",
+      "name": "লন্ডন",
+      "entity_type": "LOCATION",
+      "page_id": "p020",
+      "chunk_id": "p020_c002",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "লন্ডন"
+    },
+    {
+      "entity_id": "e3",
+      "name": "পাকিস্তানি বাহিনী",
+      "entity_type": "ORGANIZATION",
+      "page_id": "p020",
+      "chunk_id": "p020_c002",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "পাকিস্তানি বাহিনী"
+    },
+    {
+      "entity_id": "e4",
+      "name": "ভারত",
+      "entity_type": "LOCATION",
+      "page_id": "p020",
+      "chunk_id": "p020_c002",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "ভারতে"
+    },
+    {
+      "entity_id": "e5",
+      "name": "গণহত্যা",
+      "entity_type": "EVENT",
+      "page_id": "p020",
+      "chunk_id": "p020_c002",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "গণহত্যা"
+    },
+    {
+      "entity_id": "e6",
+      "name": "২০২৬",
+      "entity_type": "DATE/PERIOD",
+      "page_id": "p020",
+      "chunk_id": "p020_c002",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "২০২৬"
+    }
+  ],
+  "relations": [
+    {
+      "relation_id": "r1",
+      "head_text": "ভারত",
+      "head_type": "DOCUMENT/TREATY/LAW",
+      "relation_type": "occurred_on",
+      "tail_text": "৬ ডিসেম্বর",
+      "tail_type": "DATE/PERIOD",
+      "page_id": "p020",
+      "chunk_id": "p020_c001",
+      "evidence_span": "ভারত ৬ ডিসেম্বর আনুষ্ঠানিকভাবে বাহলাদেশকে স্বীকৃতি প্রদান করে।"
+    },
+    {
+      "relation_id": "r1",
+      "head_text": "পাকিস্তানি বাহিনী",
+      "head_type": "ORGANIZATION",
+      "relation_type": "participated_in",
+      "tail_text": "গণহত্যা",
+      "tail_type": "EVENT",
+      "page_id": "p020",
+      "chunk_id": "p020_c002",
+      "evidence_span": "পাকিস্তানি বাহিনীর গণহত্যা"
+    }
+  ],
+  "events": [
+    {
+      "event_id": "ev1",
+      "event_type": "গণহত্যা",
+      "trigger_name": "গণহত্যা",
+      "participants": [
+        {
+          "name": "পাকিস্তানি বাহিনী",
+          "entity_type": "ORGANIZATION",
+          "role": "perpetrator"
+        }
+      ],
+      "location": null,
+      "date": null,
+      "causes": [],
+      "consequences": [],
+      "page_id": "p020",
+      "chunk_id": "p020_c002",
+      "evidence_span": "পাকিস্তানি বাহিনীর গণহত্যা"
+    }
+  ],
+  "chunk_metadata": [
+    {
+      "attempts": 1,
+      "latency_sec": 7.452,
+      "status": "SUCCESS",
+      "ungrounded_count": 2,
+      "unsupported_item_rate": 0.087
+    },
+    {
+      "attempts": 1,
+      "latency_sec": 97.703,
+      "status": "SUCCESS",
+      "ungrounded_count": 0,
+      "unsupported_item_rate": 0.0
+    }
+  ],
+  "postprocessed_kg": {
+    "entities": [
+      {
+        "entity_id": "e3",
+        "name": "২৫শে মার্চের কালরাত্রি",
+        "entity_type": "EVENT",
+        "page_id": "p020",
+        "chunk_id": "p020_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "২৫শে মার্চের কালরাত্রি",
+        "aliases": [
+          "২৫শে মার্চের কালরাত্রি"
+        ]
+      },
+      {
+        "entity_id": "e4",
+        "name": "জাতীয় গণহত্যা দিবস",
+        "entity_type": "EVENT",
+        "page_id": "p020",
+        "chunk_id": "p020_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "জাতীয় গণহত্যা দিবস",
+        "aliases": [
+          "জাতীয় গণহত্যা দিবস"
+        ]
+      },
+      {
+        "entity_id": "e5",
+        "name": "গণহত্যা",
+        "entity_type": "EVENT",
+        "page_id": "p020",
+        "chunk_id": "p020_c002",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "গণহত্যা",
+        "aliases": [
+          "গণহত্যা"
+        ]
+      },
+      {
+        "entity_id": "e2",
+        "name": "জল্লাদের দরবার",
+        "entity_type": "EVENT",
+        "page_id": "p020",
+        "chunk_id": "p020_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "'জল্লাদের দরবার'",
+        "aliases": [
+          "জল্লাদের দরবার"
+        ]
+      },
+      {
+        "entity_id": "e1",
+        "name": "চরমপত্র",
+        "entity_type": "EVENT",
+        "page_id": "p020",
+        "chunk_id": "p020_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "চরমপত্র",
+        "aliases": [
+          "চরমপত্র"
+        ]
+      },
+      {
+        "entity_id": "e5",
+        "name": "১৯৭১ সাল",
+        "entity_type": "DATE/PERIOD",
+        "page_id": "p020",
+        "chunk_id": "p020_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "১৯৭১ সালের",
+        "aliases": [
+          "১৯৭১ সাল"
+        ]
+      },
+      {
+        "entity_id": "e22",
+        "name": "১৯৭০ সাল",
+        "entity_type": "DATE/PERIOD",
+        "page_id": "p020",
+        "chunk_id": "p020_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "১৯৭০ সালের",
+        "aliases": [
+          "১৯৭০ সাল"
+        ]
+      },
+      {
+        "entity_id": "e6",
+        "name": "২০২৬",
+        "entity_type": "DATE/PERIOD",
+        "page_id": "p020",
+        "chunk_id": "p020_c002",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "২০২৬",
+        "aliases": [
+          "২০২৬"
+        ]
+      },
+      {
+        "entity_id": "e7",
+        "name": "৬ ডিসেম্বর",
+        "entity_type": "DATE/PERIOD",
+        "page_id": "p020",
+        "chunk_id": "p020_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "৬ ডিসেম্বর",
+        "aliases": [
+          "৬ ডিসেম্বর"
+        ]
+      },
+      {
+        "entity_id": "e12",
+        "name": "সোভিয়েত ইউনিয়ন",
+        "entity_type": "LOCATION",
+        "page_id": "p020",
+        "chunk_id": "p020_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "সোভিয়েত ইউনিয়ন",
+        "aliases": [
+          "সোভিয়েত ইউনিয়ন"
+        ]
+      },
+      {
+        "entity_id": "e20",
+        "name": "চেকোস্রোভাকিয়া",
+        "entity_type": "LOCATION",
+        "page_id": "p020",
+        "chunk_id": "p020_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "চেকোস্রোভাকিয়া",
+        "aliases": [
+          "চেকোস্রোভাকিয়া"
+        ]
+      },
+      {
+        "entity_id": "e21",
+        "name": "পূর্ব জার্মানি",
+        "entity_type": "LOCATION",
+        "page_id": "p020",
+        "chunk_id": "p020_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "পূর্ব জার্মানি",
+        "aliases": [
+          "পূর্ব জার্মানি"
+        ]
+      },
+      {
+        "entity_id": "e16",
+        "name": "যুগোস্নাভিয়া",
+        "entity_type": "LOCATION",
+        "page_id": "p020",
+        "chunk_id": "p020_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "যুগোস্নাভিয়া",
+        "aliases": [
+          "যুগোস্নাভিয়া"
+        ]
+      },
+      {
+        "entity_id": "e17",
+        "name": "পোল্যান্ড",
+        "entity_type": "LOCATION",
+        "page_id": "p020",
+        "chunk_id": "p020_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "পোল্যান্ড",
+        "aliases": [
+          "পোল্যান্ড"
+        ]
+      },
+      {
+        "entity_id": "e19",
+        "name": "বুলগেরিয়া",
+        "entity_type": "LOCATION",
+        "page_id": "p020",
+        "chunk_id": "p020_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "বুলগেরিয়া",
+        "aliases": [
+          "বুলগেরিয়া"
+        ]
+      },
+      {
+        "entity_id": "e18",
+        "name": "হাঙ্গেরি",
+        "entity_type": "LOCATION",
+        "page_id": "p020",
+        "chunk_id": "p020_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "হাঙ্গেরি",
+        "aliases": [
+          "হাঙ্গেরি"
+        ]
+      },
+      {
+        "entity_id": "e13",
+        "name": "রাশিয়া",
+        "entity_type": "LOCATION",
+        "page_id": "p020",
+        "chunk_id": "p020_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "রাশিয়া",
+        "aliases": [
+          "রাশিয়া"
+        ]
+      },
+      {
+        "entity_id": "e15",
+        "name": "কিউবা",
+        "entity_type": "LOCATION",
+        "page_id": "p020",
+        "chunk_id": "p020_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "কিউবা",
+        "aliases": [
+          "কিউবা"
+        ]
+      },
+      {
+        "entity_id": "e2",
+        "name": "লন্ডন",
+        "entity_type": "LOCATION",
+        "page_id": "p020",
+        "chunk_id": "p020_c002",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "লন্ডন",
+        "aliases": [
+          "লন্ডন"
+        ]
+      },
+      {
+        "entity_id": "e6",
+        "name": "ভারত",
+        "entity_type": "LOCATION",
+        "page_id": "p020",
+        "chunk_id": "p020_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "ভারত",
+        "aliases": [
+          "ভারত"
+        ]
+      },
+      {
+        "entity_id": "e3",
+        "name": "পাকিস্তানি বাহিনী",
+        "entity_type": "ORGANIZATION",
+        "page_id": "p020",
+        "chunk_id": "p020_c002",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "পাকিস্তানি বাহিনী",
+        "aliases": [
+          "পাকিস্তানি বাহিনী"
+        ]
+      },
+      {
+        "entity_id": "e8",
+        "name": "মুক্তি বাহিনী",
+        "entity_type": "ORGANIZATION",
+        "page_id": "p020",
+        "chunk_id": "p020_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "মুক্তিবাহিনী",
+        "aliases": [
+          "মুক্তি বাহিনী"
+        ]
+      },
+      {
+        "entity_id": "e9",
+        "name": "ভারতীয় বাহিনী",
+        "entity_type": "ORGANIZATION",
+        "page_id": "p020",
+        "chunk_id": "p020_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "ভারতীয় বাহিনী",
+        "aliases": [
+          "ভারতীয় বাহিনী"
+        ]
+      },
+      {
+        "entity_id": "e10",
+        "name": "যৌথ কমান্ড",
+        "entity_type": "ORGANIZATION",
+        "page_id": "p020",
+        "chunk_id": "p020_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "যৌথ কমান্ড",
+        "aliases": [
+          "যৌথ কমান্ড"
+        ]
+      },
+      {
+        "entity_id": "e1",
+        "name": "বিবিসি",
+        "entity_type": "ORGANIZATION",
+        "page_id": "p020",
+        "chunk_id": "p020_c002",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "বিবিসি",
+        "aliases": [
+          "বিবিসি"
+        ]
+      },
+      {
+        "entity_id": "e14",
+        "name": "জেনারেল ইয়াহিয়া খান",
+        "entity_type": "PERSON",
+        "page_id": "p020",
+        "chunk_id": "p020_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "জেনারেল ইয়াহিয়া খান",
+        "aliases": [
+          "জেনারেল ইয়াহিয়া খান"
+        ]
+      },
+      {
+        "entity_id": "e11",
+        "name": "জেনারেল এ কে নিয়াজী",
+        "entity_type": "PERSON",
+        "page_id": "p020",
+        "chunk_id": "p020_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "জেনারেল এ কে নিয়াজী",
+        "aliases": [
+          "জেনারেল এ কে নিয়াজী"
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "relation_id": "r1",
+        "head_text": "ভারত",
+        "head_type": "DOCUMENT/TREATY/LAW",
+        "relation_type": "occurred_on",
+        "tail_text": "৬ ডিসেম্বর",
+        "tail_type": "DATE/PERIOD",
+        "page_id": "p020",
+        "chunk_id": "p020_c001",
+        "evidence_span": "ভারত ৬ ডিসেম্বর আনুষ্ঠানিকভাবে বাহলাদেশকে স্বীকৃতি প্রদান করে।"
+      },
+      {
+        "relation_id": "r1",
+        "head_text": "পাকিস্তানি বাহিনী",
+        "head_type": "ORGANIZATION",
+        "relation_type": "participated_in",
+        "tail_text": "গণহত্যা",
+        "tail_type": "EVENT",
+        "page_id": "p020",
+        "chunk_id": "p020_c002",
+        "evidence_span": "পাকিস্তানি বাহিনীর গণহত্যা"
+      }
+    ],
+    "events": [
+      {
+        "event_id": "ev1",
+        "event_type": "গণহত্যা",
+        "trigger_name": "গণহত্যা",
+        "participants": [
+          {
+            "name": "পাকিস্তানি বাহিনী",
+            "entity_type": "ORGANIZATION",
+            "role": "perpetrator"
+          }
+        ],
+        "location": null,
+        "date": null,
+        "causes": [],
+        "consequences": [],
+        "page_id": "p020",
+        "chunk_id": "p020_c002",
+        "evidence_span": "পাকিস্তানি বাহিনীর গণহত্যা"
+      }
+    ]
+  }
+}

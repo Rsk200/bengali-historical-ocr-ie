@@ -1,0 +1,49 @@
+{
+  "page_id": "p113",
+  "source_name": "tesseract_raw",
+  "model_name": "gemini",
+  "split": "test",
+  "chunk_count": 1,
+  "entities": [
+    {
+      "entity_id": "e1",
+      "name": "বাংলাদেশ",
+      "entity_type": "LOCATION",
+      "page_id": "p113",
+      "chunk_id": "p113_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "বাংলাদেশের ক্ষেত্রে একটি বিশেষ দিক হচ্ছে সার্বিক সক্ষমতা অর্জন।"
+    }
+  ],
+  "relations": [],
+  "events": [],
+  "chunk_metadata": [
+    {
+      "attempts": 1,
+      "latency_sec": 6.779,
+      "status": "SUCCESS",
+      "ungrounded_count": 1,
+      "unsupported_item_rate": 1.0
+    }
+  ],
+  "postprocessed_kg": {
+    "entities": [
+      {
+        "entity_id": "e1",
+        "name": "বাংলাদেশ",
+        "entity_type": "LOCATION",
+        "page_id": "p113",
+        "chunk_id": "p113_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "বাংলাদেশের ক্ষেত্রে একটি বিশেষ দিক হচ্ছে সার্বিক সক্ষমতা অর্জন।",
+        "aliases": [
+          "বাংলাদেশ"
+        ]
+      }
+    ],
+    "relations": [],
+    "events": []
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "source_name": "tesseract_raw",
+  "split": "test",
+  "page_count": 27,
+  "unsupported_item_rate": 0.2171,
+  "total_raw_items": 539,
+  "total_ungrounded_items": 117
+}

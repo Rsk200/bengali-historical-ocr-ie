@@ -1,0 +1,1251 @@
+{
+  "page_id": "p022",
+  "source_name": "tesseract_raw",
+  "model_name": "gemini",
+  "split": "test",
+  "chunk_count": 2,
+  "entities": [
+    {
+      "entity_id": "e1",
+      "name": "নব্বইয়ের গণঅভ্যুত্থান",
+      "entity_type": "EVENT",
+      "page_id": "p022",
+      "chunk_id": "p022_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "নব্বইয়ের গণঅভ্যুত্থান"
+    },
+    {
+      "entity_id": "e2",
+      "name": "১৯৭৫ সালে",
+      "entity_type": "DATE/PERIOD",
+      "page_id": "p022",
+      "chunk_id": "p022_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "১৯৭৫ সালে"
+    },
+    {
+      "entity_id": "e3",
+      "name": "শেখ মুজিব",
+      "entity_type": "PERSON",
+      "page_id": "p022",
+      "chunk_id": "p022_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "শেখ মুজিব"
+    },
+    {
+      "entity_id": "e4",
+      "name": "সংবিধানের চতুর্থ সংশোধনী",
+      "entity_type": "DOCUMENT/TREATY/LAW",
+      "page_id": "p022",
+      "chunk_id": "p022_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "সংবিধানের চতুর্থ সংশোধনীর"
+    },
+    {
+      "entity_id": "e5",
+      "name": "বাকশাল",
+      "entity_type": "ORGANIZATION",
+      "page_id": "p022",
+      "chunk_id": "p022_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "বাকশাল"
+    },
+    {
+      "entity_id": "e6",
+      "name": "১৯৭৯ সালে",
+      "entity_type": "DATE/PERIOD",
+      "page_id": "p022",
+      "chunk_id": "p022_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "১৯৭৯ সালে"
+    },
+    {
+      "entity_id": "e7",
+      "name": "জিয়াউর রহমান",
+      "entity_type": "PERSON",
+      "page_id": "p022",
+      "chunk_id": "p022_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "জিয়াউর রহমান"
+    },
+    {
+      "entity_id": "e8",
+      "name": "১৯৮১ সালের মে মাসে",
+      "entity_type": "DATE/PERIOD",
+      "page_id": "p022",
+      "chunk_id": "p022_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "১৯৮১ সালের মে মাসে"
+    },
+    {
+      "entity_id": "e9",
+      "name": "ব্যর্থ সামরিক অভ্যু্থান",
+      "entity_type": "EVENT",
+      "page_id": "p022",
+      "chunk_id": "p022_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "ব্যর্থ সামরিক অভ্যু্থানে"
+    },
+    {
+      "entity_id": "e10",
+      "name": "হোসেইন মোহাম্মদ এরশাদ",
+      "entity_type": "PERSON",
+      "page_id": "p022",
+      "chunk_id": "p022_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "হোসেইন মোহাম্মদ এরশাদ"
+    },
+    {
+      "entity_id": "e11",
+      "name": "আব্দুস সাত্তার",
+      "entity_type": "PERSON",
+      "page_id": "p022",
+      "chunk_id": "p022_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "আব্দুস সাত্তারকে"
+    },
+    {
+      "entity_id": "e12",
+      "name": "১৫ দলীয় জোট",
+      "entity_type": "ORGANIZATION",
+      "page_id": "p022",
+      "chunk_id": "p022_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "১৫ দলীয় জোট"
+    },
+    {
+      "entity_id": "e13",
+      "name": "আওয়ামী লীগ",
+      "entity_type": "ORGANIZATION",
+      "page_id": "p022",
+      "chunk_id": "p022_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "আওয়ামী লীগের"
+    },
+    {
+      "entity_id": "e14",
+      "name": "৭ দলীয় জোট",
+      "entity_type": "ORGANIZATION",
+      "page_id": "p022",
+      "chunk_id": "p022_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "৭ দলীয় জোট"
+    },
+    {
+      "entity_id": "e15",
+      "name": "বিএনপি",
+      "entity_type": "ORGANIZATION",
+      "page_id": "p022",
+      "chunk_id": "p022_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "বিএনপির"
+    },
+    {
+      "entity_id": "e16",
+      "name": "৫ দলীয় জোট",
+      "entity_type": "ORGANIZATION",
+      "page_id": "p022",
+      "chunk_id": "p022_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "৫ দলীয় জোট"
+    },
+    {
+      "entity_id": "e17",
+      "name": "৮ দলীয় জোট",
+      "entity_type": "ORGANIZATION",
+      "page_id": "p022",
+      "chunk_id": "p022_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "৮ দলীয় জোট"
+    },
+    {
+      "entity_id": "e18",
+      "name": "সর্বদলীয় ছাত্র এঁক্য",
+      "entity_type": "ORGANIZATION",
+      "page_id": "p022",
+      "chunk_id": "p022_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "সর্বদলীয় ছাত্র এঁক্য"
+    },
+    {
+      "entity_id": "e19",
+      "name": "বাংলাদেশ জামায়াতে ইসলামী",
+      "entity_type": "ORGANIZATION",
+      "page_id": "p022",
+      "chunk_id": "p022_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "বাংলাদেশ জামায়াতে ইসলামী"
+    },
+    {
+      "entity_id": "e20",
+      "name": "নুর হোসেন",
+      "entity_type": "PERSON",
+      "page_id": "p022",
+      "chunk_id": "p022_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "নুর হোসেন"
+    },
+    {
+      "entity_id": "e21",
+      "name": "নাজির উদ্দিন জেহাদ",
+      "entity_type": "PERSON",
+      "page_id": "p022",
+      "chunk_id": "p022_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "নাজির উদ্দিন জেহাদ"
+    },
+    {
+      "entity_id": "e22",
+      "name": "ডা. শামসুল আলম খান মিলন",
+      "entity_type": "PERSON",
+      "page_id": "p022",
+      "chunk_id": "p022_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "ডা. শামসুল আলম খান মিলন"
+    },
+    {
+      "entity_id": "e23",
+      "name": "৬ ডিসেম্বর, ১৯৯০",
+      "entity_type": "DATE/PERIOD",
+      "page_id": "p022",
+      "chunk_id": "p022_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "৬ ডিসেম্বর, ১৯৯০"
+    },
+    {
+      "entity_id": "e24",
+      "name": "এরশাদ সরকারের পতন",
+      "entity_type": "EVENT",
+      "page_id": "p022",
+      "chunk_id": "p022_c001",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "এরশাদ সরকারের পতন"
+    },
+    {
+      "entity_id": "e1",
+      "name": "সাহাবুদ্দিন আহমদ",
+      "entity_type": "PERSON",
+      "page_id": "p022",
+      "chunk_id": "p022_c002",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "সাহাবুদ্দিন আহমদ"
+    },
+    {
+      "entity_id": "e2",
+      "name": "তত্ত্বাবধায়ক সরকার",
+      "entity_type": "ORGANIZATION",
+      "page_id": "p022",
+      "chunk_id": "p022_c002",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "তন্ত্ীবধায়ক সরকার"
+    },
+    {
+      "entity_id": "e3",
+      "name": "বাংলাদেশ জাতীয়তাবাদী দল (বিএনপি)",
+      "entity_type": "ORGANIZATION",
+      "page_id": "p022",
+      "chunk_id": "p022_c002",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "বাংলাদেশ জাতীয়তাবাদী দল (বিএনপি)"
+    },
+    {
+      "entity_id": "e4",
+      "name": "বেগম খালেদা জিয়া",
+      "entity_type": "PERSON",
+      "page_id": "p022",
+      "chunk_id": "p022_c002",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "বেগম খালেদা জিয়া"
+    },
+    {
+      "entity_id": "e5",
+      "name": "জুলাই গণঅভ্যুত্থান",
+      "entity_type": "EVENT",
+      "page_id": "p022",
+      "chunk_id": "p022_c002",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "জুলাই গণঅভ্যু্থান"
+    },
+    {
+      "entity_id": "e6",
+      "name": "১৯৯০-এর গণঅভ্যুত্থান",
+      "entity_type": "EVENT",
+      "page_id": "p022",
+      "chunk_id": "p022_c002",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "১৯৯০-এর গণঅদ্যু্থান"
+    },
+    {
+      "entity_id": "e7",
+      "name": "১৯৯১",
+      "entity_type": "DATE/PERIOD",
+      "page_id": "p022",
+      "chunk_id": "p022_c002",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "১৯৯১"
+    },
+    {
+      "entity_id": "e8",
+      "name": "১৯৯৬",
+      "entity_type": "DATE/PERIOD",
+      "page_id": "p022",
+      "chunk_id": "p022_c002",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "১৯৯৬"
+    },
+    {
+      "entity_id": "e9",
+      "name": "২০০১",
+      "entity_type": "DATE/PERIOD",
+      "page_id": "p022",
+      "chunk_id": "p022_c002",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "২০০১"
+    },
+    {
+      "entity_id": "e10",
+      "name": "২০০৬ সালের নির্বাচন",
+      "entity_type": "EVENT",
+      "page_id": "p022",
+      "chunk_id": "p022_c002",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "২০০৬ সালের নির্বাচন"
+    },
+    {
+      "entity_id": "e11",
+      "name": "২০০৭ সালের জানুয়ারি মাস",
+      "entity_type": "DATE/PERIOD",
+      "page_id": "p022",
+      "chunk_id": "p022_c002",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "২০০৭ সালের জানুয়ারি মাসে"
+    },
+    {
+      "entity_id": "e12",
+      "name": "সেনাসমর্থিত সরকার",
+      "entity_type": "ORGANIZATION",
+      "page_id": "p022",
+      "chunk_id": "p022_c002",
+      "char_start": null,
+      "char_end": null,
+      "evidence_span": "সেনাসমর্থিত সরকার"
+    }
+  ],
+  "relations": [
+    {
+      "relation_id": "r1",
+      "head_text": "শেখ মুজিব",
+      "head_type": "PERSON",
+      "relation_type": "signed_issued",
+      "tail_text": "সংবিধানের চতুর্থ সংশোধনী",
+      "tail_type": "DOCUMENT/TREATY/LAW",
+      "page_id": "p022",
+      "chunk_id": "p022_c001",
+      "evidence_span": "শেখ মুজিব সরকার সংবিধানের চতুর্থ সংশোধনীর মাধ্যমে"
+    },
+    {
+      "relation_id": "r2",
+      "head_text": "সংবিধানের চতুর্থ সংশোধনী",
+      "head_type": "DOCUMENT/TREATY/LAW",
+      "relation_type": "occurred_on",
+      "tail_text": "১৯৭৫ সালে",
+      "tail_type": "DATE/PERIOD",
+      "page_id": "p022",
+      "chunk_id": "p022_c001",
+      "evidence_span": "১৯৭৫ সালে শেখ মুজিব সরকার সংবিধানের চতুর্থ সংশোধনীর মাধ্যমে"
+    },
+    {
+      "relation_id": "r3",
+      "head_text": "সংবিধানের চতুর্থ সংশোধনী",
+      "head_type": "EVENT",
+      "relation_type": "resulted_in",
+      "tail_text": "বাকশাল",
+      "tail_type": "ORGANIZATION",
+      "page_id": "p022",
+      "chunk_id": "p022_c001",
+      "evidence_span": "চতুর্থ সংশোধনীর মাধ্যমে একদলীয় শাসনব্যবস্থা বাকশাল প্রতিষ্ঠা করেন"
+    },
+    {
+      "relation_id": "r4",
+      "head_text": "ব্যর্থ সামরিক অভ্যু্থান",
+      "head_type": "EVENT",
+      "relation_type": "occurred_on",
+      "tail_text": "১৯৮১ সালের মে মাসে",
+      "tail_type": "DATE/PERIOD",
+      "page_id": "p022",
+      "chunk_id": "p022_c001",
+      "evidence_span": "১৯৮১ সালের মে মাসে একটি ব্যর্থ সামরিক অভ্যু্থানে"
+    },
+    {
+      "relation_id": "r5",
+      "head_text": "জিয়াউর রহমান",
+      "head_type": "PERSON",
+      "relation_type": "participated_in",
+      "tail_text": "ব্যর্থ সামরিক অভ্যু্থান",
+      "tail_type": "EVENT",
+      "page_id": "p022",
+      "chunk_id": "p022_c001",
+      "evidence_span": "১৯৮১ সালের মে মাসে একটি ব্যর্থ সামরিক অভ্যু্থানে রাষ্ট্রপতি জিয়াউর রহমান শাহাদাত বরণ করেন"
+    },
+    {
+      "relation_id": "r6",
+      "head_text": "নুর হোসেন",
+      "head_type": "PERSON",
+      "relation_type": "participated_in",
+      "tail_text": "নব্বইয়ের গণঅভ্যুত্থান",
+      "tail_type": "EVENT",
+      "page_id": "p022",
+      "chunk_id": "p022_c001",
+      "evidence_span": "নুর হোসেন... জীবন দান করেন"
+    },
+    {
+      "relation_id": "r7",
+      "head_text": "এরশাদ সরকারের পতন",
+      "head_type": "EVENT",
+      "relation_type": "occurred_on",
+      "tail_text": "৬ ডিসেম্বর, ১৯৯০",
+      "tail_type": "DATE/PERIOD",
+      "page_id": "p022",
+      "chunk_id": "p022_c001",
+      "evidence_span": "৬ ডিসেম্বর, ১৯৯০ সালে স্বৈরাচারী এরশাদ সরকারের পতন ঘটে"
+    },
+    {
+      "relation_id": "r1",
+      "head_text": "তত্ত্বাবধায়ক সরকার",
+      "head_type": "ORGANIZATION",
+      "relation_type": "led_by",
+      "tail_text": "সাহাবুদ্দিন আহমদ",
+      "tail_type": "PERSON",
+      "page_id": "p022",
+      "chunk_id": "p022_c002",
+      "evidence_span": "সাহাবুদ্দিন আহমদের নেতৃত্বে তন্ত্ীবধায়ক সরকার গঠিত হয়"
+    },
+    {
+      "relation_id": "r2",
+      "head_text": "বেগম খালেদা জিয়া",
+      "head_type": "PERSON",
+      "relation_type": "member_of",
+      "tail_text": "বাংলাদেশ জাতীয়তাবাদী দল (বিএনপি)",
+      "tail_type": "ORGANIZATION",
+      "page_id": "p022",
+      "chunk_id": "p022_c002",
+      "evidence_span": "বাংলাদেশ জাতীয়তাবাদী দল (বিএনপি) এর চেয়ারম্যানপারসন বেগম খালেদা জিয়া"
+    }
+  ],
+  "events": [
+    {
+      "event_id": "ev1",
+      "event_type": "ESTABLISHMENT",
+      "trigger_name": "প্রতিষ্ঠা করেন",
+      "participants": [
+        {
+          "name": "শেখ মুজিব",
+          "entity_type": "PERSON",
+          "role": "Leader"
+        },
+        {
+          "name": "বাকশাল",
+          "entity_type": "ORGANIZATION",
+          "role": "Organization Established"
+        }
+      ],
+      "location": "বাংলাদেশ",
+      "date": "১৯৭৫ সালে",
+      "causes": [
+        "সংবিধানের চতুর্থ সংশোধনী"
+      ],
+      "consequences": [
+        "গণতান্ত্রিক অগ্রযাত্রা থেমে যায়"
+      ],
+      "page_id": "p022",
+      "chunk_id": "p022_c001",
+      "evidence_span": "১৯৭৫ সালে শেখ মুজিব সরকার সংবিধানের চতুর্থ সংশোধনীর মাধ্যমে একদলীয় শাসনব্যবস্থা বাকশাল প্রতিষ্ঠা করেন"
+    },
+    {
+      "event_id": "ev2",
+      "event_type": "COUP",
+      "trigger_name": "ব্যর্থ সামরিক অভ্যু্থান",
+      "participants": [
+        {
+          "name": "জিয়াউর রহমান",
+          "entity_type": "PERSON",
+          "role": "Victim"
+        }
+      ],
+      "location": null,
+      "date": "১৯৮১ সালের মে মাসে",
+      "causes": [],
+      "consequences": [
+        "জিয়াউর রহমান শাহাদাত বরণ করেন"
+      ],
+      "page_id": "p022",
+      "chunk_id": "p022_c001",
+      "evidence_span": "১৯৮১ সালের মে মাসে একটি ব্যর্থ সামরিক অভ্যু্থানে রাষ্ট্রপতি জিয়াউর রহমান শাহাদাত বরণ করেন"
+    },
+    {
+      "event_id": "ev3",
+      "event_type": "FALL OF GOVERNMENT",
+      "trigger_name": "পতন ঘটে",
+      "participants": [
+        {
+          "name": "হোসেইন মোহাম্মদ এরশাদ",
+          "entity_type": "PERSON",
+          "role": "Deposed Leader"
+        }
+      ],
+      "location": null,
+      "date": "৬ ডিসেম্বর, ১৯৯০",
+      "causes": [
+        "নব্বইয়ের গণঅভ্যুত্থান"
+      ],
+      "consequences": [],
+      "page_id": "p022",
+      "chunk_id": "p022_c001",
+      "evidence_span": "৬ ডিসেম্বর, ১৯৯০ সালে স্বৈরাচারী এরশাদ সরকারের পতন ঘটে"
+    },
+    {
+      "event_id": "ev1",
+      "event_type": "POLITICAL FORMATION",
+      "trigger_name": "সরকার গঠিত হয়",
+      "participants": [
+        {
+          "name": "সাহাবুদ্দিন আহমদ",
+          "entity_type": "PERSON",
+          "role": "Leader"
+        },
+        {
+          "name": "তত্ত্বাবধায়ক সরকার",
+          "entity_type": "ORGANIZATION",
+          "role": "Government"
+        }
+      ],
+      "location": "",
+      "date": "",
+      "causes": [],
+      "consequences": [],
+      "page_id": "p022",
+      "chunk_id": "p022_c002",
+      "evidence_span": "ত তৎকালীন প্রধান বিচারপতি সাহাবুদ্দিন আহমদের নেতৃত্বে তন্ত্ীবধায়ক সরকার গঠিত হয়।"
+    }
+  ],
+  "chunk_metadata": [
+    {
+      "attempts": 1,
+      "latency_sec": 30.991,
+      "status": "SUCCESS",
+      "ungrounded_count": 10,
+      "unsupported_item_rate": 0.2941
+    },
+    {
+      "attempts": 1,
+      "latency_sec": 7.046,
+      "status": "SUCCESS",
+      "ungrounded_count": 4,
+      "unsupported_item_rate": 0.2667
+    }
+  ],
+  "postprocessed_kg": {
+    "entities": [
+      {
+        "entity_id": "e9",
+        "name": "ব্যর্থ সামরিক অভ্যু্থান",
+        "entity_type": "EVENT",
+        "page_id": "p022",
+        "chunk_id": "p022_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "ব্যর্থ সামরিক অভ্যু্থানে",
+        "aliases": [
+          "ব্যর্থ সামরিক অভ্যু্থান"
+        ]
+      },
+      {
+        "entity_id": "e1",
+        "name": "নব্বইয়ের গণঅভ্যুত্থান",
+        "entity_type": "EVENT",
+        "page_id": "p022",
+        "chunk_id": "p022_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "নব্বইয়ের গণঅভ্যুত্থান",
+        "aliases": [
+          "নব্বইয়ের গণঅভ্যুত্থান"
+        ]
+      },
+      {
+        "entity_id": "e6",
+        "name": "১৯৯০-এর গণঅভ্যুত্থান",
+        "entity_type": "EVENT",
+        "page_id": "p022",
+        "chunk_id": "p022_c002",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "১৯৯০-এর গণঅদ্যু্থান",
+        "aliases": [
+          "১৯৯০-এর গণঅভ্যুত্থান"
+        ]
+      },
+      {
+        "entity_id": "e10",
+        "name": "২০০৬ সালের নির্বাচন",
+        "entity_type": "EVENT",
+        "page_id": "p022",
+        "chunk_id": "p022_c002",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "২০০৬ সালের নির্বাচন",
+        "aliases": [
+          "২০০৬ সালের নির্বাচন"
+        ]
+      },
+      {
+        "entity_id": "e5",
+        "name": "জুলাই গণঅভ্যুত্থান",
+        "entity_type": "EVENT",
+        "page_id": "p022",
+        "chunk_id": "p022_c002",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "জুলাই গণঅভ্যু্থান",
+        "aliases": [
+          "জুলাই গণঅভ্যুত্থান"
+        ]
+      },
+      {
+        "entity_id": "e24",
+        "name": "এরশাদ সরকারের পতন",
+        "entity_type": "EVENT",
+        "page_id": "p022",
+        "chunk_id": "p022_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "এরশাদ সরকারের পতন",
+        "aliases": [
+          "এরশাদ সরকারের পতন"
+        ]
+      },
+      {
+        "entity_id": "e11",
+        "name": "২০০৭ সালের জানুয়ারি মাস",
+        "entity_type": "DATE/PERIOD",
+        "page_id": "p022",
+        "chunk_id": "p022_c002",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "২০০৭ সালের জানুয়ারি মাসে",
+        "aliases": [
+          "২০০৭ সালের জানুয়ারি মাস"
+        ]
+      },
+      {
+        "entity_id": "e23",
+        "name": "৬ ডিসেম্বর, ১৯৯০",
+        "entity_type": "DATE/PERIOD",
+        "page_id": "p022",
+        "chunk_id": "p022_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "৬ ডিসেম্বর, ১৯৯০",
+        "aliases": [
+          "৬ ডিসেম্বর, ১৯৯০"
+        ]
+      },
+      {
+        "entity_id": "e7",
+        "name": "১৯৯১",
+        "entity_type": "DATE/PERIOD",
+        "page_id": "p022",
+        "chunk_id": "p022_c002",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "১৯৯১",
+        "aliases": [
+          "১৯৯১"
+        ]
+      },
+      {
+        "entity_id": "e8",
+        "name": "১৯৯৬",
+        "entity_type": "DATE/PERIOD",
+        "page_id": "p022",
+        "chunk_id": "p022_c002",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "১৯৯৬",
+        "aliases": [
+          "১৯৯৬"
+        ]
+      },
+      {
+        "entity_id": "e9",
+        "name": "২০০১",
+        "entity_type": "DATE/PERIOD",
+        "page_id": "p022",
+        "chunk_id": "p022_c002",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "২০০১",
+        "aliases": [
+          "২০০১"
+        ]
+      },
+      {
+        "entity_id": "e8",
+        "name": "১৯৮১ সালের মে মাসে",
+        "entity_type": "DATE/PERIOD",
+        "page_id": "p022",
+        "chunk_id": "p022_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "১৯৮১ সালের মে মাসে",
+        "aliases": [
+          "১৯৮১ সালের মে মাসে"
+        ]
+      },
+      {
+        "entity_id": "e2",
+        "name": "১৯৭৫ সালে",
+        "entity_type": "DATE/PERIOD",
+        "page_id": "p022",
+        "chunk_id": "p022_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "১৯৭৫ সালে",
+        "aliases": [
+          "১৯৭৫ সালে"
+        ]
+      },
+      {
+        "entity_id": "e6",
+        "name": "১৯৭৯ সালে",
+        "entity_type": "DATE/PERIOD",
+        "page_id": "p022",
+        "chunk_id": "p022_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "১৯৭৯ সালে",
+        "aliases": [
+          "১৯৭৯ সালে"
+        ]
+      },
+      {
+        "entity_id": "e22",
+        "name": "ডা. শামসুল আলম খান মিলন",
+        "entity_type": "PERSON",
+        "page_id": "p022",
+        "chunk_id": "p022_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "ডা. শামসুল আলম খান মিলন",
+        "aliases": [
+          "ডা. শামসুল আলম খান মিলন"
+        ]
+      },
+      {
+        "entity_id": "e10",
+        "name": "হোসেইন মোহাম্মদ এরশাদ",
+        "entity_type": "PERSON",
+        "page_id": "p022",
+        "chunk_id": "p022_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "হোসেইন মোহাম্মদ এরশাদ",
+        "aliases": [
+          "হোসেইন মোহাম্মদ এরশাদ"
+        ]
+      },
+      {
+        "entity_id": "e21",
+        "name": "নাজির উদ্দিন জেহাদ",
+        "entity_type": "PERSON",
+        "page_id": "p022",
+        "chunk_id": "p022_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "নাজির উদ্দিন জেহাদ",
+        "aliases": [
+          "নাজির উদ্দিন জেহাদ"
+        ]
+      },
+      {
+        "entity_id": "e1",
+        "name": "সাহাবুদ্দিন আহমদ",
+        "entity_type": "PERSON",
+        "page_id": "p022",
+        "chunk_id": "p022_c002",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "সাহাবুদ্দিন আহমদ",
+        "aliases": [
+          "সাহাবুদ্দিন আহমদ"
+        ]
+      },
+      {
+        "entity_id": "e4",
+        "name": "বেগম খালেদা জিয়া",
+        "entity_type": "PERSON",
+        "page_id": "p022",
+        "chunk_id": "p022_c002",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "বেগম খালেদা জিয়া",
+        "aliases": [
+          "বেগম খালেদা জিয়া"
+        ]
+      },
+      {
+        "entity_id": "e7",
+        "name": "জিয়াউর রহমান",
+        "entity_type": "PERSON",
+        "page_id": "p022",
+        "chunk_id": "p022_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "জিয়াউর রহমান",
+        "aliases": [
+          "জিয়াউর রহমান"
+        ]
+      },
+      {
+        "entity_id": "e3",
+        "name": "শেখ মুজিব",
+        "entity_type": "PERSON",
+        "page_id": "p022",
+        "chunk_id": "p022_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "শেখ মুজিব",
+        "aliases": [
+          "শেখ মুজিব"
+        ]
+      },
+      {
+        "entity_id": "e20",
+        "name": "নুর হোসেন",
+        "entity_type": "PERSON",
+        "page_id": "p022",
+        "chunk_id": "p022_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "নুর হোসেন",
+        "aliases": [
+          "নুর হোসেন"
+        ]
+      },
+      {
+        "entity_id": "e11",
+        "name": "আব্দুস সাত্তার",
+        "entity_type": "PERSON",
+        "page_id": "p022",
+        "chunk_id": "p022_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "আব্দুস সাত্তারকে",
+        "aliases": [
+          "আব্দুস সাত্তার"
+        ]
+      },
+      {
+        "entity_id": "e4",
+        "name": "সংবিধানের চতুর্থ সংশোধনী",
+        "entity_type": "DOCUMENT/TREATY/LAW",
+        "page_id": "p022",
+        "chunk_id": "p022_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "সংবিধানের চতুর্থ সংশোধনীর",
+        "aliases": [
+          "সংবিধানের চতুর্থ সংশোধনী"
+        ]
+      },
+      {
+        "entity_id": "e19",
+        "name": "বাংলাদেশ জামায়াতে ইসলামী",
+        "entity_type": "ORGANIZATION",
+        "page_id": "p022",
+        "chunk_id": "p022_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "বাংলাদেশ জামায়াতে ইসলামী",
+        "aliases": [
+          "বাংলাদেশ জামায়াতে ইসলামী"
+        ]
+      },
+      {
+        "entity_id": "e18",
+        "name": "সর্বদলীয় ছাত্র এঁক্য",
+        "entity_type": "ORGANIZATION",
+        "page_id": "p022",
+        "chunk_id": "p022_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "সর্বদলীয় ছাত্র এঁক্য",
+        "aliases": [
+          "সর্বদলীয় ছাত্র এঁক্য"
+        ]
+      },
+      {
+        "entity_id": "e12",
+        "name": "১৫ দলীয় জোট",
+        "entity_type": "ORGANIZATION",
+        "page_id": "p022",
+        "chunk_id": "p022_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "১৫ দলীয় জোট",
+        "aliases": [
+          "১৫ দলীয় জোট"
+        ]
+      },
+      {
+        "entity_id": "e13",
+        "name": "আওয়ামী লীগ",
+        "entity_type": "ORGANIZATION",
+        "page_id": "p022",
+        "chunk_id": "p022_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "আওয়ামী লীগের",
+        "aliases": [
+          "আওয়ামী লীগ"
+        ]
+      },
+      {
+        "entity_id": "e14",
+        "name": "৭ দলীয় জোট",
+        "entity_type": "ORGANIZATION",
+        "page_id": "p022",
+        "chunk_id": "p022_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "৭ দলীয় জোট",
+        "aliases": [
+          "৭ দলীয় জোট"
+        ]
+      },
+      {
+        "entity_id": "e16",
+        "name": "৫ দলীয় জোট",
+        "entity_type": "ORGANIZATION",
+        "page_id": "p022",
+        "chunk_id": "p022_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "৫ দলীয় জোট",
+        "aliases": [
+          "৫ দলীয় জোট"
+        ]
+      },
+      {
+        "entity_id": "e17",
+        "name": "৮ দলীয় জোট",
+        "entity_type": "ORGANIZATION",
+        "page_id": "p022",
+        "chunk_id": "p022_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "৮ দলীয় জোট",
+        "aliases": [
+          "৮ দলীয় জোট"
+        ]
+      },
+      {
+        "entity_id": "e5",
+        "name": "বাকশাল",
+        "entity_type": "ORGANIZATION",
+        "page_id": "p022",
+        "chunk_id": "p022_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "বাকশাল",
+        "aliases": [
+          "বাকশাল"
+        ]
+      },
+      {
+        "entity_id": "e15",
+        "name": "বিএনপি",
+        "entity_type": "ORGANIZATION",
+        "page_id": "p022",
+        "chunk_id": "p022_c001",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "বিএনপির",
+        "aliases": [
+          "বিএনপি"
+        ]
+      },
+      {
+        "entity_id": "e3",
+        "name": "বাংলাদেশ জাতীয়তাবাদী দল (বিএনপি)",
+        "entity_type": "ORGANIZATION",
+        "page_id": "p022",
+        "chunk_id": "p022_c002",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "বাংলাদেশ জাতীয়তাবাদী দল (বিএনপি)",
+        "aliases": [
+          "বাংলাদেশ জাতীয়তাবাদী দল (বিএনপি)"
+        ]
+      },
+      {
+        "entity_id": "e2",
+        "name": "তত্ত্বাবধায়ক সরকার",
+        "entity_type": "ORGANIZATION",
+        "page_id": "p022",
+        "chunk_id": "p022_c002",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "তন্ত্ীবধায়ক সরকার",
+        "aliases": [
+          "তত্ত্বাবধায়ক সরকার"
+        ]
+      },
+      {
+        "entity_id": "e12",
+        "name": "সেনাসমর্থিত সরকার",
+        "entity_type": "ORGANIZATION",
+        "page_id": "p022",
+        "chunk_id": "p022_c002",
+        "char_start": null,
+        "char_end": null,
+        "evidence_span": "সেনাসমর্থিত সরকার",
+        "aliases": [
+          "সেনাসমর্থিত সরকার"
+        ]
+      }
+    ],
+    "relations": [
+      {
+        "relation_id": "r1",
+        "head_text": "শেখ মুজিব",
+        "head_type": "PERSON",
+        "relation_type": "signed_issued",
+        "tail_text": "সংবিধানের চতুর্থ সংশোধনী",
+        "tail_type": "DOCUMENT/TREATY/LAW",
+        "page_id": "p022",
+        "chunk_id": "p022_c001",
+        "evidence_span": "শেখ মুজিব সরকার সংবিধানের চতুর্থ সংশোধনীর মাধ্যমে"
+      },
+      {
+        "relation_id": "r2",
+        "head_text": "সংবিধানের চতুর্থ সংশোধনী",
+        "head_type": "DOCUMENT/TREATY/LAW",
+        "relation_type": "occurred_on",
+        "tail_text": "১৯৭৫ সালে",
+        "tail_type": "DATE/PERIOD",
+        "page_id": "p022",
+        "chunk_id": "p022_c001",
+        "evidence_span": "১৯৭৫ সালে শেখ মুজিব সরকার সংবিধানের চতুর্থ সংশোধনীর মাধ্যমে"
+      },
+      {
+        "relation_id": "r3",
+        "head_text": "সংবিধানের চতুর্থ সংশোধনী",
+        "head_type": "EVENT",
+        "relation_type": "resulted_in",
+        "tail_text": "বাকশাল",
+        "tail_type": "ORGANIZATION",
+        "page_id": "p022",
+        "chunk_id": "p022_c001",
+        "evidence_span": "চতুর্থ সংশোধনীর মাধ্যমে একদলীয় শাসনব্যবস্থা বাকশাল প্রতিষ্ঠা করেন"
+      },
+      {
+        "relation_id": "r4",
+        "head_text": "ব্যর্থ সামরিক অভ্যু্থান",
+        "head_type": "EVENT",
+        "relation_type": "occurred_on",
+        "tail_text": "১৯৮১ সালের মে মাসে",
+        "tail_type": "DATE/PERIOD",
+        "page_id": "p022",
+        "chunk_id": "p022_c001",
+        "evidence_span": "১৯৮১ সালের মে মাসে একটি ব্যর্থ সামরিক অভ্যু্থানে"
+      },
+      {
+        "relation_id": "r5",
+        "head_text": "জিয়াউর রহমান",
+        "head_type": "PERSON",
+        "relation_type": "participated_in",
+        "tail_text": "ব্যর্থ সামরিক অভ্যু্থান",
+        "tail_type": "EVENT",
+        "page_id": "p022",
+        "chunk_id": "p022_c001",
+        "evidence_span": "১৯৮১ সালের মে মাসে একটি ব্যর্থ সামরিক অভ্যু্থানে রাষ্ট্রপতি জিয়াউর রহমান শাহাদাত বরণ করেন"
+      },
+      {
+        "relation_id": "r6",
+        "head_text": "নুর হোসেন",
+        "head_type": "PERSON",
+        "relation_type": "participated_in",
+        "tail_text": "নব্বইয়ের গণঅভ্যুত্থান",
+        "tail_type": "EVENT",
+        "page_id": "p022",
+        "chunk_id": "p022_c001",
+        "evidence_span": "নুর হোসেন... জীবন দান করেন"
+      },
+      {
+        "relation_id": "r7",
+        "head_text": "এরশাদ সরকারের পতন",
+        "head_type": "EVENT",
+        "relation_type": "occurred_on",
+        "tail_text": "৬ ডিসেম্বর, ১৯৯০",
+        "tail_type": "DATE/PERIOD",
+        "page_id": "p022",
+        "chunk_id": "p022_c001",
+        "evidence_span": "৬ ডিসেম্বর, ১৯৯০ সালে স্বৈরাচারী এরশাদ সরকারের পতন ঘটে"
+      },
+      {
+        "relation_id": "r1",
+        "head_text": "তত্ত্বাবধায়ক সরকার",
+        "head_type": "ORGANIZATION",
+        "relation_type": "led_by",
+        "tail_text": "সাহাবুদ্দিন আহমদ",
+        "tail_type": "PERSON",
+        "page_id": "p022",
+        "chunk_id": "p022_c002",
+        "evidence_span": "সাহাবুদ্দিন আহমদের নেতৃত্বে তন্ত্ীবধায়ক সরকার গঠিত হয়"
+      },
+      {
+        "relation_id": "r2",
+        "head_text": "বেগম খালেদা জিয়া",
+        "head_type": "PERSON",
+        "relation_type": "member_of",
+        "tail_text": "বাংলাদেশ জাতীয়তাবাদী দল (বিএনপি)",
+        "tail_type": "ORGANIZATION",
+        "page_id": "p022",
+        "chunk_id": "p022_c002",
+        "evidence_span": "বাংলাদেশ জাতীয়তাবাদী দল (বিএনপি) এর চেয়ারম্যানপারসন বেগম খালেদা জিয়া"
+      }
+    ],
+    "events": [
+      {
+        "event_id": "ev1",
+        "event_type": "ESTABLISHMENT",
+        "trigger_name": "প্রতিষ্ঠা করেন",
+        "participants": [
+          {
+            "name": "শেখ মুজিব",
+            "entity_type": "PERSON",
+            "role": "Leader"
+          },
+          {
+            "name": "বাকশাল",
+            "entity_type": "ORGANIZATION",
+            "role": "Organization Established"
+          }
+        ],
+        "location": "বাংলাদেশ",
+        "date": "১৯৭৫ সালে",
+        "causes": [
+          "সংবিধানের চতুর্থ সংশোধনী"
+        ],
+        "consequences": [
+          "গণতান্ত্রিক অগ্রযাত্রা থেমে যায়"
+        ],
+        "page_id": "p022",
+        "chunk_id": "p022_c001",
+        "evidence_span": "১৯৭৫ সালে শেখ মুজিব সরকার সংবিধানের চতুর্থ সংশোধনীর মাধ্যমে একদলীয় শাসনব্যবস্থা বাকশাল প্রতিষ্ঠা করেন"
+      },
+      {
+        "event_id": "ev2",
+        "event_type": "COUP",
+        "trigger_name": "ব্যর্থ সামরিক অভ্যু্থান",
+        "participants": [
+          {
+            "name": "জিয়াউর রহমান",
+            "entity_type": "PERSON",
+            "role": "Victim"
+          }
+        ],
+        "location": null,
+        "date": "১৯৮১ সালের মে মাসে",
+        "causes": [],
+        "consequences": [
+          "জিয়াউর রহমান শাহাদাত বরণ করেন"
+        ],
+        "page_id": "p022",
+        "chunk_id": "p022_c001",
+        "evidence_span": "১৯৮১ সালের মে মাসে একটি ব্যর্থ সামরিক অভ্যু্থানে রাষ্ট্রপতি জিয়াউর রহমান শাহাদাত বরণ করেন"
+      },
+      {
+        "event_id": "ev3",
+        "event_type": "FALL OF GOVERNMENT",
+        "trigger_name": "পতন ঘটে",
+        "participants": [
+          {
+            "name": "হোসেইন মোহাম্মদ এরশাদ",
+            "entity_type": "PERSON",
+            "role": "Deposed Leader"
+          }
+        ],
+        "location": null,
+        "date": "৬ ডিসেম্বর, ১৯৯০",
+        "causes": [
+          "নব্বইয়ের গণঅভ্যুত্থান"
+        ],
+        "consequences": [],
+        "page_id": "p022",
+        "chunk_id": "p022_c001",
+        "evidence_span": "৬ ডিসেম্বর, ১৯৯০ সালে স্বৈরাচারী এরশাদ সরকারের পতন ঘটে"
+      },
+      {
+        "event_id": "ev1",
+        "event_type": "POLITICAL FORMATION",
+        "trigger_name": "সরকার গঠিত হয়",
+        "participants": [
+          {
+            "name": "সাহাবুদ্দিন আহমদ",
+            "entity_type": "PERSON",
+            "role": "Leader"
+          },
+          {
+            "name": "তত্ত্বাবধায়ক সরকার",
+            "entity_type": "ORGANIZATION",
+            "role": "Government"
+          }
+        ],
+        "location": "",
+        "date": "",
+        "causes": [],
+        "consequences": [],
+        "page_id": "p022",
+        "chunk_id": "p022_c002",
+        "evidence_span": "ত তৎকালীন প্রধান বিচারপতি সাহাবুদ্দিন আহমদের নেতৃত্বে তন্ত্ীবধায়ক সরকার গঠিত হয়।"
+      }
+    ]
+  }
+}
