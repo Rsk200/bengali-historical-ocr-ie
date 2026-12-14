@@ -78,7 +78,7 @@ def sync_gold_standard():
 
 
 def sync_docs_audit_and_results():
-    unified_pdf = PKG_ROOT / "FINAL_SINGLE_PDF_FOR_SUPERVISOR" / "Bengali_Historical_OCR_IE_Unified_Report_v1_1.pdf"
+    unified_pdf = REPO_ROOT / "final_report" / "Bengali_Historical_OCR_IE_Unified_Report_v1_1.pdf"
     unified_tex = PKG_ROOT / "outputs" / "results" / "Bengali_Historical_OCR_IE_Unified_Report_v1_1.tex"
     assert unified_pdf.exists(), f"Missing unified PDF: {unified_pdf}"
 

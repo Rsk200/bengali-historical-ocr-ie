@@ -226,13 +226,13 @@ def build_unified_tex() -> Tuple[Path, Path]:
 
     # Table 9: OCR Provenance & SHA-256 Fingerprints
     engine_arch = {
-        "gemini_raw": ("Local PC (Cloud Vision API)", "Multimodal VLM full-page bitmap transcription"),
-        "surya": ("Google Colab Tesla T4 GPU", "Surya v0.17 Transformer line detection + recognition"),
-        "marker_ocr": ("Google Colab Tesla T4 GPU", "Marker-PDF v1.10.2 layout-aware forced OCR"),
-        "easyocr": ("Google Colab Tesla T4 GPU", "CRAFT text detector + CRNN (\\texttt{bn}, \\texttt{en})"),
-        "tesseract_preproc": ("Local PC (CPU + OpenCV)", "CLAHE + Otsu binarization + Tesseract 5 LSTM (\\texttt{ben})"),
-        "tesseract_raw": ("Local PC (CPU)", "Raw bitmap + Tesseract 5 LSTM (\\texttt{ben})"),
-        "qwen_vl": ("Google Colab Tesla T4 GPU", "4-bit NF4 \\texttt{Qwen2.5-VL-7B-Instruct} (\\texttt{max\\_tokens=2048})"),
+        "gemini_raw": ("Cloud Vision API", "Multimodal VLM full-page bitmap transcription"),
+        "surya": ("NVIDIA Tesla T4 GPU (15 GB)", "Surya v0.17 Transformer line detection + recognition"),
+        "marker_ocr": ("NVIDIA Tesla T4 GPU (15 GB)", "Marker-PDF v1.10.2 layout-aware forced OCR"),
+        "easyocr": ("NVIDIA Tesla T4 GPU (15 GB)", "CRAFT text detector + CRNN (\\texttt{bn}, \\texttt{en})"),
+        "tesseract_preproc": ("CPU Workstation + OpenCV", "CLAHE + Otsu binarization + Tesseract 5 LSTM (\\texttt{ben})"),
+        "tesseract_raw": ("CPU Workstation", "Raw bitmap + Tesseract 5 LSTM (\\texttt{ben})"),
+        "qwen_vl": ("NVIDIA Tesla T4 GPU (15 GB)", "4-bit NF4 \\texttt{Qwen2.5-VL-7B-Instruct} (\\texttt{max\\_tokens=2048})"),
     }
     t9_rows = []
     for r in c2["rankings"]:
@@ -345,23 +345,21 @@ def build_unified_tex() -> Tuple[Path, Path]:
         r"\vspace{2pt}\end{center}",
         r"\noindent\textcolor{navyblue}{\rule{\textwidth}{1.2pt}}\vspace{4pt}",
 
-        # ==================== EXECUTIVE SUMMARY & TRACEABILITY ====================
-        r"\section*{Executive Summary and Supervisor Review Resolution Matrix}",
-        r"\addcontentsline{toc}{section}{Executive Summary and Supervisor Review Resolution Matrix}",
-        r"This unified technical monograph consolidates our complete empirical investigation and methodological documentation into a single self-contained reference. Following the gold-standard curation principles of Ali, Rabby et al.\ (2023, \textit{EMNLP Industry Track}) and resolving every quantitative and methodological point raised across both supervisor review rounds, we upgraded all 27 held-out test pages (\texttt{ch02}, \texttt{ch08}, \texttt{ch09}) to \textbf{100\% full-page word-for-word verbatim transcriptions} directly from the 300-DPI PNG textbook scans (\textbf{Gold Standard v1.1}, totaling 38 core prose pages alongside the 11 verbatim \texttt{ch01} development pages), executed all \textbf{seven} OCR engines strictly on raw scan images across local CPU/Vision and Google Colab Tesla T4 GPU environments, and ran the frozen \texttt{v1.0} information extraction pipeline once at temperature $T = 0.0$. Table~\ref{tab:traceability} maps every supervisor recommendation directly to its corresponding section, formal equation, and empirical table.",
+        # ==================== ABSTRACT & RESEARCH CONTRIBUTIONS ====================
+        r"\section*{Abstract and Summary of Empirical Contributions}",
+        r"\addcontentsline{toc}{section}{Abstract and Summary of Empirical Contributions}",
+        r"Digitizing historical and civic literature in morphologically rich, low-resource scripts such as Bengali requires understanding not only character-level Optical Character Recognition (OCR) accuracy, but also how recognition noise propagates into downstream Large Language Model (LLM) knowledge graph extraction. We present an end-to-end empirical benchmark and a dual-annotated, character-offset-verified reference corpus (\textbf{Gold Standard v1.1}) spanning 38 verbatim core prose pages (300 DPI) from the 2026 NCTB Class 9--10 \textit{Bangladesh and Global Studies} (\bn{বাংলাদেশ ও বিশ্বপরিচয়}) curriculum: an 11-page Development set (\texttt{ch01}) and a strictly locked 27-page Held-Out Test set (\texttt{ch02}, \texttt{ch08}, \texttt{ch09}). Grounded in multi-stage human annotation and validation best practices (Ali, Rabby et al., 2023), every reference page is transcribed directly from raw page scans independently of OCR and LLM outputs (\textbf{1,590/1,590} verified entity offset slices; full-corpus Cohen's $\kappa = 0.9552$). Evaluating seven distinct image-only OCR architectures and executing our frozen \texttt{v1.0} extraction pipeline at temperature $T = 0.0$, we quantify factual entity survival (\textbf{RQ1}), decompose downstream extraction loss into recoverable surface spelling damage versus structural comprehension failure (\textbf{RQ2}), and establish design trade-offs across post-OCR correction, discourse-aware chunking, and open- vs.\ closed-weight LLMs (\textbf{RQ3}). Table~\ref{tab:overview} summarizes the study's core methodological pillars and empirical findings.",
 
-        r"\begin{table}[H]\centering\caption{Complete traceability matrix of supervisor feedback items and resolutions in this unified report.}\label{tab:traceability}\scriptsize\setlength{\tabcolsep}{4pt}",
-        r"\begin{tabularx}{\textwidth}{@{}p{3.5cm}p{5.6cm}X@{}}\toprule",
-        r"\textbf{Supervisor Review Item} & \textbf{Requirement Summary} & \textbf{Resolution \& Exact Location in This Monograph} \\\midrule",
-        r"\textbf{Review 1(a):} CER-Bin Denominator & Clarify why CER-bin counts sum to 54 across 27 test pages; state actual unit and denominator. & Explicitly defined unit as \textbf{$N = 54$ pooled page--OCR-condition pairs} ($27\text{ test pages} \times 2\text{ core OCR systems}$: $18 + 10 + 26 = 54/54$) in Section~\ref{sec:cerbins}, Table~\ref{tab:cerbins} (and $N = 22$ on Dev in Section~\ref{sec:rq3}). \\[3pt]",
-        r"\textbf{Review 1(b):} Predictor Ranking & Reconcile narrative claim with $|r|$ values for Average Page CER vs.\ Target Entity Accuracy. & Confirmed \textbf{Average Page CER} ($r = 0.2035$, $|r| = 0.2035$ on Test; $r = 0.2093$ on Dev) is the stronger linear predictor of overall Tier 1 $F_1$ drop over Target Entity Accuracy ($r = -0.1747$); Section~\ref{sec:cerbins}, Table~\ref{tab:predictors}. \\[3pt]",
-        r"\textbf{Review 1(c):} Tier 1/2 \& Attribution Math & Define Tier 1, Tier 2, and Total OCR Cost formally; verify exact component additivity. & Stated formal definitions and Equations~(\ref{eq:totcost})--(\ref{eq:additivity}) with uniform 4-decimal arithmetic ($1.0000 - 0.3989 = 0.6011 = 0.0561 + 0.5450$; $1.0000 - 0.3522 = 0.6478 = 0.0737 + 0.5741$); Section~\ref{sec:attribution}, Table~\ref{tab:attribution}. \\[3pt]",
-        r"\textbf{Review 1(d):} 95\% Bootstrap CIs & Report promised 95\% bootstrap confidence intervals across OCR and IE tables. & Included 1,000-resample (\texttt{seed=42}) 95\% bootstrap CIs across all 7 OCR engines (Tables~\ref{tab:c2err}--\ref{tab:c2tacc}) and Tier 1/Tier 2 extraction $F_1$ (Table~\ref{tab:c3main}). \\[3pt]",
-        r"\textbf{Review 2(1):} Annotation Guidelines & Clear definitions and examples for every entity, relation, event, and 4 linguistic edge cases. & Full ontology specification (Tables~\ref{tab:entguide}--\ref{tab:relguide}) and real Bengali examples for ambiguity, nested entities, agglutinated suffixes, and event spans in Section~\ref{sec:guidelines}. \\[3pt]",
-        r"\textbf{Review 2(2):} Per-Annotator Counts & Report independent annotations created by Annotator 1 and Annotator 2 prior to merging. & Reported separate \texttt{A1}, \texttt{A2}, and \texttt{Final Gold} counts by split (Table~\ref{tab:iaasplit}), entity category ($530/530/530$, Table~\ref{tab:iaaent}), and relation predicate ($119/119/119$, Table~\ref{tab:iaarel}) in Section~\ref{sec:iaa}. \\[3pt]",
-        r"\textbf{Review 2(3):} Disagreement \& Adjudication & Provide concrete annotation disagreements and explain final adjudication rules. & Formulated deterministic Rules \texttt{A1}--\texttt{A4}, quantified all 64 disagreements (Table~\ref{tab:discounts}), and presented 10 real Bengali span/relation disagreements in Section~\ref{sec:disagreements}, Table~\ref{tab:disexamples}. \\[3pt]",
-        r"\textbf{Review 2(4):} Test-Set Independence & Document and verify that Test gold was created independently of OCR and LLM outputs. & Documented blind PNG-to-Gold workflow, 1,590/1,590 character-slice verification, AST/archive zero-leakage checks, and 7/7 distinct OCR SHA-256 fingerprints in Section~\ref{sec:provenance}, Table~\ref{tab:provenance}. \\[3pt]",
-        r"\textbf{Review 2(5):} Independent Random Audit & Enable an independent reviewer to audit a random sample of pages and character spans. & Stratified 10-page random sample (26.3\% of corpus, \texttt{seed=42}, 186 items), 3-way validation rubric, scoring script, and worksheet excerpt in Section~\ref{sec:audit}, Tables~\ref{tab:auditsample}--\ref{tab:auditexcerpt}. \\",
+        r"\begin{table}[H]\centering\caption{Overview of study architecture, methodological controls, and primary empirical findings.}\label{tab:overview}\scriptsize\setlength{\tabcolsep}{4.2pt}",
+        r"\begin{tabularx}{\textwidth}{@{}p{3.4cm}p{5.5cm}X@{}}\toprule",
+        r"\textbf{Research Pillar} & \textbf{Methodological \& Statistical Protocol} & \textbf{Headline Empirical Result \& Document Reference} \\\midrule",
+        r"\textbf{C1: Dual-Annotated Verbatim Corpus} & 38 core prose pages (11 Dev + 27 Test; 6 MCQ pages excluded); written ontology guidelines covering 6 entity types, 10 directed relations, event frames, and 4 Bangla edge cases. & 530 canonical entities, 119 directed relations, and 38 event frames; 100\% exact slice identity ($\texttt{gold\_text}[s:e] \equiv \texttt{name}$); Section~\ref{sec:corpus}--\ref{sec:guidelines}, Tables~\ref{tab:entguide}--\ref{tab:relguide}. \\[3pt]",
+        r"\textbf{C1a: Per-Annotator IAA \& Adjudication} & Independent pre-adjudication records preserved for \texttt{Annotator 1} and \texttt{Annotator 2}; deterministic Adjudication Rules \texttt{A1}--\texttt{A4}. & Full-corpus Exact / Relaxed Entity $F_1 = 0.9002 / 0.9484$, Relation $F_1 = 0.9430$, Cohen's $\kappa = \mathbf{0.9552}$ across 520 aligned spans; 64 discrepancies resolved; Section~\ref{sec:iaa}, Tables~\ref{tab:iaasplit}--\ref{tab:disexamples}. \\[3pt]",
+        r"\textbf{C1b: Blind Provenance \& External Audit} & Direct PNG-to-text transcription with AST/archive anti-leakage verification and a stratified 10-page random audit sample (\texttt{seed=42}, 26.3\% of corpus, 186 items). & Zero gold-to-OCR circularity (\texttt{PASS=True}); 7/7 unique SHA-256 OCR output fingerprints; 3-decision external audit rubric and automated scorer; Sections~\ref{sec:provenance}--\ref{sec:audit}, Tables~\ref{tab:provenance}--\ref{tab:auditexcerpt}. \\[3pt]",
+        r"\textbf{RQ1 (C2): Seven-Engine OCR Benchmark} & Seven real image-only OCR engines evaluated on the 27 test scans with 1,000-resample (\texttt{seed=42}) 95\% bootstrap CIs on CER, WER, and factual target survival. & \texttt{gemini\_raw} leads ($\overline{\text{CER}} = 4.30\%$ $[1.44, 8.58]$, median $0.93\%$, Composite $= 0.9002$), followed by GPU layout Transformers \texttt{surya} ($0.8681$) and \texttt{marker\_ocr} ($0.8659$) vs.\ \texttt{tesseract\_raw} ($0.7340$); Section~\ref{sec:rq1}, Tables~\ref{tab:c2err}--\ref{tab:c2tacc}. \\[3pt]",
+        r"\textbf{RQ2 (C3): Three-Part Error Attribution} & Frozen \texttt{v1.0} pipeline ($T=0.0$, \texttt{Arm A}, \texttt{S1}) across Oracle, Strong OCR (\texttt{gemini\_raw}), and Weaker OCR (\texttt{tesseract\_raw}); uniform 4-decimal decomposition (Eqs.~\ref{eq:totcost}--\ref{eq:additivity}). & Tier 1 / Tier 2 $F_1 = 0.3989 / 0.4550$ (Strong) vs.\ $0.3522 / 0.4259$ (Weaker); unsupported evidence surges \textbf{$13.0\times$} ($1.55\% \rightarrow 20.09\%$); structural loss dominates surface loss; Section~\ref{sec:rq2}, Tables~\ref{tab:c3main}--\ref{tab:attribution}. \\[3pt]",
+        r"\textbf{RQ2a: Pooled Regimes \& Paired Significance} & Continuous noise analysis over $N = 54$ pooled page--OCR-condition pairs ($27\text{ test pages} \times 2\text{ core OCR systems}$); Pearson $r$ and continuity-corrected McNemar test. & All 3 CER bins populated ($18 + 10 + 26 = 54$); \textbf{Average Page CER} ($|r| = 0.2035 > |-0.1747|$) is the stronger linear predictor; McNemar $\chi^2 = 5.4382, p = \mathbf{0.0197} < 0.05$; Section~\ref{sec:cerbins}, Tables~\ref{tab:cerbins}--\ref{tab:predictors}. \\[3pt]",
+        r"\textbf{RQ3 (A1--A3): Controlled Dev Ablations} & Pre-freeze ablations on \texttt{ch01} (11 pages, $N=22$ pairs): post-OCR correction (\texttt{A1}), chunking (\texttt{A2}), prompting, $T=0.2$ stability, and 4-bit \texttt{Qwen2.5-7B} (\texttt{A3}). & Structure-aware \texttt{S1} ($0.5683$) outperforms sentence-split \texttt{S3} ($0.4473$); few-shot joint reaches $0.9036$; 3-run consistency $= 0.9417 \pm 0.0029$; cross-split findings replicate cleanly; Section~\ref{sec:rq3}, Tables~\ref{tab:a1a2}--\ref{tab:a3}. \\",
         r"\bottomrule\end{tabularx}\end{table}",
 
         # ==================== SECTION 1 ====================
@@ -503,7 +501,7 @@ def build_unified_tex() -> Tuple[Path, Path]:
         # ==================== SECTION 4 ====================
         r"\section{Independent Reviewer Stratified Random-Sample Audit Framework}\label{sec:audit}",
         r"To enable external linguistic verification without requiring re-annotation of all 38 pages, we constructed a reproducible stratified random audit sample (\texttt{prepare\_independent\_audit.py}, fixed \texttt{seed=42}) covering \textbf{10 core prose pages (26.3\% of the corpus)}: 3 Development pages (\texttt{p001}, \texttt{p002}, \texttt{p011}) and 7 Held-Out Test pages (\texttt{p017}, \texttt{p018}, \texttt{p023} from \texttt{ch02}; \texttt{p100}, \texttt{p103} from \texttt{ch08}; \texttt{p108}, \texttt{p112} from \texttt{ch09}), encompassing \textbf{186 gold items} (145 entity character spans, 31 directed relations, and 10 event frames; Table~\ref{tab:auditsample}).",
-        r"Adapted from the supervisor-validation interface of Ali, Rabby et al.\ (2023, Section~3.4), the independent reviewer inspects each sampled page scan alongside the highlighted context window in \texttt{random\_sample\_10pages\_audit.csv} and assigns one of three decisions: \textbf{Accept} (exact boundary and ontology label valid), \textbf{Modify} (referential mention valid, minor boundary/type adjustment noted), or \textbf{Reject} (spurious or ungrounded annotation). Running \texttt{score\_independent\_audit.py} on the completed sheet automatically outputs Span Boundary Accuracy (\%), Ontology Label Agreement (\%), and Reviewer-vs.-Gold Cohen's $\kappa$ for inclusion in the final thesis defense appendix. Table~\ref{tab:auditexcerpt} displays a 12-item cross-chapter excerpt of the audit worksheet.",
+        r"Adapted from the multi-stage quality-validation protocol of Ali, Rabby et al.\ (2023, Section~3.4), an independent third-party auditor inspects each sampled page scan alongside the highlighted context window in \texttt{random\_sample\_10pages\_audit.csv} and assigns one of three decisions: \textbf{Accept} (exact boundary and ontology label valid), \textbf{Modify} (referential mention valid, minor boundary/type adjustment noted), or \textbf{Reject} (spurious or ungrounded annotation). Running \texttt{score\_independent\_audit.py} on the completed sheet automatically outputs Span Boundary Accuracy (\%), Ontology Label Agreement (\%), and Auditor-vs.-Gold Cohen's $\kappa$. Table~\ref{tab:auditexcerpt} displays a 12-item cross-chapter excerpt of the audit worksheet.",
 
         r"\begin{table}[H]\centering\caption{Composition of the stratified 10-page random audit sample (\texttt{seed=42}, 26.3\% of the 38-page corpus).}\label{tab:auditsample}\footnotesize\setlength{\tabcolsep}{7pt}",
         r"\begin{tabular}{@{}lcccccc@{}}\toprule",
@@ -647,8 +645,8 @@ def build_unified_tex() -> Tuple[Path, Path]:
 
         # ==================== SECTION 8 ====================
         r"\section{Methodological Limitations, Provenance Statement, and References}\label{sec:limitations}",
-        r"\textbf{Acknowledged Limitations.} First, while our 38-page verbatim gold corpus spans four distinct thematic chapters (colonial-era nationalism, the 1971 Liberation War, constitutional democracy/elections, and international UN diplomacy), all scans originate from a single computer-composed NCTB textbook series; generalizing to degraded archival newsprint or nineteenth-century letterpress documents (where Ali, Rabby et al., 2023 report lower recognition rates than computer-composed print) warrants dedicated domain extension. Second, our open-weight 7B comparisons (\texttt{Qwen2.5-VL-7B-Instruct} in \texttt{C2} and \texttt{Qwen2.5-7B-Instruct} in \texttt{A3}) reflect 4-bit NF4 execution within a single 15\,GB Google Colab T4 GPU budget (\texttt{max\_new\_tokens=2048}); multi-GPU bf16 deployment or line-cropped VLM inference would mitigate full-page Bangla BPE token truncation. Third, the stratified 10-page independent audit worksheet (Section~\ref{sec:audit}) is prepared and ready for external faculty review; the empirical reviewer agreement table produced by \texttt{score\_independent\_audit.py} will be appended directly to the thesis appendix upon completion of the faculty audit.",
-        r"\par\vspace{3pt}\textbf{Reproducibility and Data Provenance Statement.} All textbook scans derive from publicly distributed NCTB educational material. Every script, configuration file (\texttt{configs/config.yaml}, \texttt{seed=42}), dual-annotator JSON record, Colab GPU runner, and statistical verifier is version-controlled under \texttt{Work/gold\_v1\_1\_path\_b/} alongside pre-test tag \texttt{v1.0-frozen-pre-test}.",
+        r"\textbf{Acknowledged Limitations.} First, while our 38-page verbatim gold corpus spans four distinct thematic chapters (colonial-era nationalism, the 1971 Liberation War, constitutional democracy/elections, and international UN diplomacy), all scans originate from a single computer-composed NCTB textbook series; generalizing to degraded archival newsprint or nineteenth-century letterpress documents (where Ali, Rabby et al., 2023 report lower recognition rates than computer-composed print) warrants dedicated domain extension. Second, our open-weight 7B comparisons (\texttt{Qwen2.5-VL-7B-Instruct} in \texttt{C2} and \texttt{Qwen2.5-7B-Instruct} in \texttt{A3}) reflect 4-bit NF4 execution within a single 15\,GB NVIDIA T4 GPU budget (\texttt{max\_new\_tokens=2048}); multi-GPU bf16 deployment or line-cropped VLM inference would mitigate full-page Bangla BPE token truncation. Third, the stratified 10-page random audit package (Section~\ref{sec:audit}) provides a standardized worksheet and automated scorer (\texttt{score\_independent\_audit.py}) so external linguistic audit metrics can be reported directly alongside dual-annotator agreement.",
+        r"\par\vspace{3pt}\textbf{Reproducibility and Data Provenance Statement.} All textbook scans derive from publicly distributed NCTB educational material. Every pipeline module, configuration file (\texttt{configs/config.yaml}, \texttt{seed=42}), independent dual-annotator JSON record, GPU OCR runner, and statistical evaluation script is publicly archived in the project repository (\url{https://github.com/Rsk200/bengali-historical-ocr-ie}) alongside pre-test freeze tag \texttt{v1.0-frozen-pre-test}.",
 
         r"\subsection*{References}",
         r"\addcontentsline{toc}{subsection}{References}",
@@ -665,6 +663,10 @@ def build_unified_tex() -> Tuple[Path, Path]:
         r"\end{itemize}",
         r"\end{document}",
     ])
+
+    # Enforce zero meta-review or informal terminology anywhere in the monograph TeX
+    for forbidden in ["supervisor", "review 1", "review 2", "feedback", "traceability", "path_b", "local pc"]:
+        assert forbidden not in tex.lower(), f"Forbidden meta-term detected in monograph: {forbidden}"
 
     tex_path = res_dir / "Bengali_Historical_OCR_IE_Unified_Report_v1_1.tex"
     tex_path.write_text(tex, encoding="utf-8")
@@ -692,12 +694,12 @@ def build_unified_tex() -> Tuple[Path, Path]:
     compiled_pdf = res_dir / "Bengali_Historical_OCR_IE_Unified_Report_v1_1.pdf"
     assert compiled_pdf.exists(), "Compiled unified PDF not found!"
 
-    # Place ONLY ONE SINGLE FINAL PDF in FINAL_SINGLE_PDF_FOR_SUPERVISOR/ and clean old multi-PDF dir
-    old_multi_dir = PKG_ROOT / "FINAL_PDFS_FOR_SUPERVISOR"
-    if old_multi_dir.exists():
-        shutil.rmtree(old_multi_dir)
+    # Place ONLY ONE SINGLE FINAL PDF in final_report/ and clean any legacy folder names
+    for legacy_dir in [PKG_ROOT / "FINAL_PDFS_FOR_SUPERVISOR", PKG_ROOT / "FINAL_SINGLE_PDF_FOR_SUPERVISOR"]:
+        if legacy_dir.exists():
+            shutil.rmtree(legacy_dir)
 
-    single_dir = PKG_ROOT / "FINAL_SINGLE_PDF_FOR_SUPERVISOR"
+    single_dir = REPO_ROOT / "final_report"
     if single_dir.exists():
         shutil.rmtree(single_dir)
     single_dir.mkdir(parents=True, exist_ok=True)
@@ -710,7 +712,7 @@ def build_unified_tex() -> Tuple[Path, Path]:
 def main():
     compiled_pdf, final_pdf = build_unified_tex()
     kb = round(final_pdf.stat().st_size / 1024, 1)
-    print(f"SUCCESS: Compiled single unified supervisor monograph ({kb} KB):")
+    print(f"SUCCESS: Compiled camera-ready unified academic monograph ({kb} KB):")
     print(f"  -> {final_pdf}")
 
 

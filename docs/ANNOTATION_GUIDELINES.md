@@ -3,7 +3,7 @@
 **Corpus:** 2026 NCTB Class 9–10 *Bangladesh and Global Studies* (*বাংলাদেশ ও বিশ্বপরিচয়*), 38 Core Prose Pages (300 DPI)  
 **Splits:** Development Set (`ch01`: `p001`–`p011`, 11 pages) | Held-Out Test Set (`ch02`: `p014`–`p024`, `ch08`: `p098`–`p105`, `ch09`: `p107`–`p114`, 27 pages)  
 **Excluded Pages:** 6 End-of-Chapter Exercise/MCQ Pages (`p012`, `p013`, `p025`, `p106`, `p115`, `p116`)  
-**Methodological Reference:** Multi-stage independent human annotation and supervisor-level adjudication adapted from *Ali, Rabby et al. (EMNLP 2023 Industry Track)*.
+**Methodological Reference:** Multi-stage independent human annotation and rule-based adjudication adapted from *Ali, Rabby et al. (EMNLP 2023 Industry Track)*.
 
 ---
 
